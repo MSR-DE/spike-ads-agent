@@ -641,6 +641,11 @@ class Toolbox:
     def t_run_python(self, args: dict) -> ToolResult:
         code = str(args.get("code") or "")
         out = run_python(code, self.data, other_clients=self.repo.list_clients(), data_root=self.repo.root, timeout_s=self.sandbox_timeout_s)
+        if not out.get("ok") and "PermissionError: sandbox:" in str(out.get("error")):
+            self.audit.record({"session_id": self.session_id, "client_id": self.scope.client_id, "tool": "run_python",
+                               "decision": "refused", "reason": str(out.get("error"))})
+            return ToolResult(name="run_python", text=json.dumps({"error": "PERMISSION_DENIED", "message": out.get("error")}),
+                              summary=f"Refused inside sandbox: {str(out.get('error'))[:160]}", refused=True, error=out.get("error"))
         if not out.get("ok"):
             return ToolResult(name="run_python", text=json.dumps({"error": "CODE_FAILED", "message": out.get("error"), "stdout": out.get("stdout", "")[-1500:]}),
                               summary=f"Sandbox error: {str(out.get('error'))[:120]}", error=out.get("error"))

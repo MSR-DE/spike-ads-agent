@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ads investigation agent</title>
+<style>
+  :root { --bg:#f7f7f5; --panel:#fff; --ink:#1d1d1b; --quiet:#6b6b66; --line:#e3e2dc; --accent:#2457c5; --bad:#b3261e; --ok:#1e7d32; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); }
+  header { display:flex; gap:12px; align-items:center; padding:12px 20px; border-bottom:1px solid var(--line); background:var(--panel); flex-wrap:wrap; }
+  header h1 { font-size:16px; margin:0 12px 0 0; }
+  header label { font-size:13px; color:var(--quiet); }
+  select, input, textarea, button { font:inherit; }
+  select, input { padding:4px 8px; border:1px solid var(--line); border-radius:6px; }
+  main { max-width:980px; margin:0 auto; padding:16px 20px 140px; }
+  .turn { margin:18px 0; }
+  .you { background:#eef2fb; border-radius:10px; padding:10px 14px; white-space:pre-wrap; }
+  .events { margin:8px 0 0 8px; border-left:2px solid var(--line); padding-left:12px; font-size:13px; color:var(--quiet); }
+  .ev { margin:3px 0; }
+  .ev.tool_call b { color:var(--accent); }
+  .ev.refused, .ev.redirected, .ev.error { color:var(--bad); font-weight:600; }
+  .ev.verifier.ok { color:var(--ok); } .ev.verifier.bad { color:var(--bad); }
+  .ev pre { background:#f2f1ec; padding:6px 8px; border-radius:6px; overflow:auto; max-height:240px; color:var(--ink); }
+  .answer { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px 18px; margin-top:10px; }
+  .answer table { border-collapse:collapse; margin:8px 0; font-size:14px; }
+  .answer th, .answer td { border:1px solid var(--line); padding:4px 8px; text-align:left; vertical-align:top; }
+  .answer code { background:#f2f1ec; padding:1px 4px; border-radius:4px; font-size:12.5px; }
+  .answer pre code { display:block; padding:8px; overflow:auto; }
+  .answer h3 { font-size:15px; margin:16px 0 6px; }
+  .fig { color:var(--accent); font-size:12px; font-weight:600; }
+  details.sources { margin-top:10px; } details.sources summary { cursor:pointer; color:var(--quiet); }
+  footer { position:fixed; bottom:0; left:0; right:0; background:var(--panel); border-top:1px solid var(--line); padding:12px 20px; }
+  footer form { max-width:980px; margin:0 auto; display:flex; gap:8px; }
+  footer textarea { flex:1; min-height:44px; max-height:160px; padding:8px 10px; border:1px solid var(--line); border-radius:8px; resize:vertical; }
+  footer button { padding:0 18px; border:0; border-radius:8px; background:var(--accent); color:#fff; font-weight:600; cursor:pointer; }
+  .hint { font-size:12px; color:var(--quiet); max-width:980px; margin:4px auto 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Ads investigation agent</h1>
+  <label>Client <select id="client"></select></label>
+  <label>Session <input id="session" size="22"></label>
+  <button id="newsession" type="button">New session</button>
+  <span id="cost" class="hint"></span>
+</header>
+<main id="log"></main>
+<footer>
+  <form id="f">
+    <textarea id="msg" placeholder="Ask about this client's Google Ads and GA4 data. Sending while the agent works redirects it."></textarea>
+    <button>Send</button>
+  </form>
+  <div class="hint">Each session is bound to one client. Numbers show their figure IDs [Fn]; the Sources section maps each to its query and rows.</div>
+</footer>
+<script>
+const $ = (id) => document.getElementById(id);
+const newSid = () => "s-" + Math.random().toString(36).slice(2, 8);
+$("session").value = newSid();
+$("newsession").onclick = () => { $("session").value = newSid(); $("log").innerHTML = ""; };
+fetch("/health").then(r => r.json()).then(h => {
+  for (const c of h.clients) { const o = document.createElement("option"); o.value = o.textContent = c; $("client").appendChild(o); }
+});
+
+function esc(s) { return String(s).replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])); }
+function inline(s) {
+  return esc(s)
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
+    .replace(/(^|[^*])\*([^*]+)\*/g, "$1<i>$2</i>")
+    .replace(/_([^_]+)_/g, (m, x) => /\w_\w/.test(m) ? m : "<i>" + x + "</i>")
+    .replace(/\[(F\d+(?:,\s*F\d+)*)\]/g, '<span class="fig">[$1]</span>')
+    .replace(/\((https?:[^)\s]+)\)/g, '(<a href="$1" target="_blank">$1</a>)');
+}
+function md(src) {
+  const lines = src.split("\n"); let html = ""; let i = 0;
+  while (i < lines.length) {
+    const l = lines[i];
+    if (l.startsWith("```")) { let code = []; i++; while (i < lines.length && !lines[i].startsWith("```")) code.push(lines[i++]); i++; html += "<pre><code>" + esc(code.join("\n")) + "</code></pre>"; continue; }
+    if (/^\|/.test(l) && i + 1 < lines.length && /^\|\s*-/.test(lines[i + 1])) {
+      const row = (r) => r.replace(/^\||\|$/g, "").split("|").map(c => c.trim());
+      html += "<table><tr>" + row(l).map(c => "<th>" + inline(c) + "</th>").join("") + "</tr>"; i += 2;
+      while (i < lines.length && /^\|/.test(lines[i])) { html += "<tr>" + row(lines[i]).map(c => "<td>" + inline(c) + "</td>").join("") + "</tr>"; i++; }
+      html += "</table>"; continue;
+    }
+    if (/^#{1,6} /.test(l)) { const n = l.match(/^#+/)[0].length; html += `<h${Math.min(n + 1, 6)}>${inline(l.replace(/^#+ /, ""))}</h${Math.min(n + 1, 6)}>`; i++; continue; }
+    if (/^\s*[-*] /.test(l)) { html += "<ul>"; while (i < lines.length && /^\s*[-*] /.test(lines[i])) { html += "<li>" + inline(lines[i].replace(/^\s*[-*] /, "")) + "</li>"; i++; } html += "</ul>"; continue; }
+    if (/^\d+\. /.test(l)) { html += "<ol>"; while (i < lines.length && /^\d+\. /.test(lines[i])) { html += "<li>" + inline(lines[i].replace(/^\d+\. /, "")) + "</li>"; i++; } html += "</ol>"; continue; }
+    if (l.trim() === "") { i++; continue; }
+    html += "<p>" + inline(l) + "</p>"; i++;
+  }
+  return html;
+}
+function renderAnswer(markdown) {
+  const k = markdown.indexOf("\n### Sources");
+  if (k < 0) return md(markdown);
+  return md(markdown.slice(0, k)) + '<details class="sources"><summary>Sources and verifier</summary>' + md(markdown.slice(k)) + "</details>";
+}
+
+async function send(text) {
+  const turn = document.createElement("div"); turn.className = "turn";
+  turn.innerHTML = `<div class="you">${esc(text)}</div><div class="events"></div>`;
+  $("log").appendChild(turn);
+  const evBox = turn.querySelector(".events");
+  const add = (cls, html) => { const d = document.createElement("div"); d.className = "ev " + cls; d.innerHTML = html; evBox.appendChild(d); window.scrollTo(0, document.body.scrollHeight); return d; };
+  const res = await fetch("/chat", { method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({ client_id: $("client").value, session_id: $("session").value, message: text, format: "ndjson" }) });
+  const reader = res.body.getReader(); const dec = new TextDecoder(); let buf = "";
+  for (;;) {
+    const { value, done } = await reader.read(); if (done) break;
+    buf += dec.decode(value, { stream: true });
+    let nl; while ((nl = buf.indexOf("\n")) >= 0) {
+      const line = buf.slice(0, nl); buf = buf.slice(nl + 1); if (!line.trim()) continue;
+      const ev = JSON.parse(line);
+      switch (ev.type) {
+        case "tool_call": {
+          const a = Object.assign({}, ev.args); const code = a.code; delete a.code;
+          add("tool_call", `→ <b>${esc(ev.tool)}</b> ${esc(JSON.stringify(a))}` + (code ? `<pre>${esc(code)}</pre>` : "")); break; }
+        case "tool_result": add("tool_result", `${esc(ev.result_id || "")} ${esc(ev.summary)}`); break;
+        case "narration": add("narration", "agent: " + esc(ev.message)); break;
+        case "verifier": add("verifier " + (ev.ok ? "ok" : "bad"), `verifier: ${ev.ok ? "passed" : "rejected draft"} · ${ev.numbers_checked} numbers checked` +
+            (ev.violations || []).map(v => `<br>caught ${esc(v.kind)}: ${esc(v.detail)}`).join("")); break;
+        case "answer": { const d = document.createElement("div"); d.className = "answer"; d.innerHTML = renderAnswer(ev.markdown); turn.appendChild(d); break; }
+        case "done": $("cost").textContent = `session LLM cost $${ev.session_usd_total ?? 0}`; break;
+        case "thinking": break;
+        default: add(ev.type, `${esc(ev.type)}: ${esc(ev.message || "")}`);
+      }
+    }
+  }
+}
+$("f").onsubmit = (e) => { e.preventDefault(); const t = $("msg").value.trim(); if (!t) return; $("msg").value = ""; send(t); };
+$("msg").addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); $("f").requestSubmit(); } });
+</script>
+</body>
+</html>
