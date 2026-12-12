@@ -675,6 +675,7 @@ class Toolbox:
 
     def t_final_answer(self, args: dict) -> ToolResult:
         self.final_attempts += 1
+        args = normalize_final_args(args)
         rep = self.verifier().verify_answer(args)
         if not rep.ok:
             return ToolResult(name="final_answer", text=json.dumps({"error": "VERIFIER_REJECTED", "attempt": self.final_attempts,
@@ -682,6 +683,37 @@ class Toolbox:
                                                                      "how_to_fix": "Every number must come from a tool result: cite its [Fn], or compute it with run_python / attribute_contributions, then call final_answer again."}),
                               summary=f"Verifier rejected the draft ({len(rep.violations)} problems)", error="verifier", raw=rep.to_dict(), final={"rejected": True, "report": rep, "args": args})
         return ToolResult(name="final_answer", text=json.dumps({"accepted": True}), summary="Verifier passed", final={"rejected": False, "report": rep, "args": args})
+
+
+_FID = __import__("re").compile(r"F\d+")
+
+
+def _fid(v: Any) -> str:
+    m = _FID.search(str(v or ""))
+    return m.group(0) if m else str(v or "")
+
+
+def normalize_final_args(args: dict) -> dict:
+    """Accept '4.84 [F12]' where 'F12' was expected; models often copy the annotated value."""
+    a = dict(args)
+    cc = a.get("contribution_check")
+    if isinstance(cc, dict):
+        cc = dict(cc)
+        if cc.get("total_change_figure"):
+            cc["total_change_figure"] = _fid(cc["total_change_figure"])
+        if cc.get("remainder_figure"):
+            cc["remainder_figure"] = _fid(cc["remainder_figure"])
+        cc["parts"] = [{**p, "figure": _fid(p.get("figure"))} for p in (cc.get("parts") or []) if isinstance(p, dict)]
+        a["contribution_check"] = cc
+    causes = []
+    for c in a.get("causes") or []:
+        if isinstance(c, dict):
+            c = dict(c)
+            c["figure_ids"] = [_fid(x) for x in (c.get("figure_ids") or [])]
+            causes.append(c)
+    if causes:
+        a["causes"] = causes
+    return a
 
 
 def _strip_hidden(obj: Any) -> Any:

@@ -231,7 +231,7 @@ def compare_groups(
             "baseline": {"_rows": row_ids(b), "_period": baseline.label(), **_pick(mb, metrics)},
             "current": {"_rows": row_ids(c), "_period": current.label(), **_pick(mc, metrics)},
             "change": {"_rows": row_ids(b) + row_ids(c), "_formula": "current - baseline (percentage points for _pp)", **change},
-            "change_pct": {"_rows": row_ids(b) + row_ids(c), "_formula": "100 * (current - baseline) / baseline", **change_pct},
+            "change_pct": {"_rows": row_ids(b) + row_ids(c), "_formula": "100 * (current - baseline) / baseline", "_unit": "%", **change_pct},
         }
 
     groups = [block(n, base_g.get(n, []), cur_g.get(n, [])) for n in names]

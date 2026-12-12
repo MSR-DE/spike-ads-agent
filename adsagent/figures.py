@@ -111,14 +111,14 @@ class FigureRegistry:
 
     def annotate(self, obj: Any, base_source: dict) -> Any:
         """Register all numbers in `obj`, return a model-facing copy with numbers replaced by 'value [Fn]'."""
-        return self._walk(obj, base_source, ctx={"label": [], "rows": None, "events": None, "formula": None, "period": None, "code": None}, key="")
+        return self._walk(obj, base_source, ctx={"label": [], "rows": None, "events": None, "formula": None, "period": None, "code": None, "unit": None}, key="")
 
     def _walk(self, obj: Any, base: dict, ctx: dict, key: str) -> Any:
         if isinstance(obj, dict):
             ctx = dict(ctx)
             if "_label" in obj:
                 ctx["label"] = ctx["label"] + [str(obj["_label"])]
-            for hk in ("rows", "events", "formula", "period", "code"):
+            for hk in ("rows", "events", "formula", "period", "code", "unit"):
                 if f"_{hk}" in obj:
                     ctx[hk] = obj[f"_{hk}"]
             out = {}
@@ -154,7 +154,9 @@ class FigureRegistry:
                 source["period"] = ctx["period"]
             if ctx["code"] is not None:
                 source["code"] = ctx["code"]
-            fig = self.register(obj, key=key, label=" · ".join(ctx["label"]) or key, source=source)
+            unit = ctx["unit"]
+            fig = self.register(obj, key=key, label=" · ".join(ctx["label"]) or key, source=source, unit=unit,
+                                decimals=1 if unit in ("%", "pp") and not isinstance(obj, int) else None)
             return f"{fig.display} [{fig.id}]"
         return obj
 

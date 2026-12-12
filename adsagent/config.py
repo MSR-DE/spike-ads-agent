@@ -30,5 +30,19 @@ class Settings:
     port: int = field(default_factory=lambda: int(_env("PORT", "8080")))
 
 
+def load_dotenv(path: str = ".env") -> None:
+    """Minimal .env loader (KEY=VALUE lines); real environment variables win."""
+    p = Path(path)
+    if not p.is_file():
+        return
+    for line in p.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
+
 def get_settings() -> Settings:
+    load_dotenv()
     return Settings()

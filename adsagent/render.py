@@ -17,31 +17,36 @@ def _rows(ids: list[str], full: bool) -> str:
         return ""
     if full or len(ids) <= 6:
         return ", ".join(ids)
-    return ", ".join(ids[:4]) + f", ... ({len(ids)} rows; full list via GET /sessions/<id>/figures/<F>)"
+    return ", ".join(ids[:3]) + f", ... (+{len(ids) - 3} more; full list: GET /sessions/<session>/figures/<F>)"
 
 
 def render_sources(registry: FigureRegistry, fig_ids: list[str], results: dict, full_rows: bool = False) -> str:
-    out = []
-    seen_code: set[str] = set()
+    """Sources grouped by the tool call (query) that produced them; each figure lists its calculation and rows."""
+    by_result: dict[str, list] = {}
     for fid in fig_ids:
         f = registry.get(fid)
-        if not f:
-            continue
-        s = f.source
-        unit = f" {f.unit}" if f.unit else ""
-        line = f"- **{f.id}** = {f.display}{unit} · {f.label}\n  - query: `{s.get('tool')}({_params(s.get('params', {}))})` → {s.get('result_id')}"
-        if s.get("formula"):
-            line += f"\n  - calculation: `{s['formula']}`"
-        if s.get("period"):
-            line += f" over {s['period']}"
-        if s.get("row_ids"):
-            line += f"\n  - rows ({len(s['row_ids'])}): {_rows(s['row_ids'], full_rows)}"
-        if s.get("change_event_ids"):
-            line += f"\n  - change events: {', '.join(s['change_event_ids'])}"
-        if s.get("code") and s.get("code_sha") not in seen_code:
-            seen_code.add(s.get("code_sha"))
-            line += f"\n  - code (sha {s.get('code_sha')}):\n\n```python\n{s['code'].strip()}\n```\n"
-        out.append(line)
+        if f:
+            by_result.setdefault(f.source.get("result_id") or "-", []).append(f)
+    out = []
+    for rid in sorted(by_result, key=lambda r: int(r[1:]) if r[1:].isdigit() else 0):
+        figs = by_result[rid]
+        s0 = figs[0].source
+        out.append(f"- **{rid}** `{s0.get('tool')}({_params(s0.get('params', {}))})`")
+        if s0.get("code"):
+            out.append(f"  - sandboxed code (sha {s0.get('code_sha')}):\n\n```python\n{s0['code'].strip()}\n```\n")
+        for f in sorted(figs, key=lambda x: int(x.id[1:])):
+            s = f.source
+            unit = f" {f.unit}" if f.unit else ""
+            line = f"  - **{f.id}** = {f.display}{unit} · {f.label}"
+            if s.get("formula"):
+                line += f" · `{s['formula']}`"
+            if s.get("period"):
+                line += f" · {s['period']}"
+            if s.get("row_ids"):
+                line += f" · rows ({len(s['row_ids'])}): {_rows(s['row_ids'], full_rows)}"
+            if s.get("change_event_ids"):
+                line += f" · change events: {', '.join(s['change_event_ids'])}"
+            out.append(line)
     return "\n".join(out) if out else "_No figures cited._"
 
 
@@ -55,7 +60,7 @@ def render_answer(args: dict, report, registry: FigureRegistry, results: dict, c
             evs = c.get("change_event_ids") or []
             parts.append(f"- **{lab}**: {c.get('cause')}. {c.get('evidence', '')}" + (f" (change events: {', '.join(evs)})" if evs else ""))
     cc = args.get("contribution_check")
-    if cc and report.sum_check:
+    if cc and report.sum_check and "total" in report.sum_check:
         sc = report.sum_check
         parts.append(f"\n_Contribution check: parts + remainder = {sc['sum_of_parts_and_remainder']:.4f}, total change = {sc['total']:.4f} → {'adds up' if sc['ok'] else 'does NOT add up'}._")
     if args.get("gaps"):

@@ -137,7 +137,7 @@ class LLM:
         if details is not None:
             cached = int(getattr(details, "cached_tokens", 0) or 0)
         pin, pout = self.price(model)
-        # Cached prompt tokens are billed at roughly a tenth of the input price on Anthropic models.
+        # Cached prompt tokens are billed at roughly a tenth of the normal input price.
         usd = (pt - cached) * pin + cached * pin * 0.1 + ct * pout
         return Usage(calls=1, prompt_tokens=pt, completion_tokens=ct, cached_tokens=cached, usd=usd)
 
