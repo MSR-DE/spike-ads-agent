@@ -1,0 +1,58 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Google Ads CPA rose from AUD 22.15 to AUD 25.64 (+AUD 3.49, +15.7%). Cost rose 11.3% (8,552 to 9,514) while conversions fell 3.9% (386.0 to 371.1).\\n\\nThe driver is higher CPC, not conversion rate. Blended CPC went from 1.295 to 1.469 (+13.4%). Using CPA = CPC / conv rate, that accounts for about +AUD 2.96 of the change. Blended conv rate slipped from 5.85% to 5.73%, worth about +AUD 0.52. That dip is mostly mix: each search campaign's own conv rate moved by 0.1 pt or less in either direction.\\n\\nThe CPC rise is concentrated in Nov 12-15 and hits only the three search campaigns:\\n- Nonbrand CPC went from about 2.22 to about 2.85 (cost +12%, clicks -3%, over the full week).\\n- Brand CPC went from 0.47 to about 0.60.\\n- Competitor CPC went from 2.65 to about 3.5.\\n- Shopping CPC was flat at 0.54.\\n\\nNov 9-11 looked like the prior week. Nonbrand CPA went from about 55 to about 70+ from Nov 12. Search impression share and budget-lost share were flat, so this is a cost-per-click shift, not lost volume.\\n\\nThe cause is not determinable from this data. The only change in the log is an RSA headline edit on Nov 12 at 10:45 PT, which coincides with the jump. But the edit did not lower conv rate, and nothing here shows how it would raise CPC across unrelated campaigns. The likely suspects are auction pressure or competitor activity, and the auction data to check this is not provided. The negative-keyword changes all predate the comparison weeks.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-8zty-chg-0006\",\n      \"cause\": \"RSA headline change to 'Winter Sale Now On' (Nov 12, 10:45 PT)\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"CPC jumped from Nov 12, matching the timing, but conv rate did not fall, the jump also hit unrelated campaigns, and no ad-level or auction data is provided to link the edit to the CPC rise.\"\n    },\n    {\n      \"change_event_id\": \"cl-8zty-chg-0001\",\n      \"cause\": \"Negative 'cheap' added to NonBrand | Category (Sep 28)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"It predates both comparison weeks by 5+ weeks, and nonbrand CPA stayed around 55-57 through Nov 8 before jumping on Nov 12.\"\n    },\n    {\n      \"change_event_id\": \"cl-8zty-chg-0002\",\n      \"cause\": \"Negative 'free' (broad) added to Brand | Exact (Oct 3)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Brand CPA was stable at about 4.9-5.0 for weeks after the change and the shift only appeared on Nov 12.\"\n    },\n    {\n      \"change_event_id\": \"cl-8zty-chg-0003\",\n      \"cause\": \"Negative 'cheap' added to SRCH_Comp (Oct 7)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"It predates the window, and SRCH_Comp CPA held at about 110-113 until the Nov 12 CPC jump.\"\n    },\n    {\n      \"change_event_id\": \"cl-8zty-chg-0004\",\n      \"cause\": \"Negative 'free' (broad) added to SRCH_Comp (Oct 9)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"It predates the window, and SRCH_Comp metrics were stable for the following four weeks.\"\n    },\n    {\n      \"change_event_id\": \"cl-8zty-chg-0005\",\n      \"cause\": \"Negative 'cheap' added to NonBrand | Category (Oct 17)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"It was made about 3.5 weeks before the change, and nonbrand CPC and CPA were flat in the Oct 19, Oct 26 and Nov 2 weeks.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 3.49,\n    \"parts\": [\n      {\"driver\": \"Higher blended CPC (1.295 to 1.469), held at prior conv rate\", \"value\": 2.96},\n      {\"driver\": \"Lower blended conv rate (5.85% to 5.73%), mostly mix\", \"value\": 0.52}\n    ],\n    \"remainder\": 0.01\n  }\n}\n```",
+ "parsed": {
+  "answer": "Google Ads CPA rose from AUD 22.15 to AUD 25.64 (+AUD 3.49, +15.7%). Cost rose 11.3% (8,552 to 9,514) while conversions fell 3.9% (386.0 to 371.1).\n\nThe driver is higher CPC, not conversion rate. Blended CPC went from 1.295 to 1.469 (+13.4%). Using CPA = CPC / conv rate, that accounts for about +AUD 2.96 of the change. Blended conv rate slipped from 5.85% to 5.73%, worth about +AUD 0.52. That dip is mostly mix: each search campaign's own conv rate moved by 0.1 pt or less in either direction.\n\nThe CPC rise is concentrated in Nov 12-15 and hits only the three search campaigns:\n- Nonbrand CPC went from about 2.22 to about 2.85 (cost +12%, clicks -3%, over the full week).\n- Brand CPC went from 0.47 to about 0.60.\n- Competitor CPC went from 2.65 to about 3.5.\n- Shopping CPC was flat at 0.54.\n\nNov 9-11 looked like the prior week. Nonbrand CPA went from about 55 to about 70+ from Nov 12. Search impression share and budget-lost share were flat, so this is a cost-per-click shift, not lost volume.\n\nThe cause is not determinable from this data. The only change in the log is an RSA headline edit on Nov 12 at 10:45 PT, which coincides with the jump. But the edit did not lower conv rate, and nothing here shows how it would raise CPC across unrelated campaigns. The likely suspects are auction pressure or competitor activity, and the auction data to check this is not provided. The negative-keyword changes all predate the comparison weeks.",
+  "causes": [
+   {
+    "change_event_id": "cl-8zty-chg-0006",
+    "cause": "RSA headline change to 'Winter Sale Now On' (Nov 12, 10:45 PT)",
+    "label": "cannot_be_determined",
+    "evidence": "CPC jumped from Nov 12, matching the timing, but conv rate did not fall, the jump also hit unrelated campaigns, and no ad-level or auction data is provided to link the edit to the CPC rise."
+   },
+   {
+    "change_event_id": "cl-8zty-chg-0001",
+    "cause": "Negative 'cheap' added to NonBrand | Category (Sep 28)",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks by 5+ weeks, and nonbrand CPA stayed around 55-57 through Nov 8 before jumping on Nov 12."
+   },
+   {
+    "change_event_id": "cl-8zty-chg-0002",
+    "cause": "Negative 'free' (broad) added to Brand | Exact (Oct 3)",
+    "label": "ruled_out",
+    "evidence": "Brand CPA was stable at about 4.9-5.0 for weeks after the change and the shift only appeared on Nov 12."
+   },
+   {
+    "change_event_id": "cl-8zty-chg-0003",
+    "cause": "Negative 'cheap' added to SRCH_Comp (Oct 7)",
+    "label": "ruled_out",
+    "evidence": "It predates the window, and SRCH_Comp CPA held at about 110-113 until the Nov 12 CPC jump."
+   },
+   {
+    "change_event_id": "cl-8zty-chg-0004",
+    "cause": "Negative 'free' (broad) added to SRCH_Comp (Oct 9)",
+    "label": "ruled_out",
+    "evidence": "It predates the window, and SRCH_Comp metrics were stable for the following four weeks."
+   },
+   {
+    "change_event_id": "cl-8zty-chg-0005",
+    "cause": "Negative 'cheap' added to NonBrand | Category (Oct 17)",
+    "label": "ruled_out",
+    "evidence": "It was made about 3.5 weeks before the change, and nonbrand CPC and CPA were flat in the Oct 19, Oct 26 and Nov 2 weeks."
+   }
+  ],
+  "contributions": {
+   "total_change": 3.49,
+   "parts": [
+    {
+     "driver": "Higher blended CPC (1.295 to 1.469), held at prior conv rate",
+     "value": 2.96
+    },
+    {
+     "driver": "Lower blended conv rate (5.85% to 5.73%), mostly mix",
+     "value": 0.52
+    }
+   ],
+   "remainder": 0.01
+  }
+ }
+}

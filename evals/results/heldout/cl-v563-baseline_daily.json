@@ -1,0 +1,36 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from $30.12 to $32.67 (+$2.54, +8.4%). Cost fell 2.4% ($9,680 to $9,452), but conversions fell 10% (321.35 to 289.36). Almost all of the loss came from SRCH_Generic_Broad. Its conversions dropped from 98.73 to 67.23, its conversion rate from 3.07% to 2.16%, and its CPA from $57.92 to $81.95. Clicks (-3.2%) and cost (-3.7%) barely moved, so this was a conversion-rate problem, not a traffic or spend problem. Daily data shows Generic Broad stable through 12-01 (CPA about $59-60, conv rate about 3.0%). From 12-02 onward its CPA was $93-109 and conv rate about 1.7-1.85%. That lines up with the 12-02 final-URL change (/pricing to /pricing-v2), which is the most likely cause, though this is inferred from timing. GA4 google/cpc key events fell from 295.7 to 265.7, so the drop is real and not a tracking artifact. Holding Generic Broad's conv rate at the prior week's level would have given a CPA of about $29.75, so this one campaign explains about +$2.91 of the +$2.54. The other campaigns were stable, and their small movements net to about -$0.37. The 11-30 switch to Target CPA is not supported as the cause, because 11-30 and 12-01 performed normally. Recommend checking or reverting the pricing-v2 landing page.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-v563-chg-0008\",\n      \"cause\": \"Generic Broad final URL changed to /pricing-v2\",\n      \"label\": \"supported\",\n      \"evidence\": \"Generic Broad conv rate fell from about 3.0% to 1.7-1.85% starting 12-02, the day of the change, and stayed low through 12-06 with clicks steady; GA4 google/cpc key events fell by a similar amount. This is inferred from timing, not proven.\"\n    },\n    {\n      \"change_event_id\": \"cl-v563-chg-0007\",\n      \"cause\": \"Generic Broad switched to Target CPA (38)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"After the 11-30 change, Generic Broad ran normally on 11-30 and 12-01 (CPA $58.61 and $59.62, conv rate about 3.0%) and cost and clicks stayed flat, so the deterioration began later, on 12-02.\"\n    },\n    {\n      \"change_event_id\": \"cl-v563-chg-0006\",\n      \"cause\": \"SRCH_Comp RSA headline changed to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"SRCH_Comp has only about 6 conversions a week, so its CPA moving from $146.93 to $153.35 (about 0.4 conversions) is noise and explains almost none of the blended change.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 2.54,\n    \"parts\": [\n      {\"driver\": \"SRCH_Generic_Broad conversion-rate drop (3.07% to 2.16%)\", \"value\": 2.91}\n    ],\n    \"remainder\": -0.37\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from $30.12 to $32.67 (+$2.54, +8.4%). Cost fell 2.4% ($9,680 to $9,452), but conversions fell 10% (321.35 to 289.36). Almost all of the loss came from SRCH_Generic_Broad. Its conversions dropped from 98.73 to 67.23, its conversion rate from 3.07% to 2.16%, and its CPA from $57.92 to $81.95. Clicks (-3.2%) and cost (-3.7%) barely moved, so this was a conversion-rate problem, not a traffic or spend problem. Daily data shows Generic Broad stable through 12-01 (CPA about $59-60, conv rate about 3.0%). From 12-02 onward its CPA was $93-109 and conv rate about 1.7-1.85%. That lines up with the 12-02 final-URL change (/pricing to /pricing-v2), which is the most likely cause, though this is inferred from timing. GA4 google/cpc key events fell from 295.7 to 265.7, so the drop is real and not a tracking artifact. Holding Generic Broad's conv rate at the prior week's level would have given a CPA of about $29.75, so this one campaign explains about +$2.91 of the +$2.54. The other campaigns were stable, and their small movements net to about -$0.37. The 11-30 switch to Target CPA is not supported as the cause, because 11-30 and 12-01 performed normally. Recommend checking or reverting the pricing-v2 landing page.",
+  "causes": [
+   {
+    "change_event_id": "cl-v563-chg-0008",
+    "cause": "Generic Broad final URL changed to /pricing-v2",
+    "label": "supported",
+    "evidence": "Generic Broad conv rate fell from about 3.0% to 1.7-1.85% starting 12-02, the day of the change, and stayed low through 12-06 with clicks steady; GA4 google/cpc key events fell by a similar amount. This is inferred from timing, not proven."
+   },
+   {
+    "change_event_id": "cl-v563-chg-0007",
+    "cause": "Generic Broad switched to Target CPA (38)",
+    "label": "ruled_out",
+    "evidence": "After the 11-30 change, Generic Broad ran normally on 11-30 and 12-01 (CPA $58.61 and $59.62, conv rate about 3.0%) and cost and clicks stayed flat, so the deterioration began later, on 12-02."
+   },
+   {
+    "change_event_id": "cl-v563-chg-0006",
+    "cause": "SRCH_Comp RSA headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "SRCH_Comp has only about 6 conversions a week, so its CPA moving from $146.93 to $153.35 (about 0.4 conversions) is noise and explains almost none of the blended change."
+   }
+  ],
+  "contributions": {
+   "total_change": 2.54,
+   "parts": [
+    {
+     "driver": "SRCH_Generic_Broad conversion-rate drop (3.07% to 2.16%)",
+     "value": 2.91
+    }
+   ],
+   "remainder": -0.37
+  }
+ }
+}

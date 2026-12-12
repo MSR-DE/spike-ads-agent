@@ -1,0 +1,40 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from \u00a316.45 (week of 7 Dec: \u00a37,632.10 / 464.07 conversions) to \u00a318.08 last week (\u00a38,158.18 / 451.26), up \u00a31.63 or +9.9%. Search - Generic explains all of it. Its CPA rose from \u00a336.82 to \u00a352.07 (+41%), with cost up from \u00a34,063.81 to \u00a34,620.57 while conversions fell from 110.37 to 88.74 on near-identical clicks (2,816 vs 2,829). Brand (\u00a35.22 to \u00a34.97), Shopping (\u00a320.53 to \u00a321.03) and Conquest (\u00a394.81 to \u00a397.86) were broadly flat.\\n\\nWithin Generic, CPC rose from \u00a31.44 to \u00a31.63 and conversion rate fell from 3.92% to 3.14%. Generic CPA was about \u00a337 on 14 and 15 Dec, then jumped to \u00a358 on 16 Dec and stayed at \u00a358-63 through 20 Dec. That timing matches the switch from Target CPA \u00a340 to Maximize Conversions, made 16 Dec 09:45 Sydney.\\n\\nDecomposition of the +\u00a31.63: Generic CPC increase +\u00a31.14, Generic conversion-rate drop +\u00a30.85, other campaigns and click volume -\u00a30.35. The Generic final-URL change (16 Dec 16:30 Sydney) landed the same day, so I can't separate its effect from the bidding change. The 21 Dec row is a partial week and is excluded. Recommend restoring a Target CPA and checking the pricing-v2 page.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-b33c-chg-0005\",\n      \"cause\": \"Search - Generic bidding strategy changed from Target CPA \u00a340 to Maximize Conversions\",\n      \"label\": \"supported\",\n      \"evidence\": \"Generic CPA jumped from about \u00a337 to \u00a358 on 16 Dec (the change was 16 Dec 09:45 Sydney) and stayed at \u00a358-63; weekly CPC rose from \u00a31.44 to \u00a31.63 on flat clicks.\"\n    },\n    {\n      \"change_event_id\": \"cl-b33c-chg-0006\",\n      \"cause\": \"Search - Generic final URL changed to /pricing-v2\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"Generic conversion rate fell from about 4.0% to 2.9% from 16 Dec, but the change was at 16:30 Sydney the same day as the bidding change, and the full-day drop on 16 Dec began before it, so the two can't be separated.\"\n    },\n    {\n      \"change_event_id\": \"cl-b33c-chg-0004\",\n      \"cause\": \"Conquest RSA #3 headline changed to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Conquest CPA moved only from \u00a394.81 to \u00a397.86 on about 11 conversions a week, within its prior \u00a394-101 range, and its spend is too small to move the blended CPA.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 1.633,\n    \"parts\": [\n      {\"driver\": \"Search - Generic CPC increase (\u00a31.44 to \u00a31.63)\", \"value\": 1.137},\n      {\"driver\": \"Search - Generic conversion rate decline (3.92% to 3.14%)\", \"value\": 0.846}\n    ],\n    \"remainder\": -0.350\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u00a316.45 (week of 7 Dec: \u00a37,632.10 / 464.07 conversions) to \u00a318.08 last week (\u00a38,158.18 / 451.26), up \u00a31.63 or +9.9%. Search - Generic explains all of it. Its CPA rose from \u00a336.82 to \u00a352.07 (+41%), with cost up from \u00a34,063.81 to \u00a34,620.57 while conversions fell from 110.37 to 88.74 on near-identical clicks (2,816 vs 2,829). Brand (\u00a35.22 to \u00a34.97), Shopping (\u00a320.53 to \u00a321.03) and Conquest (\u00a394.81 to \u00a397.86) were broadly flat.\n\nWithin Generic, CPC rose from \u00a31.44 to \u00a31.63 and conversion rate fell from 3.92% to 3.14%. Generic CPA was about \u00a337 on 14 and 15 Dec, then jumped to \u00a358 on 16 Dec and stayed at \u00a358-63 through 20 Dec. That timing matches the switch from Target CPA \u00a340 to Maximize Conversions, made 16 Dec 09:45 Sydney.\n\nDecomposition of the +\u00a31.63: Generic CPC increase +\u00a31.14, Generic conversion-rate drop +\u00a30.85, other campaigns and click volume -\u00a30.35. The Generic final-URL change (16 Dec 16:30 Sydney) landed the same day, so I can't separate its effect from the bidding change. The 21 Dec row is a partial week and is excluded. Recommend restoring a Target CPA and checking the pricing-v2 page.",
+  "causes": [
+   {
+    "change_event_id": "cl-b33c-chg-0005",
+    "cause": "Search - Generic bidding strategy changed from Target CPA \u00a340 to Maximize Conversions",
+    "label": "supported",
+    "evidence": "Generic CPA jumped from about \u00a337 to \u00a358 on 16 Dec (the change was 16 Dec 09:45 Sydney) and stayed at \u00a358-63; weekly CPC rose from \u00a31.44 to \u00a31.63 on flat clicks."
+   },
+   {
+    "change_event_id": "cl-b33c-chg-0006",
+    "cause": "Search - Generic final URL changed to /pricing-v2",
+    "label": "cannot_be_determined",
+    "evidence": "Generic conversion rate fell from about 4.0% to 2.9% from 16 Dec, but the change was at 16:30 Sydney the same day as the bidding change, and the full-day drop on 16 Dec began before it, so the two can't be separated."
+   },
+   {
+    "change_event_id": "cl-b33c-chg-0004",
+    "cause": "Conquest RSA #3 headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Conquest CPA moved only from \u00a394.81 to \u00a397.86 on about 11 conversions a week, within its prior \u00a394-101 range, and its spend is too small to move the blended CPA."
+   }
+  ],
+  "contributions": {
+   "total_change": 1.633,
+   "parts": [
+    {
+     "driver": "Search - Generic CPC increase (\u00a31.44 to \u00a31.63)",
+     "value": 1.137
+    },
+    {
+     "driver": "Search - Generic conversion rate decline (3.92% to 3.14%)",
+     "value": 0.846
+    }
+   ],
+   "remainder": -0.35
+  }
+ }
+}

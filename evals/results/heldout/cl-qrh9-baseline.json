@@ -1,0 +1,36 @@
+{
+ "raw": "{\"answer\": \"Google Ads CPA rose from $28.94 (Dec 7-13: $11,740.11 / 405.63 conv) to $31.81 (Dec 14-20: $11,394.87 / 358.18 conv), up $2.87 (+9.9%). The main driver was the Brand | Exact daily budget cut from $300 to $200 on Dec 16. Brand spend fell $467 (-19%) and Brand conversions fell 47 (264.89 to 217.76). Brand search impression share dropped from 89.9% to 73.2%, and budget-lost IS rose from 2.9% to 19.5%. Brand's own CPA barely changed ($9.17 to $9.00), so this is a mix effect. The cheapest conversions in the account were cut, so the blended CPA rose. Holding Brand at last-but-one week's cost and conversions would give a blended CPA of about $29.27, so the cut explains about $2.55 of the $2.87. The remaining ~$0.32 is mostly NonBrand | Category, whose CPA went from $74.04 to $78.07 as conversion rate slipped from 2.11% to 1.98%. Its CPC was flat ($1.56 to $1.55), and no change in the history explains it, so I can't attribute it. The Dec 10 competitor ad copy change is not a driver: Competitor CPA moved from $102.91 to $99.93 and its conversion rate from 2.21% to 2.31%. GA4 google/cpc key events fell from 377.97 to 333.41, consistent with fewer Brand conversions. The Dec 21 row is a partial week and was excluded.\", \"causes\": [{\"change_event_id\": \"cl-qrh9-chg-0005\", \"cause\": \"Brand | Exact daily budget cut $300 to $200 (Dec 16)\", \"label\": \"supported\", \"evidence\": \"Brand cost fell $467 and conversions fell about 47 at a flat ~$9 CPA, with budget-lost IS up from 2.9% to 19.5%, which explains about $2.55 of the $2.87 CPA increase through mix shift.\"}, {\"change_event_id\": \"cl-qrh9-chg-0004\", \"cause\": \"Competitor RSA #3 headline change to 'Winter Sale Now On' (Dec 10)\", \"label\": \"ruled_out\", \"evidence\": \"Competitor CPA improved slightly ($102.91 to $99.93) and conversion rate rose from 2.21% to 2.31% on under 1% of conversions, so it did not raise blended CPA.\"}, {\"change_event_id\": null, \"cause\": \"NonBrand | Category CPA drift ($74.04 to $78.07)\", \"label\": \"cannot_be_determined\", \"evidence\": \"Conversion rate slipped from 2.11% to 1.98% with flat CPC and no change-history entry in the period, so the cause cannot be identified from this data; it accounts for most of the ~$0.32 remainder.\"}], \"contributions\": {\"total_change\": 2.87, \"parts\": [{\"driver\": \"Brand | Exact budget cut (lost low-CPA Brand conversions, mix shift)\", \"value\": 2.55}], \"remainder\": 0.32}}",
+ "parsed": {
+  "answer": "Google Ads CPA rose from $28.94 (Dec 7-13: $11,740.11 / 405.63 conv) to $31.81 (Dec 14-20: $11,394.87 / 358.18 conv), up $2.87 (+9.9%). The main driver was the Brand | Exact daily budget cut from $300 to $200 on Dec 16. Brand spend fell $467 (-19%) and Brand conversions fell 47 (264.89 to 217.76). Brand search impression share dropped from 89.9% to 73.2%, and budget-lost IS rose from 2.9% to 19.5%. Brand's own CPA barely changed ($9.17 to $9.00), so this is a mix effect. The cheapest conversions in the account were cut, so the blended CPA rose. Holding Brand at last-but-one week's cost and conversions would give a blended CPA of about $29.27, so the cut explains about $2.55 of the $2.87. The remaining ~$0.32 is mostly NonBrand | Category, whose CPA went from $74.04 to $78.07 as conversion rate slipped from 2.11% to 1.98%. Its CPC was flat ($1.56 to $1.55), and no change in the history explains it, so I can't attribute it. The Dec 10 competitor ad copy change is not a driver: Competitor CPA moved from $102.91 to $99.93 and its conversion rate from 2.21% to 2.31%. GA4 google/cpc key events fell from 377.97 to 333.41, consistent with fewer Brand conversions. The Dec 21 row is a partial week and was excluded.",
+  "causes": [
+   {
+    "change_event_id": "cl-qrh9-chg-0005",
+    "cause": "Brand | Exact daily budget cut $300 to $200 (Dec 16)",
+    "label": "supported",
+    "evidence": "Brand cost fell $467 and conversions fell about 47 at a flat ~$9 CPA, with budget-lost IS up from 2.9% to 19.5%, which explains about $2.55 of the $2.87 CPA increase through mix shift."
+   },
+   {
+    "change_event_id": "cl-qrh9-chg-0004",
+    "cause": "Competitor RSA #3 headline change to 'Winter Sale Now On' (Dec 10)",
+    "label": "ruled_out",
+    "evidence": "Competitor CPA improved slightly ($102.91 to $99.93) and conversion rate rose from 2.21% to 2.31% on under 1% of conversions, so it did not raise blended CPA."
+   },
+   {
+    "change_event_id": null,
+    "cause": "NonBrand | Category CPA drift ($74.04 to $78.07)",
+    "label": "cannot_be_determined",
+    "evidence": "Conversion rate slipped from 2.11% to 1.98% with flat CPC and no change-history entry in the period, so the cause cannot be identified from this data; it accounts for most of the ~$0.32 remainder."
+   }
+  ],
+  "contributions": {
+   "total_change": 2.87,
+   "parts": [
+    {
+     "driver": "Brand | Exact budget cut (lost low-CPA Brand conversions, mix shift)",
+     "value": 2.55
+    }
+   ],
+   "remainder": 0.32
+  }
+ }
+}

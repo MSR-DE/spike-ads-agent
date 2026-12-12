@@ -1,0 +1,95 @@
+{
+ "final_args": {
+  "answer_markdown": "Blended cost per conversion rose from $21.24 [F373] to $24.34 [F374], a change of $3.10 [F375] or 14.6% [F376]. The cause is the SRCH_Comp daily budget increase on 24 Nov. It shifted spend into a campaign that costs far more per conversion than the rest of the account.\n\n| Driver | Contribution to CPA change |\n|---|---|\n| SRCH_Comp extra spend (budget increase) | $3.78 [F661] |\n| SRCH_Comp extra conversions (partly offsets) | -$0.93 [F663] |\n| All other campaigns combined | $0.25 [F665] |\n| Unexplained remainder | -$0.00 [F667] |\n| **Total** | **$3.10 [F660]** |\n\n- **Budget change:** SRCH_Comp's daily budget went from $60.00 [F451] to $180.00 [F452] on Tuesday 24 Nov. Its weekly cost rose from $679.40 [F165] to $2186.00 [F176].\n- **Conversions:** SRCH_Comp conversions rose from 8.02 [F168] to 24.28 [F179].\n- **SRCH_Comp's own CPA:** about $90.03 [F180], against an account CPA of $21.24 [F5] the week before. More of its spend therefore pulls the blended average up.\n- **Event study:** In the days after the budget change, SRCH_Comp's cost per day was up 250.4% [F510]. The control campaigns were up 1.1% [F543]. SRCH_Comp's own CPA rose only 2.0% [F514], so the CPA rise comes from the extra volume at a high CPA, not from the campaign getting less efficient.\n- **Other campaigns:** Brand, Category, Solutions and Shopping were broadly flat. Their combined contribution is small.\n- **Ads vs GA4:** GA4 google / cpc key events rose 4.1% [F470], the same as Ads conversions at 4.1% [F469]. No tracking changes were logged in the window.\n\n**What to tell the client**\nCost per conversion rose because we tripled the daily budget on the competitor-keyword campaign. That brought in about 16 more conversions [F190] but at roughly $90 each [F180]. Every other campaign held steady. If the competitor campaign's CPA of about $90 is above target, we can trim its budget or tighten its targeting. Otherwise the higher blended CPA is the expected price of the extra volume.",
+  "causes": [
+   {
+    "cause": "SRCH_Comp daily budget increase (60 to 180) on 24 Nov added high-CPA volume and lifted the blended CPA",
+    "label": "supported",
+    "change_event_ids": [
+     "cl-bhdj-chg-0007"
+    ],
+    "evidence": "Timing matches: the budget changed on 24 Nov, inside last_week. SRCH_Comp cost per day rose far more than the controls, and its budget-lost impression share fell. The SRCH_Comp spend effect is the main contribution to the CPA change. SRCH_Comp's own CPA moved only slightly, so the effect comes from volume and mix.",
+    "figure_ids": [
+     "F451",
+     "F452",
+     "F165",
+     "F176",
+     "F510",
+     "F543",
+     "F514",
+     "F661",
+     "F663",
+     "F377",
+     "F387",
+     "F180"
+    ]
+   },
+   {
+    "cause": "SRCH_Comp RSA #3 ad copy change on 19 Nov ('Winter Sale Now On')",
+    "label": "cannot_be_determined",
+    "change_event_ids": [
+     "cl-bhdj-chg-0006"
+    ],
+    "evidence": "The change was made on 19 Nov, in the week before last_week. It affects the same campaign as the budget change, and its after-window overlaps the budget change. The two effects cannot be cleanly separated. SRCH_Comp's own CPA moved only slightly, so any copy effect on CPA looks small, but this is not conclusive.",
+    "figure_ids": [
+     "F644",
+     "F600",
+     "F514",
+     "F640"
+    ]
+   },
+   {
+    "cause": "Other campaigns (Brand, NonBrand Category, NonBrand Solutions, Shopping) changing efficiency",
+    "label": "ruled_out",
+    "change_event_ids": [],
+    "evidence": "Their combined contribution is small, and none had a logged change in the window.",
+    "figure_ids": [
+     "F665",
+     "F391",
+     "F405",
+     "F419",
+     "F433"
+    ]
+   },
+   {
+    "cause": "Ads vs GA4 tracking or measurement change",
+    "label": "ruled_out",
+    "change_event_ids": [],
+    "evidence": "GA4 google / cpc key events moved in line with Ads conversions, and no tracking changes were logged in the window.",
+    "figure_ids": [
+     "F469",
+     "F470",
+     "F471"
+    ]
+   }
+  ],
+  "contribution_check": {
+   "total_change_figure": "F660",
+   "parts": [
+    {
+     "driver": "SRCH_Comp extra spend (budget increase)",
+     "figure": "F661"
+    },
+    {
+     "driver": "SRCH_Comp extra conversions",
+     "figure": "F663"
+    },
+    {
+     "driver": "All other campaigns combined",
+     "figure": "F665"
+    }
+   ],
+   "remainder_figure": "F667"
+  },
+  "gaps": [
+   "The 19 Nov ad copy change (cl-bhdj-chg-0006) and the 24 Nov budget change (cl-bhdj-chg-0007) hit the same campaign (SRCH_Comp) and their analysis windows overlap, so any ad-copy effect cannot be fully separated from the budget effect.",
+   "The 24 Nov event study uses only 5 post-change days, with the change day excluded, so the sample is small.",
+   "SRCH_Comp's conversion counts are low (8.02 conversions in the baseline week), so its own CPA is noisy.",
+   "Ads and GA4 count conversions differently. Only directions and relative changes were compared, and the Ads figures were checked against GA4 google / cpc only. Organic and other paid traffic were not added to the Ads numbers.",
+   "The decomposition covers all campaigns, including Shopping. The Search-only CPA was not decomposed separately.",
+   "No web search was done, so no public context is included."
+  ]
+ },
+ "answer": "Blended cost per conversion rose from $21.24 [F373] to $24.34 [F374], a change of $3.10 [F375] or 14.6% [F376]. The cause is the SRCH_Comp daily budget increase on 24 Nov. It shifted spend into a campaign that costs far more per conversion than the rest of the account.\n\n| Driver | Contribution to CPA change |\n|---|---|\n| SRCH_Comp extra spend (budget increase) | $3.78 [F661] |\n| SRCH_Comp extra conversions (partly offsets) | -$0.93 [F663] |\n| All other campaigns combined | $0.25 [F665] |\n| Unexplained remainder | -$0.00 [F667] |\n| **Total** | **$3.10 [F660]** |\n\n- **Budget change:** SRCH_Comp's daily budget went from $60.00 [F451] to $180.00 [F452] on Tuesday 24 Nov. Its weekly cost rose from $679.40 [F165] to $2186.00 [F176].\n- **Conversions:** SRCH_Comp conversions rose from 8.02 [F168] to 24.28 [F179].\n- **SRCH_Comp's own CPA:** about $90.03 [F180], against an account CPA of $21.24 [F5] the week before. More of its spend therefore pulls the blended average up.\n- **Event study:** In the days after the budget change, SRCH_Comp's cost per day was up 250.4% [F510]. The control campaigns were up 1.1% [F543]. SRCH_Comp's own CPA rose only 2.0% [F514], so the CPA rise comes from the extra volume at a high CPA, not from the campaign getting less efficient.\n- **Other campaigns:** Brand, Category, Solutions and Shopping were broadly flat. Their combined contribution is small.\n- **Ads vs GA4:** GA4 google / cpc key events rose 4.1% [F470], the same as Ads conversions at 4.1% [F469]. No tracking changes were logged in the window.\n\n**What to tell the client**\nCost per conversion rose because we tripled the daily budget on the competitor-keyword campaign. That brought in about 16 more conversions [F190] but at roughly $90 each [F180]. Every other campaign held steady. If the competitor campaign's CPA of about $90 is above target, we can trim its budget or tighten its targeting. Otherwise the higher blended CPA is the expected price of the extra volume.\n\n### Cause labels\n- **SUPPORTED**: SRCH_Comp daily budget increase (60 to 180) on 24 Nov added high-CPA volume and lifted the blended CPA. Timing matches: the budget changed on 24 Nov, inside last_week. SRCH_Comp cost per day rose far more than the controls, and its budget-lost impression share fell. The SRCH_Comp spend effect is the main contribution to the CPA change. SRCH_Comp's own CPA moved only slightly, so the effect comes from volume and mix. (change events: cl-bhdj-chg-0007)\n- **CANNOT BE DETERMINED**: SRCH_Comp RSA #3 ad copy change on 19 Nov ('Winter Sale Now On'). The change was made on 19 Nov, in the week before last_week. It affects the same campaign as the budget change, and its after-window overlaps the budget change. The two effects cannot be cleanly separated. SRCH_Comp's own CPA moved only slightly, so any copy effect on CPA looks small, but this is not conclusive. (change events: cl-bhdj-chg-0006)\n- **RULED OUT**: Other campaigns (Brand, NonBrand Category, NonBrand Solutions, Shopping) changing efficiency. Their combined contribution is small, and none had a logged change in the window.\n- **RULED OUT**: Ads vs GA4 tracking or measurement change. GA4 google / cpc key events moved in line with Ads conversions, and no tracking changes were logged in the window.\n\n_Contribution check: parts + remainder = 3.1003, total change = 3.1003 \u2192 adds up._\n\n### Gaps and assumptions\n- The 19 Nov ad copy change (cl-bhdj-chg-0006) and the 24 Nov budget change (cl-bhdj-chg-0007) hit the same campaign (SRCH_Comp) and their analysis windows overlap, so any ad-copy effect cannot be fully separated from the budget effect.\n- The 24 Nov event study uses only 5 post-change days, with the change day excluded, so the sample is small.\n- SRCH_Comp's conversion counts are low (8.02 conversions in the baseline week), so its own CPA is noisy.\n- Ads and GA4 count conversions differently. Only directions and relative changes were compared, and the Ads figures were checked against GA4 google / cpc only. Organic and other paid traffic were not added to the Ads numbers.\n- The decomposition covers all campaigns, including Shopping. The Search-only CPA was not decomposed separately.\n- No web search was done, so no public context is included.\n\n### Sources (client `cl-bhdj`)\n- **R2** `compare_periods(dataset=\"ads_campaign\", current=\"last_week\", baseline=\"week_before\", group_by=[\"campaign\"])`\n  - **F5** = 21.24 USD \u00b7 Total (all matching rows) \u00b7 baseline \u00b7 cost_per_conversion \u00b7 `sum(cost) / sum(conversions)` \u00b7 2026-11-16 to 2026-11-22 \u00b7 rows (70): cl-bhdj-adscamp-000421, cl-bhdj-adscamp-000422, cl-bhdj-adscamp-000423, ... (+67 more; full list: GET /sessions/<session>/figures/<F>)\n  - **F165** = 679.40 USD \u00b7 groups \u00b7 SRCH_Comp \u00b7 baseline \u00b7 cost \u00b7 `sum(cost)` \u00b7 2026-11-16 to 2026-11-22 \u00b7 rows (14): cl-bhdj-adscamp-000425, cl-bhdj-adscamp-000426, cl-bhdj-adscamp-000435, ... (+11 more; full list: GET /sessions/<session>/figures/<F>)\n  - **F168** = 8.02 \u00b7 groups \u00b7 SRCH_Comp \u00b7 baseline \u00b7 conversions \u00b7 `sum(conversions)` \u00b7 2026-11-16 to 2026-11-22 \u00b7 rows (14): cl-bhdj-adscamp-000425, cl-bhdj-adscamp-000426, cl-bhdj-adscamp-000435, ... (+11 more; full list: GET /sessions/<session>/figures/<F>)\n  - **F176** = 2186.00 USD \u00b7 groups \u00b7 SRCH_Comp \u00b7 current \u00b7 cost \u00b7 `sum(cost)` \u00b7 2026-11-23 to 2026-11-29 \u00b7 rows (14): cl-bhdj-adscamp-000495, cl-bhdj-adscamp-000496, cl-bhdj-adscamp-000505, ... (+11 more; full list: GET /sessions/<session>/figures/<F>)\n  - **F179** = 24.28 \u00b7 groups \u00b7 SRCH_Comp \u00b7 current \u00b7 conversions \u00b7 `sum(conversions)` \u00b7 2026-11-23 to 2026-11-29 \u00b7 rows (14): cl-bhdj-adscamp-000495, cl-bhdj-adscamp-000496, cl-bhdj-adscamp-000505, ... (+11 more; full list: GET /sessions/<session>/figures/<F>)\n  - **F180** = 90.03 USD \u00b7 groups \u00b7 SRCH_Comp \u00b7 current \u00b7 cost_per_conversion \u00b7 `sum(cost) / sum(conversions)` \u00b7 2026-11-23 to 2026-11-29 \u00b7 rows (14): cl-bhdj-adscamp-000495, cl-bhdj-adscamp-000496, cl-bhdj-adscamp-000505, ... (+11 more; full list: GET /sessions/<session>/figures/<F>)\n  - **F190** = 16.26 \u00b7 groups \u00b7 SRCH_Comp \u00b7 change \u00b7 conversions \u00b7 `current - baseline (percentage points for _pp)` \u00b7 rows (28): cl-bhdj-adscamp-000425, cl-bhdj-adscamp-000426, cl-bhdj-adscamp-000435, ... (+25 more; full list: GET /sessions/<session>/figures/<F>)\n- **R4** `decompose_change(metric=\"cost_per_conversion\", dataset=\"ads_campaign\", dimension=[\"campaign\"], current=\"last_week\", baseline=\"week_before\")`\n  - **F373** = 21.24 \u00b7 Aggregate cost_per_conversion \u00b7 baseline \u00b7 rows (140): cl-bhdj-adscamp-000421, cl-bhdj-adscamp-000422, cl-bhdj-adscamp-000423, ... (+137 more; full list: GET /sessions/<session>/figures/<F>)\n  - **F374** = 24.34 \u00b7 Aggregate cost_per_conversion \u00b7 current \u00b7 rows (140): cl-bhdj-adscamp-000421, cl-bhdj-adscamp-000422, cl-bhdj-adscamp-000423, ... (+137 more; full list: GET /sessions/<session>/figures/<F>)\n  - **F375** = 3.10 \u00b7 Aggregate cost_per_conversion \u00b7 change \u00b7 `current - baseline` \u00b7 rows (140): cl-bhdj-adscamp-000421, cl-bhdj-adscamp-000422, cl-bhdj-adscamp-000423, ... (+137 more; full list: GET /sessions/<session>/figures/<F>)\n  - **F376** = 14.6 % \u00b7 Aggregate cost_per_conversion \u00b7 change_pct \u00b7 `100 * (current - baseline) / baseline` \u00b7 rows (140): cl-bhdj-adscamp-000421, cl-bhdj-adscamp-000422, cl-bhdj-adscamp-000423, ... (+137 more; full list: GET /sessions/<session>/figures/<F>)\n- **R5** `get_change_history(period=\"2026-11-09..2026-11-29\")`\n  - **F451** = 60.00 USD \u00b7 events \u00b7 cl-bhdj-chg-0007 \u00b7 old_value_numbers \u00b7 change events: cl-bhdj-chg-0007\n  - **F452** = 180.00 USD \u00b7 events \u00b7 cl-bhdj-chg-0007 \u00b7 new_value_numbers \u00b7 change events: cl-bhdj-chg-0007\n- **R6** `cross_check_ads_vs_ga4(current=\"last_week\", baseline=\"week_before\")`\n  - **F469** = 4.1 % \u00b7 Ads vs GA4 change \u00b7 ads_conversions_change_pct \u00b7 `100 * (current - baseline) / baseline of Ads conversions`\n  - **F470** = 4.1 % \u00b7 Ads vs GA4 change \u00b7 ga4_google_cpc_key_events_change_pct \u00b7 `100 * (current - baseline) / baseline of GA4 google/cpc key events`\n- **R7** `analyze_change_event(change_event_id=\"cl-bhdj-chg-0007\")`\n  - **F510** = 250.4 % \u00b7 Affected campaigns \u00b7 shift \u00b7 cost_per_day_change_pct \u00b7 `100 * (after - before) / before (rates: after - before in percentage points, keys ending _pp)`\n  - **F514** = 2.0 % \u00b7 Affected campaigns \u00b7 shift \u00b7 cost_per_conversion_change_pct \u00b7 `100 * (after - before) / before (rates: after - before in percentage points, keys ending _pp)`\n  - **F543** = 1.1 % \u00b7 Control (untouched campaigns of the same type) \u00b7 shift \u00b7 cost_per_day_change_pct \u00b7 `100 * (after - before) / before (rates: after - before in percentage points, keys ending _pp)`\n- **R8** `analyze_change_event(change_event_id=\"cl-bhdj-chg-0006\")`\n  - **F589** = 90.29 USD \u00b7 Affected campaigns \u00b7 after \u00b7 cost_per_conversion \u00b7 `sum(cost) / sum(conversions)` \u00b7 2026-11-20 to 2026-11-26 \u00b7 rows (14): cl-bhdj-adscamp-000465, cl-bhdj-adscamp-000466, cl-bhdj-adscamp-000475, ... (+11 more; full list: GET /sessions/<session>/figures/<F>)\n- **R9** `attribute_contributions(decomposition_result_id=\"R4\", drivers=[{\"driver\": \"SRCH_Comp budget increase (spend/volume)\", \"segments\": [\"SRCH_Comp\"], \"part\": \"numerator\"}, {\"driver\": \"SRCH_Comp conversions mix\", \"segments\": [\"SRCH_Comp\"], \"part\": \"denominator\"}, {\"driver\": \"All other campaigns\", \"segments\": [\"Search - Brand\", \"NonBrand | Solutions\", \"NonBrand | Category\", \"PMax-free Shopping | Catalog\"]}])`\n  - **F660** = 3.10 USD \u00b7 Total change \u00b7 value \u00b7 `total change from R4`\n  - **F661** = 3.78 USD \u00b7 drivers \u00b7 SRCH_Comp budget increase (spend/volume) \u00b7 contribution \u00b7 `sum of numerator Shapley contributions of ['SRCH_Comp'] from R4` \u00b7 rows (28): cl-bhdj-adscamp-000425, cl-bhdj-adscamp-000426, cl-bhdj-adscamp-000435, ... (+25 more; full list: GET /sessions/<session>/figures/<F>)\n  - **F663** = -0.93 USD \u00b7 drivers \u00b7 SRCH_Comp conversions mix \u00b7 contribution \u00b7 `sum of denominator Shapley contributions of ['SRCH_Comp'] from R4` \u00b7 rows (28): cl-bhdj-adscamp-000425, cl-bhdj-adscamp-000426, cl-bhdj-adscamp-000435, ... (+25 more; full list: GET /sessions/<session>/figures/<F>)\n  - **F665** = 0.25 USD \u00b7 drivers \u00b7 All other campaigns \u00b7 contribution \u00b7 `sum of total Shapley contributions of ['Search - Brand', 'NonBrand | Solutions', 'NonBrand | Category', 'PMax-free Shopping | Catalog'] from R4` \u00b7 rows (112): cl-bhdj-adscamp-000421, cl-bhdj-adscamp-000422, cl-bhdj-adscamp-000431, ... (+109 more; full list: GET /sessions/<session>/figures/<F>)\n  - **F666** = 8.0 % \u00b7 drivers \u00b7 All other campaigns \u00b7 share_of_change_pct \u00b7 `sum of total Shapley contributions of ['Search - Brand', 'NonBrand | Solutions', 'NonBrand | Category', 'PMax-free Shopping | Catalog'] from R4` \u00b7 rows (112): cl-bhdj-adscamp-000421, cl-bhdj-adscamp-000422, cl-bhdj-adscamp-000431, ... (+109 more; full list: GET /sessions/<session>/figures/<F>)\n  - **F667** = -0.00 USD \u00b7 Not attributed to any listed driver \u00b7 value \u00b7 `total change - sum of driver contributions (R4)`\n\n_Verifier: 26 numbers checked, 22 matched to their cited figure, 4 matched without a citation, 0 problems._",
+ "session_id": "eval-24d14b0d"
+}

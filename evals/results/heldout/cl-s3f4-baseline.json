@@ -1,0 +1,34 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from \u00a315.50 (week_before, 28 Dec\u20133 Jan) to \u00a319.95 (last_week, 4\u201310 Jan), up \u00a34.45 or +29%. Spend was almost flat (\u00a36,029.96 to \u00a36,123.85, +1.6%) and clicks rose 2% (7,232 to 7,379). Average CPC slipped from \u00a30.834 to \u00a30.830, which cut CPA by about \u00a30.07. The driver was conversions, which fell 21% (388.9 to 307.0), so conversion rate dropped from 5.38% to 4.16%. That accounts for about +\u00a34.52 of CPA. The drop is uniform across all four campaigns (Brand 10.06% to 7.85%, Generic 3.03% to 2.32%, PMax 2.42% to 1.91%, Conquest 1.72% to 1.41%), with no change in impression share, budget-lost share or CPC. That points to a measurement change, not performance. The Purchase conversion action was switched from MANY_PER_CLICK to ONE_PER_CLICK on 5 Jan, which removes repeat purchases from the same click. GA4 supports this: google/cpc key events rose slightly (360.2 to 362.1) and revenue rose (\u00a328.4k to \u00a329.3k) on higher sessions. Real demand did not fall. Caveat: this is attribution by elimination, since there is no daily data to confirm the exact switch point. Treat the CPA increase as largely a reporting artefact and compare with pre-change history on a like-for-like basis. The 31 Dec Conquest ad copy change is ruled out.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-s3f4-chg-0005\",\n      \"cause\": \"Purchase conversion counting changed from MANY_PER_CLICK to ONE_PER_CLICK\",\n      \"label\": \"supported\",\n      \"evidence\": \"Google Ads conversions fell about 21% across all four campaigns with flat spend, clicks, CPC and impression share, while GA4 google/cpc key events (360.2 to 362.1) and revenue rose, so the drop is in how conversions are counted, not in actual outcomes.\"\n    },\n    {\n      \"change_event_id\": \"cl-s3f4-chg-0004\",\n      \"cause\": \"Conquest RSA #3 headline changed to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"The change went live 31 Dec, inside week_before, when Conquest conversion rate was unchanged (1.72% vs 1.75%), and Conquest is under 3% of conversions, while Brand, Generic and PMax, which were not touched, fell by a similar proportion.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 4.445,\n    \"parts\": [\n      {\"driver\": \"Conversion rate drop (5.38% to 4.16%), consistent with the one-per-click counting change\", \"value\": 4.518},\n      {\"driver\": \"Lower average CPC (\u00a30.834 to \u00a30.830)\", \"value\": -0.073}\n    ],\n    \"remainder\": 0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u00a315.50 (week_before, 28 Dec\u20133 Jan) to \u00a319.95 (last_week, 4\u201310 Jan), up \u00a34.45 or +29%. Spend was almost flat (\u00a36,029.96 to \u00a36,123.85, +1.6%) and clicks rose 2% (7,232 to 7,379). Average CPC slipped from \u00a30.834 to \u00a30.830, which cut CPA by about \u00a30.07. The driver was conversions, which fell 21% (388.9 to 307.0), so conversion rate dropped from 5.38% to 4.16%. That accounts for about +\u00a34.52 of CPA. The drop is uniform across all four campaigns (Brand 10.06% to 7.85%, Generic 3.03% to 2.32%, PMax 2.42% to 1.91%, Conquest 1.72% to 1.41%), with no change in impression share, budget-lost share or CPC. That points to a measurement change, not performance. The Purchase conversion action was switched from MANY_PER_CLICK to ONE_PER_CLICK on 5 Jan, which removes repeat purchases from the same click. GA4 supports this: google/cpc key events rose slightly (360.2 to 362.1) and revenue rose (\u00a328.4k to \u00a329.3k) on higher sessions. Real demand did not fall. Caveat: this is attribution by elimination, since there is no daily data to confirm the exact switch point. Treat the CPA increase as largely a reporting artefact and compare with pre-change history on a like-for-like basis. The 31 Dec Conquest ad copy change is ruled out.",
+  "causes": [
+   {
+    "change_event_id": "cl-s3f4-chg-0005",
+    "cause": "Purchase conversion counting changed from MANY_PER_CLICK to ONE_PER_CLICK",
+    "label": "supported",
+    "evidence": "Google Ads conversions fell about 21% across all four campaigns with flat spend, clicks, CPC and impression share, while GA4 google/cpc key events (360.2 to 362.1) and revenue rose, so the drop is in how conversions are counted, not in actual outcomes."
+   },
+   {
+    "change_event_id": "cl-s3f4-chg-0004",
+    "cause": "Conquest RSA #3 headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "The change went live 31 Dec, inside week_before, when Conquest conversion rate was unchanged (1.72% vs 1.75%), and Conquest is under 3% of conversions, while Brand, Generic and PMax, which were not touched, fell by a similar proportion."
+   }
+  ],
+  "contributions": {
+   "total_change": 4.445,
+   "parts": [
+    {
+     "driver": "Conversion rate drop (5.38% to 4.16%), consistent with the one-per-click counting change",
+     "value": 4.518
+    },
+    {
+     "driver": "Lower average CPC (\u00a30.834 to \u00a30.830)",
+     "value": -0.073
+    }
+   ],
+   "remainder": 0
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA barely moved: \u00a319.24 in the week before (\u00a39,192.51 / 477.79 conv) to \u00a319.06 last week (\u00a39,032.25 / 473.77 conv), down \u00a30.18 (-0.9%). This is within normal weekly variation. Spend fell 1.7% and conversions fell 0.8%. Within-campaign CPA changes lowered the blended CPA by about \u00a30.32, partly offset by a +\u00a30.14 mix effect. Within-campaign effects: SRCH_Generic_Broad CPA fell \u00a338.65 to \u00a337.72 (-\u00a30.26 on blended CPA), Search - Competitor fell \u00a3118.24 to \u00a3113.46 (-\u00a30.10), NonBrand fell \u00a372.03 to \u00a369.93 (-\u00a30.04), and Brand was flat at about \u00a35.19 (-\u00a30.003). Shopping CPA rose \u00a319.27 to \u00a320.37 (+\u00a30.09). Mix added +\u00a30.14 because Shopping's share of conversions fell (8.2% to 8.0%) while NonBrand and Competitor shares rose slightly. Brand's share was unchanged (about 59.7%). Brand CPA is low, so the Brand share dominates the blended figure. The only change in the window was a Competitor RSA headline edit on 10 Dec, which falls inside the week_before, so its effect cannot be isolated. Competitor conversion rate moved from 2.38% to 2.45%, which is too small to attribute to the edit. GA4 google/cpc key events were stable (439.9 to 436.0). Conclusion: no real shift; the small improvement is routine campaign-level noise.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-8rf6-chg-0005\",\n      \"cause\": \"Competitor RSA #3 headline change to 'Winter Sale Now On' (10 Dec)\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"The edit landed at 10:35 UTC on 10 Dec, inside the week_before, so both weeks contain post-change data; Competitor CPA fell \u00a3118.24 to \u00a3113.46 and conversion rate moved 2.38% to 2.45%, but on about 10 conversions a week that is indistinguishable from noise.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": -0.175,\n    \"parts\": [\n      {\"driver\": \"SRCH_Generic_Broad CPA change\", \"value\": -0.263},\n      {\"driver\": \"Search - Competitor CPA change\", \"value\": -0.101},\n      {\"driver\": \"NonBrand | Solutions CPA change\", \"value\": -0.038},\n      {\"driver\": \"Brand | Exact CPA change\", \"value\": -0.003},\n      {\"driver\": \"Shopping - All Products CPA change\", \"value\": 0.089},\n      {\"driver\": \"Conversion mix shift between campaigns\", \"value\": 0.141}\n    ],\n    \"remainder\": 0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA barely moved: \u00a319.24 in the week before (\u00a39,192.51 / 477.79 conv) to \u00a319.06 last week (\u00a39,032.25 / 473.77 conv), down \u00a30.18 (-0.9%). This is within normal weekly variation. Spend fell 1.7% and conversions fell 0.8%. Within-campaign CPA changes lowered the blended CPA by about \u00a30.32, partly offset by a +\u00a30.14 mix effect. Within-campaign effects: SRCH_Generic_Broad CPA fell \u00a338.65 to \u00a337.72 (-\u00a30.26 on blended CPA), Search - Competitor fell \u00a3118.24 to \u00a3113.46 (-\u00a30.10), NonBrand fell \u00a372.03 to \u00a369.93 (-\u00a30.04), and Brand was flat at about \u00a35.19 (-\u00a30.003). Shopping CPA rose \u00a319.27 to \u00a320.37 (+\u00a30.09). Mix added +\u00a30.14 because Shopping's share of conversions fell (8.2% to 8.0%) while NonBrand and Competitor shares rose slightly. Brand's share was unchanged (about 59.7%). Brand CPA is low, so the Brand share dominates the blended figure. The only change in the window was a Competitor RSA headline edit on 10 Dec, which falls inside the week_before, so its effect cannot be isolated. Competitor conversion rate moved from 2.38% to 2.45%, which is too small to attribute to the edit. GA4 google/cpc key events were stable (439.9 to 436.0). Conclusion: no real shift; the small improvement is routine campaign-level noise.",
+  "causes": [
+   {
+    "change_event_id": "cl-8rf6-chg-0005",
+    "cause": "Competitor RSA #3 headline change to 'Winter Sale Now On' (10 Dec)",
+    "label": "cannot_be_determined",
+    "evidence": "The edit landed at 10:35 UTC on 10 Dec, inside the week_before, so both weeks contain post-change data; Competitor CPA fell \u00a3118.24 to \u00a3113.46 and conversion rate moved 2.38% to 2.45%, but on about 10 conversions a week that is indistinguishable from noise."
+   }
+  ],
+  "contributions": {
+   "total_change": -0.175,
+   "parts": [
+    {
+     "driver": "SRCH_Generic_Broad CPA change",
+     "value": -0.263
+    },
+    {
+     "driver": "Search - Competitor CPA change",
+     "value": -0.101
+    },
+    {
+     "driver": "NonBrand | Solutions CPA change",
+     "value": -0.038
+    },
+    {
+     "driver": "Brand | Exact CPA change",
+     "value": -0.003
+    },
+    {
+     "driver": "Shopping - All Products CPA change",
+     "value": 0.089
+    },
+    {
+     "driver": "Conversion mix shift between campaigns",
+     "value": 0.141
+    }
+   ],
+   "remainder": 0
+  }
+ }
+}

@@ -126,7 +126,8 @@ TOOL_SPECS: list[dict] = [
          "causes": {"type": "array", "items": {"type": "object", "properties": {
              "cause": {"type": "string"}, "label": {"type": "string", "enum": ["supported", "ruled_out", "cannot_be_determined"]},
              "evidence": {"type": "string"}, "figure_ids": {"type": "array", "items": {"type": "string"}},
-             "change_event_ids": {"type": "array", "items": {"type": "string"}}}, "required": ["cause", "label", "evidence"], "additionalProperties": False}},
+             "change_event_ids": {"type": "array", "items": {"type": "string"}, "description": "Only the change event(s) this cause is about. Overlapping events go in the evidence text, not here."}},
+            "required": ["cause", "label", "evidence"], "additionalProperties": False}},
          "contribution_check": {"type": "object", "description": "For a metric change: the total change figure, each driver's contribution figure and the remainder figure (from attribute_contributions).",
                                 "properties": {"total_change_figure": {"type": "string"}, "parts": {"type": "array", "items": {"type": "object", "properties": {"driver": {"type": "string"}, "figure": {"type": "string"}}, "required": ["driver", "figure"]}},
                                                "remainder_figure": {"type": "string"}}},

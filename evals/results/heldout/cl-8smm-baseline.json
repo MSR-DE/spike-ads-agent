@@ -1,0 +1,30 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads cost per conversion rose from \u20b920.37 to \u20b926.08 (+\u20b95.71, +28%) in the week of 23 Nov versus the week of 16 Nov. Cost fell from \u20b99,501 to \u20b98,956 and conversions fell from 466.5 to 343.4. The cause is a mix shift after the Brand | Exact daily budget cut from \u20b9300 to \u20b9200 (change cl-8smm-chg-0005, 23 Nov 14:15 Sydney). Brand spend fell from \u20b91,992 to \u20b91,321 and brand conversions fell from 352.2 to 228.8. Brand lost impression share to budget rose from 3.0% to 27.1%, and search impression share fell from 90.4% to 65.6%. Brand CPA was essentially unchanged (\u20b95.66 to \u20b95.78), so brand did not get less efficient. Instead, the account lost its cheapest conversions, which are about 75% cheaper than the non-brand average. Holding brand at last week's level, the blended CPA would have been about \u20b920.62. That puts about \u20b95.46 of the \u20b95.71 increase on the budget cut. The remaining \u20b90.25 is small non-brand drift, mainly Generic Broad CPA moving from \u20b976.49 to \u20b981.54 as its conversion rate slipped from 2.00% to 1.91%. Competitor, Services and Shopping CPAs were flat. GA4 agrees: google/cpc key events fell from 425 to 314, while other channels were flat, which points to a real volume loss rather than a tracking fault. The 30 Nov row is a partial week outside the comparison and was excluded. If brand volume matters, restoring the budget would bring blended CPA back to around \u20b920-21.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-8smm-chg-0005\",\n      \"cause\": \"Brand | Exact daily budget cut 300 to 200\",\n      \"label\": \"supported\",\n      \"evidence\": \"Brand cost fell 33% and conversions fell 35% while brand CPA stayed flat (5.66 to 5.78). Budget-lost IS rose from 3.0% to 27.1%, and the mix shift away from cheap brand conversions explains about \u20b95.46 of the \u20b95.71 CPA rise.\"\n    },\n    {\n      \"change_event_id\": \"cl-8smm-chg-0004\",\n      \"cause\": \"Competitor RSA #3 headline change to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"The change was made on 19 Nov, in the earlier week, and Competitor CPA was flat (129.92 to 130.60) with conversion rate flat (2.16% to 2.17%).\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 5.71,\n    \"parts\": [\n      {\"driver\": \"Brand | Exact budget cut (mix shift away from low-CPA brand conversions)\", \"value\": 5.46}\n    ],\n    \"remainder\": 0.25\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads cost per conversion rose from \u20b920.37 to \u20b926.08 (+\u20b95.71, +28%) in the week of 23 Nov versus the week of 16 Nov. Cost fell from \u20b99,501 to \u20b98,956 and conversions fell from 466.5 to 343.4. The cause is a mix shift after the Brand | Exact daily budget cut from \u20b9300 to \u20b9200 (change cl-8smm-chg-0005, 23 Nov 14:15 Sydney). Brand spend fell from \u20b91,992 to \u20b91,321 and brand conversions fell from 352.2 to 228.8. Brand lost impression share to budget rose from 3.0% to 27.1%, and search impression share fell from 90.4% to 65.6%. Brand CPA was essentially unchanged (\u20b95.66 to \u20b95.78), so brand did not get less efficient. Instead, the account lost its cheapest conversions, which are about 75% cheaper than the non-brand average. Holding brand at last week's level, the blended CPA would have been about \u20b920.62. That puts about \u20b95.46 of the \u20b95.71 increase on the budget cut. The remaining \u20b90.25 is small non-brand drift, mainly Generic Broad CPA moving from \u20b976.49 to \u20b981.54 as its conversion rate slipped from 2.00% to 1.91%. Competitor, Services and Shopping CPAs were flat. GA4 agrees: google/cpc key events fell from 425 to 314, while other channels were flat, which points to a real volume loss rather than a tracking fault. The 30 Nov row is a partial week outside the comparison and was excluded. If brand volume matters, restoring the budget would bring blended CPA back to around \u20b920-21.",
+  "causes": [
+   {
+    "change_event_id": "cl-8smm-chg-0005",
+    "cause": "Brand | Exact daily budget cut 300 to 200",
+    "label": "supported",
+    "evidence": "Brand cost fell 33% and conversions fell 35% while brand CPA stayed flat (5.66 to 5.78). Budget-lost IS rose from 3.0% to 27.1%, and the mix shift away from cheap brand conversions explains about \u20b95.46 of the \u20b95.71 CPA rise."
+   },
+   {
+    "change_event_id": "cl-8smm-chg-0004",
+    "cause": "Competitor RSA #3 headline change to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "The change was made on 19 Nov, in the earlier week, and Competitor CPA was flat (129.92 to 130.60) with conversion rate flat (2.16% to 2.17%)."
+   }
+  ],
+  "contributions": {
+   "total_change": 5.71,
+   "parts": [
+    {
+     "driver": "Brand | Exact budget cut (mix shift away from low-CPA brand conversions)",
+     "value": 5.46
+    }
+   ],
+   "remainder": 0.25
+  }
+ }
+}

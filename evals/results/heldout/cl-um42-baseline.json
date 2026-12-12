@@ -1,0 +1,36 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from $26.46 (cost $10,202.10 / 385.60 conv) to $26.78 (cost $9,956.21 / 371.83 conv), +$0.32 (+1.2%). Almost all of the damage is in NonBrand | Category. Its conversions fell from 113.72 to 86.59 and its CPA rose from $59.63 to $74.49 (+25%). Its conversion rate fell from 3.83% to 3.02%, while clicks (2,968 to 2,865), CPC ($2.28 to $2.25), impression share (55.1% to 54.8%) and budget-lost IS (9.8% to 10.1%) were roughly flat. That points to a post-click or conversion problem, not auction pressure or spend. If NonBrand had held its 3.83% conversion rate, it would have had about 109.8 conversions and blended CPA would have been about $25.21. So the NonBrand conversion-rate drop added about +$1.57 to blended CPA. The other campaigns offset about -$1.25: Brand conversions rose from 215.49 to 226.48 and PMax from 46.76 to 49.24, and NonBrand spend fell about $332. The likely candidate is the Category RSA final URL change to /pricing-v2 on Jan 7 (11:15 ET, Thursday). The data is weekly only, so I can't confirm it caused the drop. GA4 google/cpc key events fell only from 354.4 to 344.0 and revenue from $28.4k to $27.0k (-5%), which is consistent with a NonBrand conversion drop partly offset by gains elsewhere. Recommend checking daily NonBrand conversion rate before and after Jan 7 and reviewing the new landing page and its conversion tracking.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-um42-chg-0008\",\n      \"cause\": \"Category RSA #1 final URL changed to /pricing-v2 (Jan 7)\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"The change landed mid-week in the same campaign whose conversion rate fell (3.83% to 3.02%), but weekly data can't separate pre- and post-change days, so causation is unproven.\"\n    },\n    {\n      \"change_event_id\": \"cl-um42-chg-0007\",\n      \"cause\": \"Competitor RSA #3 headline changed to 'Winter Sale Now On' (Dec 30)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Competitor CPA improved from $81.41 to $79.15 and its conversion rate edged up from 2.35% to 2.40%, and with only about 9.5 conversions it cannot explain the blended move.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Auction/volume pressure (CPC, impression share, budget)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"NonBrand CPC ($2.28 to $2.25), search IS (55.1% to 54.8%) and budget-lost IS (9.8% to 10.1%) were essentially flat, so the CPA rise is a conversion-rate effect, not a cost effect.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 0.32,\n    \"parts\": [\n      {\"driver\": \"NonBrand | Category conversion-rate decline (3.83% to 3.02%)\", \"value\": 1.57}\n    ],\n    \"remainder\": -1.25\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from $26.46 (cost $10,202.10 / 385.60 conv) to $26.78 (cost $9,956.21 / 371.83 conv), +$0.32 (+1.2%). Almost all of the damage is in NonBrand | Category. Its conversions fell from 113.72 to 86.59 and its CPA rose from $59.63 to $74.49 (+25%). Its conversion rate fell from 3.83% to 3.02%, while clicks (2,968 to 2,865), CPC ($2.28 to $2.25), impression share (55.1% to 54.8%) and budget-lost IS (9.8% to 10.1%) were roughly flat. That points to a post-click or conversion problem, not auction pressure or spend. If NonBrand had held its 3.83% conversion rate, it would have had about 109.8 conversions and blended CPA would have been about $25.21. So the NonBrand conversion-rate drop added about +$1.57 to blended CPA. The other campaigns offset about -$1.25: Brand conversions rose from 215.49 to 226.48 and PMax from 46.76 to 49.24, and NonBrand spend fell about $332. The likely candidate is the Category RSA final URL change to /pricing-v2 on Jan 7 (11:15 ET, Thursday). The data is weekly only, so I can't confirm it caused the drop. GA4 google/cpc key events fell only from 354.4 to 344.0 and revenue from $28.4k to $27.0k (-5%), which is consistent with a NonBrand conversion drop partly offset by gains elsewhere. Recommend checking daily NonBrand conversion rate before and after Jan 7 and reviewing the new landing page and its conversion tracking.",
+  "causes": [
+   {
+    "change_event_id": "cl-um42-chg-0008",
+    "cause": "Category RSA #1 final URL changed to /pricing-v2 (Jan 7)",
+    "label": "cannot_be_determined",
+    "evidence": "The change landed mid-week in the same campaign whose conversion rate fell (3.83% to 3.02%), but weekly data can't separate pre- and post-change days, so causation is unproven."
+   },
+   {
+    "change_event_id": "cl-um42-chg-0007",
+    "cause": "Competitor RSA #3 headline changed to 'Winter Sale Now On' (Dec 30)",
+    "label": "ruled_out",
+    "evidence": "Competitor CPA improved from $81.41 to $79.15 and its conversion rate edged up from 2.35% to 2.40%, and with only about 9.5 conversions it cannot explain the blended move."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Auction/volume pressure (CPC, impression share, budget)",
+    "label": "ruled_out",
+    "evidence": "NonBrand CPC ($2.28 to $2.25), search IS (55.1% to 54.8%) and budget-lost IS (9.8% to 10.1%) were essentially flat, so the CPA rise is a conversion-rate effect, not a cost effect."
+   }
+  ],
+  "contributions": {
+   "total_change": 0.32,
+   "parts": [
+    {
+     "driver": "NonBrand | Category conversion-rate decline (3.83% to 3.02%)",
+     "value": 1.57
+    }
+   ],
+   "remainder": -1.25
+  }
+ }
+}

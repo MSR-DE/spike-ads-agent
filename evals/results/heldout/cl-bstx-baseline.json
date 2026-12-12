@@ -1,0 +1,34 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from $15.56 to $21.20 (+$5.65, +36%). This is almost entirely a measurement change, not worse performance. On Mon Nov 23 (13:15 ET) the Purchase conversion action was switched from MANY_PER_CLICK to ONE_PER_CLICK. Reported conversions fell 26.6% (550.76 to 404.29) while spend was flat ($8,568.90 to $8,572.81). Clicks (8,913 to 8,817), CPC ($0.96 to $0.97) and impression share were essentially unchanged. The drop is across all four campaigns at once: Brand 416.6 to 309.9, Generic 84.0 to 59.1, PMax-free Shopping 41.9 to 28.9, Competitor 8.3 to 6.3. Conversion rate fell from 6.18% to 4.59%, which accounts for about $5.41 of the increase. Slightly higher CPC accounts for about $0.24. GA4 shows no real decline: google/cpc key events were 501.97 vs 510.39 and revenue $40.1k vs $41.5k, both within normal weekly variation. Caveat: the change took effect partway through Monday, so a small amount of Monday's conversions may still be counted the old way. I would not cut bids or budgets in response. Report CPA on a like-for-like basis, or annotate the Nov 23 break in the trend.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-bstx-chg-0006\",\n      \"cause\": \"Purchase counting changed from many-per-click to one-per-click\",\n      \"label\": \"supported\",\n      \"evidence\": \"Made Nov 23 13:15 ET, it coincides with a uniform 26-35% conversion drop in every campaign while cost, clicks and CPC were flat and GA4 google/cpc key events held steady (502 vs 510).\"\n    },\n    {\n      \"change_event_id\": \"cl-bstx-chg-0005\",\n      \"cause\": \"Competitor RSA headline changed to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"The change went live Nov 19 and Competitor's conversion rate that week was flat (2.05% vs 1.99%). The later drop hit all campaigns, and Competitor is only about 7% of spend and 1.5% of conversions.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 5.65,\n    \"parts\": [\n      {\"driver\": \"Conversion rate drop (conversion counting change)\", \"value\": 5.41},\n      {\"driver\": \"Higher CPC\", \"value\": 0.24}\n    ],\n    \"remainder\": 0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from $15.56 to $21.20 (+$5.65, +36%). This is almost entirely a measurement change, not worse performance. On Mon Nov 23 (13:15 ET) the Purchase conversion action was switched from MANY_PER_CLICK to ONE_PER_CLICK. Reported conversions fell 26.6% (550.76 to 404.29) while spend was flat ($8,568.90 to $8,572.81). Clicks (8,913 to 8,817), CPC ($0.96 to $0.97) and impression share were essentially unchanged. The drop is across all four campaigns at once: Brand 416.6 to 309.9, Generic 84.0 to 59.1, PMax-free Shopping 41.9 to 28.9, Competitor 8.3 to 6.3. Conversion rate fell from 6.18% to 4.59%, which accounts for about $5.41 of the increase. Slightly higher CPC accounts for about $0.24. GA4 shows no real decline: google/cpc key events were 501.97 vs 510.39 and revenue $40.1k vs $41.5k, both within normal weekly variation. Caveat: the change took effect partway through Monday, so a small amount of Monday's conversions may still be counted the old way. I would not cut bids or budgets in response. Report CPA on a like-for-like basis, or annotate the Nov 23 break in the trend.",
+  "causes": [
+   {
+    "change_event_id": "cl-bstx-chg-0006",
+    "cause": "Purchase counting changed from many-per-click to one-per-click",
+    "label": "supported",
+    "evidence": "Made Nov 23 13:15 ET, it coincides with a uniform 26-35% conversion drop in every campaign while cost, clicks and CPC were flat and GA4 google/cpc key events held steady (502 vs 510)."
+   },
+   {
+    "change_event_id": "cl-bstx-chg-0005",
+    "cause": "Competitor RSA headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "The change went live Nov 19 and Competitor's conversion rate that week was flat (2.05% vs 1.99%). The later drop hit all campaigns, and Competitor is only about 7% of spend and 1.5% of conversions."
+   }
+  ],
+  "contributions": {
+   "total_change": 5.65,
+   "parts": [
+    {
+     "driver": "Conversion rate drop (conversion counting change)",
+     "value": 5.41
+    },
+    {
+     "driver": "Higher CPC",
+     "value": 0.24
+    }
+   ],
+   "remainder": 0
+  }
+ }
+}

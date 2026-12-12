@@ -8,3 +8,11 @@ __pycache__/
 var/
 *.db
 .DS_Store
+evals/generated/
+evals/results/*/state/
+evals/results/*/reports/
+evals/results/*/ref_reports/
+evals/results/*/ref_audit.jsonl
+reports/*
+!reports/README.md
+!reports/examples/

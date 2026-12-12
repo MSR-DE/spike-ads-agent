@@ -1,0 +1,30 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from 19.69 to 22.61 INR (+2.93, +14.9%). Cost rose from 8,720.16 to 9,666.62 (+10.9%) and conversions fell from 442.98 to 427.48 (-3.5%). Almost all of the rise comes from NonBrand | Category. Its cost went from 4,689.65 to 5,639.36 (+20%) on flat clicks (2,455 to 2,432). CPC rose from 1.91 to 2.32, conversion rate fell from 2.18% to 1.72%, and conversions fell from 53.47 to 41.91. Its CPA went from 87.71 to 134.56. The daily data puts the break on 16 Dec. NonBrand CPA was about 88 on 14-15 Dec, then 165, 162, 163, 168 and 153 on 16-20 Dec. The change history shows its bidding strategy moved from Target CPA (35.00) to Maximize Clicks on 16 Dec at 16:30 UTC (11:30 ET), which fits that timing. Holding NonBrand at last-but-one-week levels, the blended CPA would have been about 19.85, so NonBrand explains about +2.76 of the +2.93. The remaining +0.17 is small drift in the other campaigns: Brand 6.88 to 6.95, Conquest 119.91 to 121.31, PMax Shopping flat. The 12 Dec Conquest ad copy change shows no visible effect. Conquest conversion rate was 1.86% before and 1.81% after, and its CPA is about 120 in both weeks. GA4 google/cpc key events fell 3.7%, in line with the platform drop. Recommendation: revert NonBrand to a conversion-based strategy (Target CPA).\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-h7tq-chg-0008\",\n      \"cause\": \"NonBrand | Category bidding switched from Target CPA to Maximize Clicks\",\n      \"label\": \"supported\",\n      \"evidence\": \"NonBrand CPA jumped from about 88 (14-15 Dec) to 153-168 daily from 16 Dec, with CPC up from 1.91 to 2.32 and conversion rate down from 2.18% to 1.72% on flat clicks, which explains about +2.76 of the +2.93 blended CPA rise.\"\n    },\n    {\n      \"change_event_id\": \"cl-h7tq-chg-0007\",\n      \"cause\": \"Conquest RSA #3 headline change (Winter Sale)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Conquest conversion rate (1.86% to 1.81%) and CPA (119.91 to 121.31) were essentially unchanged after 12 Dec, and the campaign is under 10% of spend.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 2.93,\n    \"parts\": [\n      {\"driver\": \"NonBrand | Category efficiency drop (bidding strategy change 16 Dec)\", \"value\": 2.76}\n    ],\n    \"remainder\": 0.17\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from 19.69 to 22.61 INR (+2.93, +14.9%). Cost rose from 8,720.16 to 9,666.62 (+10.9%) and conversions fell from 442.98 to 427.48 (-3.5%). Almost all of the rise comes from NonBrand | Category. Its cost went from 4,689.65 to 5,639.36 (+20%) on flat clicks (2,455 to 2,432). CPC rose from 1.91 to 2.32, conversion rate fell from 2.18% to 1.72%, and conversions fell from 53.47 to 41.91. Its CPA went from 87.71 to 134.56. The daily data puts the break on 16 Dec. NonBrand CPA was about 88 on 14-15 Dec, then 165, 162, 163, 168 and 153 on 16-20 Dec. The change history shows its bidding strategy moved from Target CPA (35.00) to Maximize Clicks on 16 Dec at 16:30 UTC (11:30 ET), which fits that timing. Holding NonBrand at last-but-one-week levels, the blended CPA would have been about 19.85, so NonBrand explains about +2.76 of the +2.93. The remaining +0.17 is small drift in the other campaigns: Brand 6.88 to 6.95, Conquest 119.91 to 121.31, PMax Shopping flat. The 12 Dec Conquest ad copy change shows no visible effect. Conquest conversion rate was 1.86% before and 1.81% after, and its CPA is about 120 in both weeks. GA4 google/cpc key events fell 3.7%, in line with the platform drop. Recommendation: revert NonBrand to a conversion-based strategy (Target CPA).",
+  "causes": [
+   {
+    "change_event_id": "cl-h7tq-chg-0008",
+    "cause": "NonBrand | Category bidding switched from Target CPA to Maximize Clicks",
+    "label": "supported",
+    "evidence": "NonBrand CPA jumped from about 88 (14-15 Dec) to 153-168 daily from 16 Dec, with CPC up from 1.91 to 2.32 and conversion rate down from 2.18% to 1.72% on flat clicks, which explains about +2.76 of the +2.93 blended CPA rise."
+   },
+   {
+    "change_event_id": "cl-h7tq-chg-0007",
+    "cause": "Conquest RSA #3 headline change (Winter Sale)",
+    "label": "ruled_out",
+    "evidence": "Conquest conversion rate (1.86% to 1.81%) and CPA (119.91 to 121.31) were essentially unchanged after 12 Dec, and the campaign is under 10% of spend."
+   }
+  ],
+  "contributions": {
+   "total_change": 2.93,
+   "parts": [
+    {
+     "driver": "NonBrand | Category efficiency drop (bidding strategy change 16 Dec)",
+     "value": 2.76
+    }
+   ],
+   "remainder": 0.17
+  }
+ }
+}

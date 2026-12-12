@@ -1,0 +1,36 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from \u20b920.37 (\u20b99,501 / 466.5 conv) in the week of 16 Nov to \u20b926.08 (\u20b98,956 / 343.4 conv) last week, up \u20b95.71 (+28%). The driver is the Brand | Exact daily budget cut from \u20b9300 to \u20b9200 (change at 2026-11-23 03:15 UTC). Brand spend fell from \u20b91,992 to \u20b91,321 and brand conversions fell from 352 to 229. Brand budget-lost impression share went from 3% to 27%, and search impression share from 90% to 66%. Brand CPA itself was flat (\u20b95.66 \u2192 \u20b95.78), so brand did not get less efficient. It is the cheapest source of conversions, so the account lost its lowest-CPA volume while the \u20b9100+ CPA campaigns kept spending as before. Holding brand at last-but-one week's volume and keeping everything else as it was last week gives a CPA of about \u20b920.62. That means roughly \u20b95.46 of the \u20b95.71 increase is this mix shift. The remaining ~\u20b90.25 is mostly SRCH_Generic_Broad CPA drifting from \u20b976.49 to \u20b981.54 (conversion rate 2.00% \u2192 1.91%, CPC \u20b91.53 \u2192 \u20b91.56), which is small. GA4 agrees: google/cpc key events fell from 425 to 314, while the other channels were flat. The 19 Nov competitor ad copy change shows no effect (competitor CPA \u20b9129.92 \u2192 \u20b9130.60). I excluded the 2026-11-30 row because it is a partial week. If brand CPA of about \u20b96 is acceptable, restoring the \u20b9300 budget should bring blended CPA back to roughly \u20b920\u201321.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-8smm-chg-0005\",\n      \"cause\": \"Brand | Exact daily budget cut 300 \u2192 200\",\n      \"label\": \"supported\",\n      \"evidence\": \"Brand cost fell 34% and conversions 35% with brand CPA flat (~\u20b95.7), budget-lost IS rose from 3% to 27%, and the resulting loss of cheap brand conversions explains about \u20b95.46 of the \u20b95.71 CPA rise.\"\n    },\n    {\n      \"change_event_id\": \"cl-8smm-chg-0004\",\n      \"cause\": \"Competitor RSA #3 headline change (19 Nov)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Competitor CPA was \u20b9129.92 the week of the change and \u20b9130.60 the next, and the campaign is under 10 conversions a week, so it cannot account for the blended move.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"SRCH_Generic_Broad efficiency drift (no change event)\",\n      \"label\": \"supported\",\n      \"evidence\": \"Generic Broad CPA rose from \u20b976.49 to \u20b981.54 on a lower conversion rate, a minor contributor of about \u20b90.25 that sits mostly within normal weekly variation.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 5.71,\n    \"parts\": [\n      {\"driver\": \"Brand | Exact budget cut (loss of low-CPA brand volume / mix shift)\", \"value\": 5.46}\n    ],\n    \"remainder\": 0.25\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u20b920.37 (\u20b99,501 / 466.5 conv) in the week of 16 Nov to \u20b926.08 (\u20b98,956 / 343.4 conv) last week, up \u20b95.71 (+28%). The driver is the Brand | Exact daily budget cut from \u20b9300 to \u20b9200 (change at 2026-11-23 03:15 UTC). Brand spend fell from \u20b91,992 to \u20b91,321 and brand conversions fell from 352 to 229. Brand budget-lost impression share went from 3% to 27%, and search impression share from 90% to 66%. Brand CPA itself was flat (\u20b95.66 \u2192 \u20b95.78), so brand did not get less efficient. It is the cheapest source of conversions, so the account lost its lowest-CPA volume while the \u20b9100+ CPA campaigns kept spending as before. Holding brand at last-but-one week's volume and keeping everything else as it was last week gives a CPA of about \u20b920.62. That means roughly \u20b95.46 of the \u20b95.71 increase is this mix shift. The remaining ~\u20b90.25 is mostly SRCH_Generic_Broad CPA drifting from \u20b976.49 to \u20b981.54 (conversion rate 2.00% \u2192 1.91%, CPC \u20b91.53 \u2192 \u20b91.56), which is small. GA4 agrees: google/cpc key events fell from 425 to 314, while the other channels were flat. The 19 Nov competitor ad copy change shows no effect (competitor CPA \u20b9129.92 \u2192 \u20b9130.60). I excluded the 2026-11-30 row because it is a partial week. If brand CPA of about \u20b96 is acceptable, restoring the \u20b9300 budget should bring blended CPA back to roughly \u20b920\u201321.",
+  "causes": [
+   {
+    "change_event_id": "cl-8smm-chg-0005",
+    "cause": "Brand | Exact daily budget cut 300 \u2192 200",
+    "label": "supported",
+    "evidence": "Brand cost fell 34% and conversions 35% with brand CPA flat (~\u20b95.7), budget-lost IS rose from 3% to 27%, and the resulting loss of cheap brand conversions explains about \u20b95.46 of the \u20b95.71 CPA rise."
+   },
+   {
+    "change_event_id": "cl-8smm-chg-0004",
+    "cause": "Competitor RSA #3 headline change (19 Nov)",
+    "label": "ruled_out",
+    "evidence": "Competitor CPA was \u20b9129.92 the week of the change and \u20b9130.60 the next, and the campaign is under 10 conversions a week, so it cannot account for the blended move."
+   },
+   {
+    "change_event_id": null,
+    "cause": "SRCH_Generic_Broad efficiency drift (no change event)",
+    "label": "supported",
+    "evidence": "Generic Broad CPA rose from \u20b976.49 to \u20b981.54 on a lower conversion rate, a minor contributor of about \u20b90.25 that sits mostly within normal weekly variation."
+   }
+  ],
+  "contributions": {
+   "total_change": 5.71,
+   "parts": [
+    {
+     "driver": "Brand | Exact budget cut (loss of low-CPA brand volume / mix shift)",
+     "value": 5.46
+    }
+   ],
+   "remainder": 0.25
+  }
+ }
+}

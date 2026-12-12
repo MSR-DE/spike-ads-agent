@@ -1,0 +1,46 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Account-level Google Ads cost per conversion did not rise last week. It edged down from \u00a317.05 (\u00a38,566.47 / 502.34 conv) to \u00a316.88 (\u00a38,627.92 / 511.01 conv), a change of -\u00a30.17 (-1.0%). That small net move hides a real problem in NonBrand | Category. Its CPA jumped from \u00a357.25 to \u00a376.37 (+33%). Conversions fell from 54.60 to 41.63 (-24%) while cost (\u00a33,125.77 to \u00a33,179.24), clicks (+2%) and CPC (\u00a31.37) were flat. Conversion rate fell from 2.40% to 1.79%, well below its 2.39-2.50% range over the prior six weeks. Impression share and budget-lost share were unchanged, so this is not a traffic or budget issue. On a mix-adjusted basis, NonBrand added +\u00a30.46 to account CPA. Brand | Exact offset -\u00a30.52: conversions rose from 385.88 to 408.83 on +\u00a346.84 cost, with conversion rate back at 10.20% from a slightly low 9.81%. The other three campaigns netted -\u00a30.11. If NonBrand had held 2.40% conversion rate, account CPA would have been roughly \u00a316.4. Two changes on NonBrand | Category fell inside last week: the switch to Target CPA (Mon 14 Dec) and the final URL change (Wed 16 Dec). Weekly data cannot separate them or show which caused the conversion-rate drop, so check daily data, the landing page and conversion tracking. GA4 cannot confirm this at campaign level.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-9teb-chg-0007\",\n      \"cause\": \"NonBrand | Category switched to Target CPA 38\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"The change (08:45 PST Mon 14 Dec) coincides with NonBrand conversions falling 54.60 to 41.63 on flat cost and clicks, but a \u00a338 target should not raise CPA to \u00a376 and the final URL change overlaps it.\"\n    },\n    {\n      \"change_event_id\": \"cl-9teb-chg-0008\",\n      \"cause\": \"Category RSA #1 final URL changed to /pricing-v2\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"The change (16:30 PST Wed 16 Dec) is in the same campaign and week as the conversion-rate drop (2.40% to 1.79%), but weekly data cannot show whether the drop began before or after it.\"\n    },\n    {\n      \"change_event_id\": \"cl-9teb-chg-0006\",\n      \"cause\": \"Competitor RSA #3 headline changed to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"It happened on 9 Dec, in the week before, and Search - Competitor CPA was flat (\u00a3140.35 to \u00a3140.88) with conversion rate 1.60% to 1.58%, so it explains none of the change.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Brand | Exact conversion-rate recovery (no logged change)\",\n      \"label\": \"supported\",\n      \"evidence\": \"Brand conversions rose 385.88 to 408.83 on +\u00a346.84 cost (CPA \u00a35.56 to \u00a35.36), which lowered account CPA by about \u00a30.52 and masked the NonBrand deterioration.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": -0.169,\n    \"parts\": [\n      {\"driver\": \"NonBrand | Category (conversion drop, CPA \u00a357.25 to \u00a376.37)\", \"value\": 0.463},\n      {\"driver\": \"Brand | Exact (conversion gain, CPA \u00a35.56 to \u00a35.36)\", \"value\": -0.524}\n    ],\n    \"remainder\": -0.108\n  }\n}\n```",
+ "parsed": {
+  "answer": "Account-level Google Ads cost per conversion did not rise last week. It edged down from \u00a317.05 (\u00a38,566.47 / 502.34 conv) to \u00a316.88 (\u00a38,627.92 / 511.01 conv), a change of -\u00a30.17 (-1.0%). That small net move hides a real problem in NonBrand | Category. Its CPA jumped from \u00a357.25 to \u00a376.37 (+33%). Conversions fell from 54.60 to 41.63 (-24%) while cost (\u00a33,125.77 to \u00a33,179.24), clicks (+2%) and CPC (\u00a31.37) were flat. Conversion rate fell from 2.40% to 1.79%, well below its 2.39-2.50% range over the prior six weeks. Impression share and budget-lost share were unchanged, so this is not a traffic or budget issue. On a mix-adjusted basis, NonBrand added +\u00a30.46 to account CPA. Brand | Exact offset -\u00a30.52: conversions rose from 385.88 to 408.83 on +\u00a346.84 cost, with conversion rate back at 10.20% from a slightly low 9.81%. The other three campaigns netted -\u00a30.11. If NonBrand had held 2.40% conversion rate, account CPA would have been roughly \u00a316.4. Two changes on NonBrand | Category fell inside last week: the switch to Target CPA (Mon 14 Dec) and the final URL change (Wed 16 Dec). Weekly data cannot separate them or show which caused the conversion-rate drop, so check daily data, the landing page and conversion tracking. GA4 cannot confirm this at campaign level.",
+  "causes": [
+   {
+    "change_event_id": "cl-9teb-chg-0007",
+    "cause": "NonBrand | Category switched to Target CPA 38",
+    "label": "cannot_be_determined",
+    "evidence": "The change (08:45 PST Mon 14 Dec) coincides with NonBrand conversions falling 54.60 to 41.63 on flat cost and clicks, but a \u00a338 target should not raise CPA to \u00a376 and the final URL change overlaps it."
+   },
+   {
+    "change_event_id": "cl-9teb-chg-0008",
+    "cause": "Category RSA #1 final URL changed to /pricing-v2",
+    "label": "cannot_be_determined",
+    "evidence": "The change (16:30 PST Wed 16 Dec) is in the same campaign and week as the conversion-rate drop (2.40% to 1.79%), but weekly data cannot show whether the drop began before or after it."
+   },
+   {
+    "change_event_id": "cl-9teb-chg-0006",
+    "cause": "Competitor RSA #3 headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "It happened on 9 Dec, in the week before, and Search - Competitor CPA was flat (\u00a3140.35 to \u00a3140.88) with conversion rate 1.60% to 1.58%, so it explains none of the change."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Brand | Exact conversion-rate recovery (no logged change)",
+    "label": "supported",
+    "evidence": "Brand conversions rose 385.88 to 408.83 on +\u00a346.84 cost (CPA \u00a35.56 to \u00a35.36), which lowered account CPA by about \u00a30.52 and masked the NonBrand deterioration."
+   }
+  ],
+  "contributions": {
+   "total_change": -0.169,
+   "parts": [
+    {
+     "driver": "NonBrand | Category (conversion drop, CPA \u00a357.25 to \u00a376.37)",
+     "value": 0.463
+    },
+    {
+     "driver": "Brand | Exact (conversion gain, CPA \u00a35.56 to \u00a35.36)",
+     "value": -0.524
+    }
+   ],
+   "remainder": -0.108
+  }
+ }
+}

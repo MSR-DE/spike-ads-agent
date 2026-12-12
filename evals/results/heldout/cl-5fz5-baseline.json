@@ -1,0 +1,70 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from \u20b926.23 to \u20b928.56 (+\u20b92.33, +8.9%). Cost went from \u20b910,847.62 to \u20b912,153.39 (+12.0%), while conversions went from 413.53 to 425.52 (+2.9%). The driver was higher CPC. Blended CPC rose from \u20b91.26 to \u20b91.43 (+13.8%), which on its own adds about \u20b93.61 to CPA. Conversion rate improved from 4.80% to 5.02%, which offsets about \u20b91.28. Clicks fell 1.5% (8,609 to 8,478), so this is not a volume or budget effect. CPC rose in every search campaign: Brand 0.73\u21920.84, Competitor 2.68\u21923.17, Generic 1.52\u21921.78, Services 2.97\u21923.37. PMax Shopping was flat at 0.58\u21920.57. Search impression share and budget-lost share were flat in each campaign. Generic alone added about \u20b9721 of cost, the largest share of the increase. The data does not show why CPC rose across the board, for example auction competition or the new ad. The only change in the window is the RSA headline edit on 7 Jan (08:05 IST), and there is no ad-level or daily data to test it. All negative-keyword changes were made before the week_before, so they cannot explain the week-over-week move. The week before was also already elevated: CPA was \u20b924.99 on 21 Dec, and Brand conversions dipped that week.\",\n  \"causes\": [\n    {\"change_event_id\": \"cl-5fz5-chg-0007\", \"cause\": \"RSA headline change to 'Winter Sale Now On' (7 Jan, 08:05 IST)\", \"label\": \"cannot_be_determined\", \"evidence\": \"It falls inside last week, but the data is weekly and campaign-level with no ad-level or daily split, and CPC rose in all four search campaigns, not just one.\"},\n    {\"change_event_id\": \"cl-5fz5-chg-0001\", \"cause\": \"Negative 'jobs' (exact) added to Brand | Exact on 20 Nov\", \"label\": \"ruled_out\", \"evidence\": \"It was made weeks before either comparison week, so it was in force in both and cannot explain the change.\"},\n    {\"change_event_id\": \"cl-5fz5-chg-0002\", \"cause\": \"Negative 'jobs' (exact) added to Search - Competitor on 27 Nov\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks and was in force in both.\"},\n    {\"change_event_id\": \"cl-5fz5-chg-0003\", \"cause\": \"Negative 'jobs' (exact) added to Search - Generic on 29 Nov\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks and was in force in both.\"},\n    {\"change_event_id\": \"cl-5fz5-chg-0004\", \"cause\": \"Negative 'jobs' (exact) added to Search - Services on 5 Dec\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks and was in force in both.\"},\n    {\"change_event_id\": \"cl-5fz5-chg-0005\", \"cause\": \"Negative 'cheap' (phrase) added to Brand | Exact on 5 Dec\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks and was in force in both.\"},\n    {\"change_event_id\": \"cl-5fz5-chg-0006\", \"cause\": \"Negative 'cheap' (phrase) added to Brand | Exact on 10 Dec (duplicate of the 5 Dec entry)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks and was in force in both.\"},\n    {\"change_event_id\": null, \"cause\": \"Broad CPC inflation across search campaigns\", \"label\": \"supported\", \"evidence\": \"Blended CPC rose \u20b91.26 to \u20b91.43 (+13.8%) with flat impression share and a higher conversion rate, which accounts for about +\u20b93.61 of CPA; the underlying reason is not in the data.\"}\n  ],\n  \"contributions\": {\n    \"total_change\": 2.33,\n    \"parts\": [\n      {\"driver\": \"CPC increase (at prior-week conversion rate)\", \"value\": 3.61},\n      {\"driver\": \"Conversion rate improvement\", \"value\": -1.28}\n    ],\n    \"remainder\": 0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u20b926.23 to \u20b928.56 (+\u20b92.33, +8.9%). Cost went from \u20b910,847.62 to \u20b912,153.39 (+12.0%), while conversions went from 413.53 to 425.52 (+2.9%). The driver was higher CPC. Blended CPC rose from \u20b91.26 to \u20b91.43 (+13.8%), which on its own adds about \u20b93.61 to CPA. Conversion rate improved from 4.80% to 5.02%, which offsets about \u20b91.28. Clicks fell 1.5% (8,609 to 8,478), so this is not a volume or budget effect. CPC rose in every search campaign: Brand 0.73\u21920.84, Competitor 2.68\u21923.17, Generic 1.52\u21921.78, Services 2.97\u21923.37. PMax Shopping was flat at 0.58\u21920.57. Search impression share and budget-lost share were flat in each campaign. Generic alone added about \u20b9721 of cost, the largest share of the increase. The data does not show why CPC rose across the board, for example auction competition or the new ad. The only change in the window is the RSA headline edit on 7 Jan (08:05 IST), and there is no ad-level or daily data to test it. All negative-keyword changes were made before the week_before, so they cannot explain the week-over-week move. The week before was also already elevated: CPA was \u20b924.99 on 21 Dec, and Brand conversions dipped that week.",
+  "causes": [
+   {
+    "change_event_id": "cl-5fz5-chg-0007",
+    "cause": "RSA headline change to 'Winter Sale Now On' (7 Jan, 08:05 IST)",
+    "label": "cannot_be_determined",
+    "evidence": "It falls inside last week, but the data is weekly and campaign-level with no ad-level or daily split, and CPC rose in all four search campaigns, not just one."
+   },
+   {
+    "change_event_id": "cl-5fz5-chg-0001",
+    "cause": "Negative 'jobs' (exact) added to Brand | Exact on 20 Nov",
+    "label": "ruled_out",
+    "evidence": "It was made weeks before either comparison week, so it was in force in both and cannot explain the change."
+   },
+   {
+    "change_event_id": "cl-5fz5-chg-0002",
+    "cause": "Negative 'jobs' (exact) added to Search - Competitor on 27 Nov",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks and was in force in both."
+   },
+   {
+    "change_event_id": "cl-5fz5-chg-0003",
+    "cause": "Negative 'jobs' (exact) added to Search - Generic on 29 Nov",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks and was in force in both."
+   },
+   {
+    "change_event_id": "cl-5fz5-chg-0004",
+    "cause": "Negative 'jobs' (exact) added to Search - Services on 5 Dec",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks and was in force in both."
+   },
+   {
+    "change_event_id": "cl-5fz5-chg-0005",
+    "cause": "Negative 'cheap' (phrase) added to Brand | Exact on 5 Dec",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks and was in force in both."
+   },
+   {
+    "change_event_id": "cl-5fz5-chg-0006",
+    "cause": "Negative 'cheap' (phrase) added to Brand | Exact on 10 Dec (duplicate of the 5 Dec entry)",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks and was in force in both."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Broad CPC inflation across search campaigns",
+    "label": "supported",
+    "evidence": "Blended CPC rose \u20b91.26 to \u20b91.43 (+13.8%) with flat impression share and a higher conversion rate, which accounts for about +\u20b93.61 of CPA; the underlying reason is not in the data."
+   }
+  ],
+  "contributions": {
+   "total_change": 2.33,
+   "parts": [
+    {
+     "driver": "CPC increase (at prior-week conversion rate)",
+     "value": 3.61
+    },
+    {
+     "driver": "Conversion rate improvement",
+     "value": -1.28
+    }
+   ],
+   "remainder": 0
+  }
+ }
+}

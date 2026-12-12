@@ -10,7 +10,8 @@ def render_transcript(store: Store, session_id: str) -> str:
     row = store.get_session(session_id)
     evs = store.events(session_id)
     msgs, _, _ = store.load_state(session_id)
-    users = [m["content"] for m in msgs if m.get("role") == "user" and isinstance(m.get("content"), str)]
+    users = [m["content"] for m in msgs if m.get("role") == "user" and isinstance(m.get("content"), str)
+             and not m["content"].startswith(("[Format]", "[Verifier]"))]  # loop-internal nudges are not new turns
     out = [f"# Transcript: session `{session_id}`", "", f"- client: `{row['client_id']}`", f"- model: `{row['model']}`",
            f"- LLM usage: {json.dumps(row.get('usage', {}))}", ""]
     turn = 0

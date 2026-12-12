@@ -1,0 +1,30 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads cost per conversion rose from \u20ac18.01 to \u20ac19.46 (+\u20ac1.45, +8.1%). Cost went from \u20ac9,267.62 to \u20ac10,826.49 and conversions from 514.69 to 556.39. The cause is the Search - Competitor daily budget increase from \u20ac60 to \u20ac180 (change cl-f2ua-chg-0005, 14 Dec 09:30 IST). Competitor cost rose from \u20ac579 to \u20ac2,060 and conversions from 7.80 to 27.56. Its budget-lost impression share fell from 13.9% to 1.8%, and search impression share rose from 37.5% to 49.6%. Competitor CPA was flat (\u20ac74.24 to \u20ac74.73), so it did not get less efficient. It simply became a much larger share of spend at a CPA about 4x the account average. Holding Competitor at the prior week's volume, last week's CPA would have been about \u20ac17.42. The scale-up therefore added about +\u20ac2.04. The rest of the account offset about -\u20ac0.59. Brand improved from \u20ac7.72 to \u20ac7.57 as its conversion rate rose from 9.82% to 10.13%, and Shopping from \u20ac22.25 to \u20ac21.80. Generic Broad was roughly flat (\u20ac87.29 to \u20ac86.54). The 10 Dec Competitor ad copy change shows no effect: conversion rate was 2.19% before and 2.17% after. The extra Competitor spend of about \u20ac1,481 brought about 19.8 extra conversions, a marginal CPA of about \u20ac75. Whether that is acceptable depends on the CPA target. GA4 shows google/cpc key events up from 475 to 520, but it cannot attribute them to Competitor.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-f2ua-chg-0005\",\n      \"cause\": \"Competitor daily budget tripled (60 to 180)\",\n      \"label\": \"supported\",\n      \"evidence\": \"Competitor cost rose from \u20ac579 to \u20ac2,060 at a flat ~\u20ac74 CPA, budget-lost IS fell from 13.9% to 1.8%, and the mix shift adds about +\u20ac2.04 to blended CPA.\"\n    },\n    {\n      \"change_event_id\": \"cl-f2ua-chg-0004\",\n      \"cause\": \"Competitor RSA headline change ('Winter Sale Now On')\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Competitor conversion rate was 2.19% in the week of the change and 2.17% the week after, with CPA flat at \u20ac74.24 and \u20ac74.73, so there is no efficiency effect.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 1.4522,\n    \"parts\": [\n      {\"driver\": \"Competitor budget increase (mix shift to high-CPA spend)\", \"value\": 2.0424}\n    ],\n    \"remainder\": -0.5902\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads cost per conversion rose from \u20ac18.01 to \u20ac19.46 (+\u20ac1.45, +8.1%). Cost went from \u20ac9,267.62 to \u20ac10,826.49 and conversions from 514.69 to 556.39. The cause is the Search - Competitor daily budget increase from \u20ac60 to \u20ac180 (change cl-f2ua-chg-0005, 14 Dec 09:30 IST). Competitor cost rose from \u20ac579 to \u20ac2,060 and conversions from 7.80 to 27.56. Its budget-lost impression share fell from 13.9% to 1.8%, and search impression share rose from 37.5% to 49.6%. Competitor CPA was flat (\u20ac74.24 to \u20ac74.73), so it did not get less efficient. It simply became a much larger share of spend at a CPA about 4x the account average. Holding Competitor at the prior week's volume, last week's CPA would have been about \u20ac17.42. The scale-up therefore added about +\u20ac2.04. The rest of the account offset about -\u20ac0.59. Brand improved from \u20ac7.72 to \u20ac7.57 as its conversion rate rose from 9.82% to 10.13%, and Shopping from \u20ac22.25 to \u20ac21.80. Generic Broad was roughly flat (\u20ac87.29 to \u20ac86.54). The 10 Dec Competitor ad copy change shows no effect: conversion rate was 2.19% before and 2.17% after. The extra Competitor spend of about \u20ac1,481 brought about 19.8 extra conversions, a marginal CPA of about \u20ac75. Whether that is acceptable depends on the CPA target. GA4 shows google/cpc key events up from 475 to 520, but it cannot attribute them to Competitor.",
+  "causes": [
+   {
+    "change_event_id": "cl-f2ua-chg-0005",
+    "cause": "Competitor daily budget tripled (60 to 180)",
+    "label": "supported",
+    "evidence": "Competitor cost rose from \u20ac579 to \u20ac2,060 at a flat ~\u20ac74 CPA, budget-lost IS fell from 13.9% to 1.8%, and the mix shift adds about +\u20ac2.04 to blended CPA."
+   },
+   {
+    "change_event_id": "cl-f2ua-chg-0004",
+    "cause": "Competitor RSA headline change ('Winter Sale Now On')",
+    "label": "ruled_out",
+    "evidence": "Competitor conversion rate was 2.19% in the week of the change and 2.17% the week after, with CPA flat at \u20ac74.24 and \u20ac74.73, so there is no efficiency effect."
+   }
+  ],
+  "contributions": {
+   "total_change": 1.4522,
+   "parts": [
+    {
+     "driver": "Competitor budget increase (mix shift to high-CPA spend)",
+     "value": 2.0424
+    }
+   ],
+   "remainder": -0.5902
+  }
+ }
+}

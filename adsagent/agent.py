@@ -29,6 +29,8 @@ from adsagent.verifier import redact_unverified
 
 MAX_FINAL_ATTEMPTS = 3
 _END = object()
+FORMAT_NUDGE = ("[Format] Submit that reply through the final_answer tool: the same text in answer_markdown (every number cited as [Fn]), "
+                "causes with label, change_event_ids and figure_ids, contribution_check with figure IDs, and gaps. Do not change any number.")
 
 
 @dataclass
@@ -206,10 +208,12 @@ class AgentService:
         tb.final_attempts = 0
         tools = tb.specs()
         last_rejection = None
-        for step in range(self.settings.max_steps_per_turn + MAX_FINAL_ATTEMPTS):
+        force_next = False  # set when the model replied in plain text: next call must submit it via final_answer
+        for step in range(self.settings.max_steps_per_turn + MAX_FINAL_ATTEMPTS + 1):
             await self._absorb_pending(s)
             over_budget = s.usage.usd >= self.settings.max_usd_per_session
-            force_final = step >= self.settings.max_steps_per_turn or over_budget
+            force_final = step >= self.settings.max_steps_per_turn or over_budget or force_next
+            force_next = False
             if force_final and step == self.settings.max_steps_per_turn:
                 await self._emit(s, {"type": "status", "message": "Step limit reached: asking for the final answer with the evidence gathered so far."})
             if over_budget:
@@ -227,15 +231,22 @@ class AgentService:
                 s.usage.add(self._search_usage)
                 self._search_usage = None
             msg = resp.choices[0].message
-            assistant: dict[str, Any] = {"role": "assistant", "content": msg.content or ""}
+            model_msg: dict[str, Any] = {"role": "assistant", "content": msg.content or ""}
             if msg.tool_calls:
-                assistant["tool_calls"] = [{"id": tc.id, "type": "function", "function": {"name": tc.function.name, "arguments": tc.function.arguments or "{}"}} for tc in msg.tool_calls]
-            s.messages.append(assistant)
+                model_msg["tool_calls"] = [{"id": tc.id, "type": "function", "function": {"name": tc.function.name, "arguments": tc.function.arguments or "{}"}} for tc in msg.tool_calls]
+            s.messages.append(model_msg)
             has_final = any(tc.function.name == "final_answer" for tc in (msg.tool_calls or []))
-            if msg.content and msg.content.strip() and not has_final:
+            if msg.content and msg.content.strip() and msg.tool_calls and not has_final:
                 await self._emit(s, {"type": "narration", "message": msg.content.strip()})
+            if not msg.tool_calls and not force_final and (msg.content or "").strip():
+                # Plain-text reply: ask for it once more through final_answer, so causes, labels and the
+                # contribution check arrive as structured fields the verifier can check.
+                s.messages.append({"role": "user", "content": FORMAT_NUDGE})
+                await self._emit(s, {"type": "status", "message": "Submitting the draft answer for verification"})
+                force_next = True
+                continue
             if not msg.tool_calls:
-                # Plain-text reply: verify it like a final answer.
+                # Plain-text reply even when final_answer was required: verify it like a final answer.
                 calls = [("auto-final", "final_answer", {"answer_markdown": msg.content or ""})]
             else:
                 calls = []
@@ -304,7 +315,7 @@ def _short_args(args: dict) -> dict:
 
 
 def _cacheable(messages: list[dict]) -> list[dict]:
-    """Mark the conversation prefix as cacheable (Anthropic-style prompt caching, passed through by the proxy)."""
+    """Mark the conversation prefix as cacheable (prompt caching, passed through by the proxy)."""
     if not messages:
         return messages
     out = [dict(m) for m in messages]

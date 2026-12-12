@@ -1,0 +1,36 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads cost per conversion rose from $27.86 to $29.87 (+$2.01, +7.2%). Cost fell about 1% ($10,458 to $10,341) while conversions fell 7.8% (375.4 to 346.2), so this is a conversion problem, not a cost problem. It is concentrated in Search - Generic. Its conversions dropped from 57.8 to 36.2, and its CPA rose from $115.02 to $180.63. Clicks (2,799 to 2,746) and CPC ($2.38 both weeks) were flat, so conversion rate fell from 2.07% to 1.32%. Daily data shows the break starts on 12-01. Generic conversion rate was 1.89% on 11-30, then 1.17%, 1.22%, 1.39%, 1.20%, 1.15% and 1.11% from 12-01 to 12-06. That matches the 12-01 change of Generic RSA #1's final URL to /pricing-v2. This is timing-based evidence; the data cannot prove the new page is the cause. The change was logged at 11:00 ET, yet the whole of 12-01 already looks low. GA4 supports a real drop: google/cpc key events fell 6.8% (349.1 to 325.2) on only 2.6% fewer sessions. If Generic had held last week's conversion rate, blended CPA would have been about $28.20. That means the Generic conversion-rate drop explains about $1.67 of the $2.01 increase. The remaining $0.34 is small movement in Brand and the other campaigns. Brand conversion rate eased from 9.43% to 9.19%, offset slightly by Comp. Recommendation: check the pricing-v2 page (tracking, load, form, message match) and consider reverting.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-52y5-chg-0005\",\n      \"cause\": \"Generic RSA #1 final URL changed to /pricing-v2\",\n      \"label\": \"supported\",\n      \"evidence\": \"Generic conversion rate fell from about 2.0% to 1.1-1.4% starting 12-01 with flat clicks and CPC, and GA4 google/cpc key events fell 6.8% on 2.6% fewer sessions.\"\n    },\n    {\n      \"change_event_id\": \"cl-52y5-chg-0004\",\n      \"cause\": \"SRCH_Comp RSA #3 headline changed to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"SRCH_Comp CPA improved from $155.80 to $149.03 and its conversion rate rose from 1.58% to 1.64%, and the campaign is under 8% of spend, so it did not raise blended CPA.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Residual movement in Brand, Comp and Shopping\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"About $0.34 of the change comes from small weekly shifts, such as Brand conversion rate easing from 9.43% to 9.19%, with no change event attached.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 2.01,\n    \"parts\": [\n      {\"driver\": \"Search - Generic conversion rate drop (2.07% to 1.32%)\", \"value\": 1.67}\n    ],\n    \"remainder\": 0.34\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads cost per conversion rose from $27.86 to $29.87 (+$2.01, +7.2%). Cost fell about 1% ($10,458 to $10,341) while conversions fell 7.8% (375.4 to 346.2), so this is a conversion problem, not a cost problem. It is concentrated in Search - Generic. Its conversions dropped from 57.8 to 36.2, and its CPA rose from $115.02 to $180.63. Clicks (2,799 to 2,746) and CPC ($2.38 both weeks) were flat, so conversion rate fell from 2.07% to 1.32%. Daily data shows the break starts on 12-01. Generic conversion rate was 1.89% on 11-30, then 1.17%, 1.22%, 1.39%, 1.20%, 1.15% and 1.11% from 12-01 to 12-06. That matches the 12-01 change of Generic RSA #1's final URL to /pricing-v2. This is timing-based evidence; the data cannot prove the new page is the cause. The change was logged at 11:00 ET, yet the whole of 12-01 already looks low. GA4 supports a real drop: google/cpc key events fell 6.8% (349.1 to 325.2) on only 2.6% fewer sessions. If Generic had held last week's conversion rate, blended CPA would have been about $28.20. That means the Generic conversion-rate drop explains about $1.67 of the $2.01 increase. The remaining $0.34 is small movement in Brand and the other campaigns. Brand conversion rate eased from 9.43% to 9.19%, offset slightly by Comp. Recommendation: check the pricing-v2 page (tracking, load, form, message match) and consider reverting.",
+  "causes": [
+   {
+    "change_event_id": "cl-52y5-chg-0005",
+    "cause": "Generic RSA #1 final URL changed to /pricing-v2",
+    "label": "supported",
+    "evidence": "Generic conversion rate fell from about 2.0% to 1.1-1.4% starting 12-01 with flat clicks and CPC, and GA4 google/cpc key events fell 6.8% on 2.6% fewer sessions."
+   },
+   {
+    "change_event_id": "cl-52y5-chg-0004",
+    "cause": "SRCH_Comp RSA #3 headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "SRCH_Comp CPA improved from $155.80 to $149.03 and its conversion rate rose from 1.58% to 1.64%, and the campaign is under 8% of spend, so it did not raise blended CPA."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Residual movement in Brand, Comp and Shopping",
+    "label": "cannot_be_determined",
+    "evidence": "About $0.34 of the change comes from small weekly shifts, such as Brand conversion rate easing from 9.43% to 9.19%, with no change event attached."
+   }
+  ],
+  "contributions": {
+   "total_change": 2.01,
+   "parts": [
+    {
+     "driver": "Search - Generic conversion rate drop (2.07% to 1.32%)",
+     "value": 1.67
+    }
+   ],
+   "remainder": 0.34
+  }
+ }
+}

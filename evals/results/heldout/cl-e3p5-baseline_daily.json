@@ -1,0 +1,40 @@
+{
+ "raw": "{\n  \"answer\": \"Blended Google Ads cost per conversion rose from \u00a324.39 to \u00a329.07 (+\u00a34.69, +19%). Cost was \u00a38,309.64 in the week before and \u00a39,332.82 last week. Conversions fell from 340.75 to 321.03. Search - Generic explains the whole increase. Its cost rose from \u00a35,181 to \u00a36,215 on flat clicks (3,508 to 3,533), so CPC went from \u00a31.48 to \u00a31.76. Its conversions fell from 72.4 to 49.9 as conversion rate dropped from 2.06% to 1.41%, and its CPA went from \u00a371.55 to \u00a3124.57. Brand, PMax-free Shopping and SRCH_Comp were stable (CPA \u00a37.18, \u00a316.61 and \u00a394.70). Decomposing the blended change: the Generic CPC rise adds about \u00a33.11, the Generic conversion-rate drop adds about \u00a31.74, and everything else nets to about -\u00a30.16. Impressions (90.8k to 90.4k) and search impression share (55.5% to 54.9%) were flat, so this was not an auction or demand shift. Two Generic changes were made on Dec 14 within 75 minutes of each other: the switch from Target CPA \u00a340 to Maximize Conversions, and the final URL change to /pricing-v2. The CPC rise fits the bidding change. The conversion-rate drop fits either change, and the daily data cannot separate them. GA4 agrees: google/cpc sessions were flat (7,406 to 7,381) while key events fell 6.5%. I excluded the 12-21 row because it is outside last_week.\",\n  \"causes\": [\n    {\"change_event_id\": \"cl-e3p5-chg-0005\", \"cause\": \"Generic bidding strategy Target CPA \u00a340 to Maximize Conversions\", \"label\": \"supported\", \"evidence\": \"Generic CPC rose \u00a31.48 to \u00a31.76 (+\u00a33.11 of the CPA change) while clicks, impressions and impression share stayed flat, and the Dec 14 change timestamp matches the daily break.\"},\n    {\"change_event_id\": \"cl-e3p5-chg-0006\", \"cause\": \"Generic RSA #2 final URL changed to /pricing-v2\", \"label\": \"cannot_be_determined\", \"evidence\": \"Generic conversion rate fell 2.06% to 1.41% from Dec 14, but this change was made 75 minutes after the bidding change and the daily data cannot separate the two.\"},\n    {\"change_event_id\": \"cl-e3p5-chg-0004\", \"cause\": \"SRCH_Comp RSA headline changed to 'Winter Sale Now On'\", \"label\": \"ruled_out\", \"evidence\": \"SRCH_Comp CPA moved only from \u00a392.88 to \u00a394.70 and its conversion rate from 2.31% to 2.24%, with cost and conversions essentially flat, so it contributes almost nothing to the blended change.\"}\n  ],\n  \"contributions\": {\n    \"total_change\": 4.69,\n    \"parts\": [\n      {\"driver\": \"Search - Generic CPC increase (\u00a31.48 to \u00a31.76)\", \"value\": 3.11},\n      {\"driver\": \"Search - Generic conversion rate decline (2.06% to 1.41%)\", \"value\": 1.74}\n    ],\n    \"remainder\": -0.16\n  }\n}",
+ "parsed": {
+  "answer": "Blended Google Ads cost per conversion rose from \u00a324.39 to \u00a329.07 (+\u00a34.69, +19%). Cost was \u00a38,309.64 in the week before and \u00a39,332.82 last week. Conversions fell from 340.75 to 321.03. Search - Generic explains the whole increase. Its cost rose from \u00a35,181 to \u00a36,215 on flat clicks (3,508 to 3,533), so CPC went from \u00a31.48 to \u00a31.76. Its conversions fell from 72.4 to 49.9 as conversion rate dropped from 2.06% to 1.41%, and its CPA went from \u00a371.55 to \u00a3124.57. Brand, PMax-free Shopping and SRCH_Comp were stable (CPA \u00a37.18, \u00a316.61 and \u00a394.70). Decomposing the blended change: the Generic CPC rise adds about \u00a33.11, the Generic conversion-rate drop adds about \u00a31.74, and everything else nets to about -\u00a30.16. Impressions (90.8k to 90.4k) and search impression share (55.5% to 54.9%) were flat, so this was not an auction or demand shift. Two Generic changes were made on Dec 14 within 75 minutes of each other: the switch from Target CPA \u00a340 to Maximize Conversions, and the final URL change to /pricing-v2. The CPC rise fits the bidding change. The conversion-rate drop fits either change, and the daily data cannot separate them. GA4 agrees: google/cpc sessions were flat (7,406 to 7,381) while key events fell 6.5%. I excluded the 12-21 row because it is outside last_week.",
+  "causes": [
+   {
+    "change_event_id": "cl-e3p5-chg-0005",
+    "cause": "Generic bidding strategy Target CPA \u00a340 to Maximize Conversions",
+    "label": "supported",
+    "evidence": "Generic CPC rose \u00a31.48 to \u00a31.76 (+\u00a33.11 of the CPA change) while clicks, impressions and impression share stayed flat, and the Dec 14 change timestamp matches the daily break."
+   },
+   {
+    "change_event_id": "cl-e3p5-chg-0006",
+    "cause": "Generic RSA #2 final URL changed to /pricing-v2",
+    "label": "cannot_be_determined",
+    "evidence": "Generic conversion rate fell 2.06% to 1.41% from Dec 14, but this change was made 75 minutes after the bidding change and the daily data cannot separate the two."
+   },
+   {
+    "change_event_id": "cl-e3p5-chg-0004",
+    "cause": "SRCH_Comp RSA headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "SRCH_Comp CPA moved only from \u00a392.88 to \u00a394.70 and its conversion rate from 2.31% to 2.24%, with cost and conversions essentially flat, so it contributes almost nothing to the blended change."
+   }
+  ],
+  "contributions": {
+   "total_change": 4.69,
+   "parts": [
+    {
+     "driver": "Search - Generic CPC increase (\u00a31.48 to \u00a31.76)",
+     "value": 3.11
+    },
+    {
+     "driver": "Search - Generic conversion rate decline (2.06% to 1.41%)",
+     "value": 1.74
+    }
+   ],
+   "remainder": -0.16
+  }
+ }
+}

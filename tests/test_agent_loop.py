@@ -145,3 +145,31 @@ def test_http_chat_streams_events(settings, monkeypatch):
     assert events[0] == "status" and "tool_call" in events and "answer" in events and events[-1] == "done"
     t = client.get("/sessions/s-http/transcript")
     assert t.status_code == 200 and "get_account_info" in t.text
+
+
+def test_plain_text_reply_is_resubmitted_through_final_answer(settings):
+    """A model that answers in plain text is asked once to submit it via final_answer, so causes stay structured."""
+    seen_choice = []
+
+    class Spy(FakeLLM):
+        async def chat(self, messages, *, tool_choice=None, **kw):
+            seen_choice.append(tool_choice)
+            return await super().chat(messages, tool_choice=tool_choice, **kw)
+
+    def script(messages, n):
+        if n == 1:
+            return reply("", [tool_call("get_change_history", {"period": "last_week"}, "p1")])
+        if n == 2:
+            return reply("Generic switched bidding strategy on Tuesday.")
+        assert "[Format]" in messages[-1]["content"][0]["text"]
+        return reply("", [tool_call("final_answer", {"answer_markdown": "Generic switched bidding strategy on Tuesday.",
+                                                     "causes": [{"cause": "Bidding switch", "label": "supported", "evidence": "change event", "change_event_ids": ["acme-chg-0012"]}]}, "p3")])
+
+    llm = Spy(script)
+    svc = AgentService(settings, llm=llm)
+    evs = asyncio.run(collect(svc.chat("acme", "s-plain", "What changed last week?")))
+    assert llm.calls == 3
+    assert seen_choice[-1] == {"type": "function", "function": {"name": "final_answer"}}
+    answer = next(e for e in evs if e["type"] == "answer")
+    assert answer["causes"][0]["label"] == "supported"
+    assert not [e for e in evs if e["type"] == "narration"]  # the draft is not streamed twice

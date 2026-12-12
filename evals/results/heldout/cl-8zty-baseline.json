@@ -1,0 +1,64 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from A$22.15 to A$25.64 (+A$3.49, +15.7%). Cost rose from A$8,552 to A$9,514 (+11.3%) while conversions fell from 386.0 to 371.1 (-3.9%). The main driver is higher CPC, not weaker conversion. Blended CPC went from A$1.30 to A$1.47 (+13.4%), which accounts for about A$2.96 of the increase. Blended click-to-conversion rate slipped from 5.85% to 5.73%, which accounts for about A$0.53. Clicks fell only 1.9%.\\n\\nThe CPC rise hit every search campaign:\\n- Brand | Exact: CPC A$0.47 to A$0.53, CPA A$4.91 to A$5.71.\\n- NonBrand | Category: CPC A$2.22 to A$2.56, CPA A$54.61 to A$64.89.\\n- SRCH_Comp: CPC A$2.65 to A$3.06, CPA A$113.20 to A$126.33.\\n- PMax-free Shopping: flat at A$0.54 CPC and about A$17 CPA.\\n\\nCampaign conversion rates were roughly flat. Search impression share and budget-lost impression share were also flat, so this is not a budget or reach problem. GA4 agrees: google/cpc key events fell 3.6% (355.6 to 342.8) and revenue fell 3.2%.\\n\\nThe only change in the window is the Nov 12 ad-copy edit. The change history cannot show why CPCs rose, and I can't attribute the rise to that edit. The most likely explanation is higher auction costs, but that is not confirmed by this data. Next step: check Auction Insights and daily CPC for Nov 9-15.\",\n  \"causes\": [\n    {\"change_event_id\": null, \"cause\": \"Higher CPCs across search campaigns\", \"label\": \"supported\", \"evidence\": \"Blended CPC rose from A$1.30 to A$1.47 (+13.4%) with Brand, NonBrand and SRCH_Comp all up 12-15%, while clicks and conversion rates were near flat; the underlying reason is not in the data.\"},\n    {\"change_event_id\": \"cl-8zty-chg-0006\", \"cause\": \"Exact RSA #3 headline change (Nov 12)\", \"label\": \"cannot_be_determined\", \"evidence\": \"The edit landed mid-week on Nov 12 and the data is weekly, the CPC rise spans all search campaigns, and conversion rates were roughly flat, so its effect cannot be isolated.\"},\n    {\"change_event_id\": \"cl-8zty-chg-0005\", \"cause\": \"Negative 'cheap' added to NonBrand | Category (Oct 17)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks, so it was already in effect in the week_before baseline and cannot explain the week-over-week change.\"},\n    {\"change_event_id\": \"cl-8zty-chg-0004\", \"cause\": \"Negative 'free' added to SRCH_Comp (Oct 9)\", \"label\": \"ruled_out\", \"evidence\": \"It was made a month before the comparison and was already in effect in the week_before baseline.\"},\n    {\"change_event_id\": \"cl-8zty-chg-0003\", \"cause\": \"Negative 'cheap' added to SRCH_Comp (Oct 7)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks, and SRCH_Comp CPA stayed around A$111-113 for weeks afterward before the jump.\"},\n    {\"change_event_id\": \"cl-8zty-chg-0002\", \"cause\": \"Negative 'free' added to Brand | Exact (Oct 3)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks, and Brand CPA was stable at about A$4.90-5.20 until last week.\"},\n    {\"change_event_id\": \"cl-8zty-chg-0001\", \"cause\": \"Negative 'cheap' added to NonBrand | Category (Sep 28)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks, and NonBrand CPA held around A$55-57 for weeks afterward.\"}\n  ],\n  \"contributions\": {\n    \"total_change\": 3.4868,\n    \"parts\": [\n      {\"driver\": \"Higher blended CPC (at prior-week conversion rate)\", \"value\": 2.961},\n      {\"driver\": \"Lower blended click-to-conversion rate\", \"value\": 0.5258}\n    ],\n    \"remainder\": 0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from A$22.15 to A$25.64 (+A$3.49, +15.7%). Cost rose from A$8,552 to A$9,514 (+11.3%) while conversions fell from 386.0 to 371.1 (-3.9%). The main driver is higher CPC, not weaker conversion. Blended CPC went from A$1.30 to A$1.47 (+13.4%), which accounts for about A$2.96 of the increase. Blended click-to-conversion rate slipped from 5.85% to 5.73%, which accounts for about A$0.53. Clicks fell only 1.9%.\n\nThe CPC rise hit every search campaign:\n- Brand | Exact: CPC A$0.47 to A$0.53, CPA A$4.91 to A$5.71.\n- NonBrand | Category: CPC A$2.22 to A$2.56, CPA A$54.61 to A$64.89.\n- SRCH_Comp: CPC A$2.65 to A$3.06, CPA A$113.20 to A$126.33.\n- PMax-free Shopping: flat at A$0.54 CPC and about A$17 CPA.\n\nCampaign conversion rates were roughly flat. Search impression share and budget-lost impression share were also flat, so this is not a budget or reach problem. GA4 agrees: google/cpc key events fell 3.6% (355.6 to 342.8) and revenue fell 3.2%.\n\nThe only change in the window is the Nov 12 ad-copy edit. The change history cannot show why CPCs rose, and I can't attribute the rise to that edit. The most likely explanation is higher auction costs, but that is not confirmed by this data. Next step: check Auction Insights and daily CPC for Nov 9-15.",
+  "causes": [
+   {
+    "change_event_id": null,
+    "cause": "Higher CPCs across search campaigns",
+    "label": "supported",
+    "evidence": "Blended CPC rose from A$1.30 to A$1.47 (+13.4%) with Brand, NonBrand and SRCH_Comp all up 12-15%, while clicks and conversion rates were near flat; the underlying reason is not in the data."
+   },
+   {
+    "change_event_id": "cl-8zty-chg-0006",
+    "cause": "Exact RSA #3 headline change (Nov 12)",
+    "label": "cannot_be_determined",
+    "evidence": "The edit landed mid-week on Nov 12 and the data is weekly, the CPC rise spans all search campaigns, and conversion rates were roughly flat, so its effect cannot be isolated."
+   },
+   {
+    "change_event_id": "cl-8zty-chg-0005",
+    "cause": "Negative 'cheap' added to NonBrand | Category (Oct 17)",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks, so it was already in effect in the week_before baseline and cannot explain the week-over-week change."
+   },
+   {
+    "change_event_id": "cl-8zty-chg-0004",
+    "cause": "Negative 'free' added to SRCH_Comp (Oct 9)",
+    "label": "ruled_out",
+    "evidence": "It was made a month before the comparison and was already in effect in the week_before baseline."
+   },
+   {
+    "change_event_id": "cl-8zty-chg-0003",
+    "cause": "Negative 'cheap' added to SRCH_Comp (Oct 7)",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks, and SRCH_Comp CPA stayed around A$111-113 for weeks afterward before the jump."
+   },
+   {
+    "change_event_id": "cl-8zty-chg-0002",
+    "cause": "Negative 'free' added to Brand | Exact (Oct 3)",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks, and Brand CPA was stable at about A$4.90-5.20 until last week."
+   },
+   {
+    "change_event_id": "cl-8zty-chg-0001",
+    "cause": "Negative 'cheap' added to NonBrand | Category (Sep 28)",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks, and NonBrand CPA held around A$55-57 for weeks afterward."
+   }
+  ],
+  "contributions": {
+   "total_change": 3.4868,
+   "parts": [
+    {
+     "driver": "Higher blended CPC (at prior-week conversion rate)",
+     "value": 2.961
+    },
+    {
+     "driver": "Lower blended click-to-conversion rate",
+     "value": 0.5258
+    }
+   ],
+   "remainder": 0
+  }
+ }
+}

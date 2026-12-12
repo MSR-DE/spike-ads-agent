@@ -16,7 +16,8 @@ from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-SCENARIOS = ["bid_switch", "budget_cut", "tracking_counting", "landing_page_break", "overlap_same_day", "no_change", "external_cpc"]
+SCENARIOS = ["bid_switch", "budget_cut", "tracking_counting", "landing_page_break", "overlap_same_day", "no_change", "external_cpc",
+             "timing_two_changes", "mix_shift"]
 
 NAMES = ["Northwind Gear", "Bluefin Analytics", "Cedar & Pine Home", "Orbit Fitness", "Lumen Skincare", "Harbor Tools", "Kestrel Travel", "Maple Lane Pets"]
 TZS = ["America/New_York", "America/Los_Angeles", "Europe/London", "Asia/Kolkata", "Australia/Sydney"]
@@ -97,6 +98,25 @@ def build(out_root: Path, scenario: str, seed: int) -> dict:
         truth["notes"] = "Two changes on the same campaign and day: the split cannot be determined from timing."
     elif scenario == "no_change":
         truth["premise"] = "flat"
+    elif scenario == "timing_two_changes":
+        # Two edits to the same campaign in the same week. Only daily data shows which one the break follows.
+        d_a = lw_start
+        d_b = lw_start + timedelta(days=rnd.choice([2, 3]))
+        effects.append({"camp": generic, "from": d_b, "cvr": 0.62, "lp": "/pricing-v2"})
+        events_inj.append({"key": "decoy_same_campaign", "resource_type": "CAMPAIGN", "resource_name": generic, "change_type": "BIDDING_STRATEGY",
+                           "old_value": "MAXIMIZE_CONVERSIONS", "new_value": "TARGET_CPA (target 38.00)", "date": d_a})
+        events_inj.append({"key": "cause", "resource_type": "AD", "resource_name": f"{generic.split()[-1]} RSA #1 (final URL)", "change_type": "FINAL_URL",
+                           "old_value": "https://example.com/pricing", "new_value": "https://example.com/pricing-v2", "date": d_b})
+        truth["expected"]["cause"] = ["supported"]
+        truth["expected"]["decoy_same_campaign"] = ["ruled_out", "cannot_be_determined"]
+        truth["notes"] = "The bidding change is on Monday and nothing moves; conversion rate breaks on the day of the final-URL change."
+    elif scenario == "mix_shift":
+        # Every campaign keeps its own CPA; a budget increase moves spend into the expensive campaign.
+        effects.append({"camp": comp, "from": d_change, "impr": 3.6, "lb_add": -0.12})
+        events_inj.append({"key": "cause", "resource_type": "CAMPAIGN_BUDGET", "resource_name": comp, "change_type": "DAILY_BUDGET",
+                           "old_value": "60.00", "new_value": "180.00", "date": d_change})
+        truth["expected"]["cause"] = ["supported"]
+        truth["notes"] = "Mix shift: per-campaign CPAs are flat; the account CPA rises because the high-CPA campaign gets more budget."
     elif scenario == "external_cpc":
         effects.append({"camp": "__search__", "from": d_change, "cpc": 1.3, "impr": 0.95})
         truth["notes"] = "CPC rises on every Search campaign with no account change: cause not determinable from account data."

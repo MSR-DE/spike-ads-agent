@@ -1,0 +1,30 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from $28.94 (week before: $11,740.11 / 405.63 conv) to $31.81 (last week: $11,394.87 / 358.18 conv), up $2.87 (+9.9%). The main driver is the Brand | Exact budget cut. It was lowered from $300 to $200 on 12-16 at 14:00 UTC (9am ET). Brand lost impression share to budget jumped from 2.9% to 19.5%, and search IS fell from 89.9% to 73.2%. Brand cost fell $467 (-19%) and conversions fell 47 (-18%). Brand's own CPA did not move ($9.17 to $9.00), and its conversion rate was flat (8.88% to 8.98%). So the cut did not make brand less efficient. It removed the cheapest conversions from the blend: brand was 65% of conversions before and 61% after. Non-brand spend stayed roughly flat at about $9.4k. Holding brand at its prior-week volume and last week's CPA, blended CPA would have been about $28.93, so the budget cut accounts for about +$2.89 of the +$2.87 change. The remaining -$0.02 is net of offsetting moves. NonBrand | Category CPA worsened ($74.04 to $78.07, conversion rate 2.11% to 1.98%), but that was offset by small gains elsewhere. The 12-10 competitor ad copy change is not a meaningful factor: Competitor CPA moved from $102.91 to $99.93 on about 9 conversions. I excluded the 2026-12-21 week row because it is a partial, out-of-period week. Brand's cheap conversions are being lost, so the AM should decide whether to restore the brand budget.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-qrh9-chg-0005\",\n      \"cause\": \"Brand | Exact daily budget cut $300 to $200\",\n      \"label\": \"supported\",\n      \"evidence\": \"Brand cost fell $2,427.79 to $1,960.61, conversions fell 264.89 to 217.76 and budget-lost IS rose 2.9% to 19.5%, while brand CPA stayed ~$9, so the mix shift away from cheap brand conversions explains about +$2.89 of the +$2.87 blended CPA rise.\"\n    },\n    {\n      \"change_event_id\": \"cl-qrh9-chg-0004\",\n      \"cause\": \"Competitor RSA #3 headline change to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Competitor CPA was roughly flat to slightly better ($102.91 to $99.93) on only ~9 conversions and ~8% of spend, so it cannot explain the blended CPA increase.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 2.87,\n    \"parts\": [\n      {\"driver\": \"Brand | Exact budget cut (mix shift away from low-CPA brand conversions)\", \"value\": 2.886}\n    ],\n    \"remainder\": -0.016\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from $28.94 (week before: $11,740.11 / 405.63 conv) to $31.81 (last week: $11,394.87 / 358.18 conv), up $2.87 (+9.9%). The main driver is the Brand | Exact budget cut. It was lowered from $300 to $200 on 12-16 at 14:00 UTC (9am ET). Brand lost impression share to budget jumped from 2.9% to 19.5%, and search IS fell from 89.9% to 73.2%. Brand cost fell $467 (-19%) and conversions fell 47 (-18%). Brand's own CPA did not move ($9.17 to $9.00), and its conversion rate was flat (8.88% to 8.98%). So the cut did not make brand less efficient. It removed the cheapest conversions from the blend: brand was 65% of conversions before and 61% after. Non-brand spend stayed roughly flat at about $9.4k. Holding brand at its prior-week volume and last week's CPA, blended CPA would have been about $28.93, so the budget cut accounts for about +$2.89 of the +$2.87 change. The remaining -$0.02 is net of offsetting moves. NonBrand | Category CPA worsened ($74.04 to $78.07, conversion rate 2.11% to 1.98%), but that was offset by small gains elsewhere. The 12-10 competitor ad copy change is not a meaningful factor: Competitor CPA moved from $102.91 to $99.93 on about 9 conversions. I excluded the 2026-12-21 week row because it is a partial, out-of-period week. Brand's cheap conversions are being lost, so the AM should decide whether to restore the brand budget.",
+  "causes": [
+   {
+    "change_event_id": "cl-qrh9-chg-0005",
+    "cause": "Brand | Exact daily budget cut $300 to $200",
+    "label": "supported",
+    "evidence": "Brand cost fell $2,427.79 to $1,960.61, conversions fell 264.89 to 217.76 and budget-lost IS rose 2.9% to 19.5%, while brand CPA stayed ~$9, so the mix shift away from cheap brand conversions explains about +$2.89 of the +$2.87 blended CPA rise."
+   },
+   {
+    "change_event_id": "cl-qrh9-chg-0004",
+    "cause": "Competitor RSA #3 headline change to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Competitor CPA was roughly flat to slightly better ($102.91 to $99.93) on only ~9 conversions and ~8% of spend, so it cannot explain the blended CPA increase."
+   }
+  ],
+  "contributions": {
+   "total_change": 2.87,
+   "parts": [
+    {
+     "driver": "Brand | Exact budget cut (mix shift away from low-CPA brand conversions)",
+     "value": 2.886
+    }
+   ],
+   "remainder": -0.016
+  }
+ }
+}

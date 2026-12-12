@@ -1,0 +1,46 @@
+{
+ "raw": "{\"answer\": \"Blended Google Ads CPA barely moved: \u00a316.88 last week vs \u00a317.05 the week before (-\u00a30.17, about -1%; cost \u00a38,627.92 vs \u00a38,566.47, conversions 511.01 vs 502.34). That flat result hides two opposing moves. (1) NonBrand | Category got much worse: CPA \u00a357.25 \u2192 \u00a376.37 (+33%). Conversions fell 54.60 \u2192 41.63 while cost (\u00a33,126 \u2192 \u00a33,179) and clicks (2,274 \u2192 2,325) held, so conversion rate dropped 2.40% \u2192 1.79%. Daily data shows Dec 14-15 were normal (CPA \u00a357.71 and \u00a361.16). From Dec 16 CPA ran \u00a382-\u00a394 and conversion rate 1.4-1.7%. Holding that campaign at last week's CPA would have given about 13.9 more conversions and a blended CPA about \u00a30.45 lower. (2) Brand | Exact improved: conversion rate 9.81% \u2192 10.20%, CPA \u00a35.56 \u2192 \u00a35.36. That gave about 14.5 extra conversions and cut blended CPA by about \u00a30.47. The other campaigns were flat, worth about -\u00a30.15 combined. Two changes hit NonBrand | Category: the Dec 14 switch to Target CPA \u00a338 and the Dec 16 final-URL change to /pricing-v2. The data cannot separate them. The drop began Dec 16, two days after the bidding change and before the late-day URL change, so neither fits cleanly. I would check the pricing-v2 page and conversion tracking first, then the tCPA target. The Competitor ad copy change had no visible effect. GA4 cannot split by campaign, and its google/cpc key events rose (458 \u2192 471), so it neither confirms nor contradicts the loss.\",\n\"causes\": [\n{\"change_event_id\": \"cl-9teb-chg-0007\", \"cause\": \"NonBrand | Category switched to Target CPA \u00a338\", \"label\": \"cannot_be_determined\", \"evidence\": \"The conversion-rate drop (2.40% \u2192 1.79% weekly) is in this campaign, but Dec 14-15 stayed normal (CPA \u00a357.71, \u00a361.16) and the fall only began Dec 16, so it overlaps with the URL change and cannot be separated from it.\"},\n{\"change_event_id\": \"cl-9teb-chg-0008\", \"cause\": \"Category RSA #1 final URL changed to /pricing-v2\", \"label\": \"cannot_be_determined\", \"evidence\": \"The change was at 2026-12-16 16:30 PT, yet Dec 16 was already weak (conv rate 1.61%) and the drop continued through Dec 20, so timing partly fits but cannot be confirmed or separated from the bidding change.\"},\n{\"change_event_id\": \"cl-9teb-chg-0006\", \"cause\": \"Competitor RSA #3 headline changed to 'Winter Sale Now On'\", \"label\": \"ruled_out\", \"evidence\": \"Search - Competitor CPA was \u00a3140.35 vs \u00a3140.88 and conversion rate 1.60% vs 1.58% across the weeks, so there was no meaningful movement after Dec 9.\"},\n{\"change_event_id\": null, \"cause\": \"Brand | Exact conversion rate improvement\", \"label\": \"cannot_be_determined\", \"evidence\": \"Brand conversion rate rose 9.81% \u2192 10.20% with no change event in the last three weeks to explain it.\"}\n],\n\"contributions\": {\"total_change\": -0.17, \"parts\": [\n{\"driver\": \"NonBrand | Category conversion drop (CPA \u00a357.25 \u2192 \u00a376.37)\", \"value\": 0.45},\n{\"driver\": \"Brand | Exact efficiency gain (CPA \u00a35.56 \u2192 \u00a35.36)\", \"value\": -0.47}\n], \"remainder\": -0.15}}",
+ "parsed": {
+  "answer": "Blended Google Ads CPA barely moved: \u00a316.88 last week vs \u00a317.05 the week before (-\u00a30.17, about -1%; cost \u00a38,627.92 vs \u00a38,566.47, conversions 511.01 vs 502.34). That flat result hides two opposing moves. (1) NonBrand | Category got much worse: CPA \u00a357.25 \u2192 \u00a376.37 (+33%). Conversions fell 54.60 \u2192 41.63 while cost (\u00a33,126 \u2192 \u00a33,179) and clicks (2,274 \u2192 2,325) held, so conversion rate dropped 2.40% \u2192 1.79%. Daily data shows Dec 14-15 were normal (CPA \u00a357.71 and \u00a361.16). From Dec 16 CPA ran \u00a382-\u00a394 and conversion rate 1.4-1.7%. Holding that campaign at last week's CPA would have given about 13.9 more conversions and a blended CPA about \u00a30.45 lower. (2) Brand | Exact improved: conversion rate 9.81% \u2192 10.20%, CPA \u00a35.56 \u2192 \u00a35.36. That gave about 14.5 extra conversions and cut blended CPA by about \u00a30.47. The other campaigns were flat, worth about -\u00a30.15 combined. Two changes hit NonBrand | Category: the Dec 14 switch to Target CPA \u00a338 and the Dec 16 final-URL change to /pricing-v2. The data cannot separate them. The drop began Dec 16, two days after the bidding change and before the late-day URL change, so neither fits cleanly. I would check the pricing-v2 page and conversion tracking first, then the tCPA target. The Competitor ad copy change had no visible effect. GA4 cannot split by campaign, and its google/cpc key events rose (458 \u2192 471), so it neither confirms nor contradicts the loss.",
+  "causes": [
+   {
+    "change_event_id": "cl-9teb-chg-0007",
+    "cause": "NonBrand | Category switched to Target CPA \u00a338",
+    "label": "cannot_be_determined",
+    "evidence": "The conversion-rate drop (2.40% \u2192 1.79% weekly) is in this campaign, but Dec 14-15 stayed normal (CPA \u00a357.71, \u00a361.16) and the fall only began Dec 16, so it overlaps with the URL change and cannot be separated from it."
+   },
+   {
+    "change_event_id": "cl-9teb-chg-0008",
+    "cause": "Category RSA #1 final URL changed to /pricing-v2",
+    "label": "cannot_be_determined",
+    "evidence": "The change was at 2026-12-16 16:30 PT, yet Dec 16 was already weak (conv rate 1.61%) and the drop continued through Dec 20, so timing partly fits but cannot be confirmed or separated from the bidding change."
+   },
+   {
+    "change_event_id": "cl-9teb-chg-0006",
+    "cause": "Competitor RSA #3 headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Search - Competitor CPA was \u00a3140.35 vs \u00a3140.88 and conversion rate 1.60% vs 1.58% across the weeks, so there was no meaningful movement after Dec 9."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Brand | Exact conversion rate improvement",
+    "label": "cannot_be_determined",
+    "evidence": "Brand conversion rate rose 9.81% \u2192 10.20% with no change event in the last three weeks to explain it."
+   }
+  ],
+  "contributions": {
+   "total_change": -0.17,
+   "parts": [
+    {
+     "driver": "NonBrand | Category conversion drop (CPA \u00a357.25 \u2192 \u00a376.37)",
+     "value": 0.45
+    },
+    {
+     "driver": "Brand | Exact efficiency gain (CPA \u00a35.56 \u2192 \u00a35.36)",
+     "value": -0.47
+    }
+   ],
+   "remainder": -0.15
+  }
+ }
+}

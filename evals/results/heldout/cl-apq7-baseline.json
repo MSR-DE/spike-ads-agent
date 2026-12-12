@@ -1,0 +1,46 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from \u00a320.75 to \u00a321.45 (+\u00a30.71, +3.4%) for 23\u201329 Nov versus 16\u201322 Nov. Cost fell 1.7% (\u00a38,551 to \u00a38,408) but conversions fell 4.9% (412.2 to 391.9). Blended CPC was flat (\u00a31.214 vs \u00a31.214), so the rise came from conversion rate, which fell from 5.85% to 5.66% on 117 fewer clicks (7,045 to 6,928). Cost per click did not contribute. The conversion-rate decline accounts for about +\u00a30.71. By campaign: SRCH_Brand_Core conversion rate fell from 10.30% to 9.83%, about 12.7 fewer conversions than at the prior rate. Those are cheap conversions (CPA \u00a35.56), so losing them lifts the blended CPA. SRCH_Generic_Broad conversion rate fell from 3.36% to 3.18% and its CPC rose from \u00a32.16 to \u00a32.22, taking its CPA from \u00a364.37 to \u00a369.73, the highest in the 8-week window. That is about 4 conversions lost and could be noise, as there is no matching change event. SRCH_Comp CPA improved (\u00a396.46 to \u00a394.01) and PMax-free Shopping was little changed (\u00a316.54 to \u00a316.75). Impression share and budget-lost share were stable, so this is not a delivery problem. I excluded the 2026-11-30 row because it is a partial week outside last_week. GA4 google/cpc key events fell from 379 to 363, consistent with the Google Ads conversion decline.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-apq7-chg-0007\",\n      \"cause\": \"SRCH_Comp RSA #3 headline change to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"The change went live on 19 Nov (Sydney time) and SRCH_Comp CPA improved from \u00a396.46 to \u00a394.01 with conversion rate up from 1.98% to 2.01%, so it did not push blended CPA up.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Conversion-rate drop in SRCH_Brand_Core (10.30% to 9.83%) with no matching change event\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"This is the largest source of lost conversions (about 12.7), but no change event falls in the period and the weekly range for this campaign is 9.9\u201310.7%, so the cause is not identifiable from the data.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"SRCH_Generic_Broad efficiency decline (conversion rate 3.36% to 3.18%, CPC \u00a32.16 to \u00a32.22)\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"CPA rose to \u00a369.73 against a prior range of \u00a364\u201369, but no change event or auction-metric shift (impression share 55.0%, budget-lost share 10.0%) explains it.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Cost per click inflation\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Blended CPC was \u00a31.214 in both weeks, contributing about -\u00a30.002 to the CPA change.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 0.706,\n    \"parts\": [\n      {\"driver\": \"Conversion rate decline (5.85% to 5.66%)\", \"value\": 0.708},\n      {\"driver\": \"CPC change (flat)\", \"value\": -0.002}\n    ],\n    \"remainder\": 0.0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u00a320.75 to \u00a321.45 (+\u00a30.71, +3.4%) for 23\u201329 Nov versus 16\u201322 Nov. Cost fell 1.7% (\u00a38,551 to \u00a38,408) but conversions fell 4.9% (412.2 to 391.9). Blended CPC was flat (\u00a31.214 vs \u00a31.214), so the rise came from conversion rate, which fell from 5.85% to 5.66% on 117 fewer clicks (7,045 to 6,928). Cost per click did not contribute. The conversion-rate decline accounts for about +\u00a30.71. By campaign: SRCH_Brand_Core conversion rate fell from 10.30% to 9.83%, about 12.7 fewer conversions than at the prior rate. Those are cheap conversions (CPA \u00a35.56), so losing them lifts the blended CPA. SRCH_Generic_Broad conversion rate fell from 3.36% to 3.18% and its CPC rose from \u00a32.16 to \u00a32.22, taking its CPA from \u00a364.37 to \u00a369.73, the highest in the 8-week window. That is about 4 conversions lost and could be noise, as there is no matching change event. SRCH_Comp CPA improved (\u00a396.46 to \u00a394.01) and PMax-free Shopping was little changed (\u00a316.54 to \u00a316.75). Impression share and budget-lost share were stable, so this is not a delivery problem. I excluded the 2026-11-30 row because it is a partial week outside last_week. GA4 google/cpc key events fell from 379 to 363, consistent with the Google Ads conversion decline.",
+  "causes": [
+   {
+    "change_event_id": "cl-apq7-chg-0007",
+    "cause": "SRCH_Comp RSA #3 headline change to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "The change went live on 19 Nov (Sydney time) and SRCH_Comp CPA improved from \u00a396.46 to \u00a394.01 with conversion rate up from 1.98% to 2.01%, so it did not push blended CPA up."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Conversion-rate drop in SRCH_Brand_Core (10.30% to 9.83%) with no matching change event",
+    "label": "cannot_be_determined",
+    "evidence": "This is the largest source of lost conversions (about 12.7), but no change event falls in the period and the weekly range for this campaign is 9.9\u201310.7%, so the cause is not identifiable from the data."
+   },
+   {
+    "change_event_id": null,
+    "cause": "SRCH_Generic_Broad efficiency decline (conversion rate 3.36% to 3.18%, CPC \u00a32.16 to \u00a32.22)",
+    "label": "cannot_be_determined",
+    "evidence": "CPA rose to \u00a369.73 against a prior range of \u00a364\u201369, but no change event or auction-metric shift (impression share 55.0%, budget-lost share 10.0%) explains it."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Cost per click inflation",
+    "label": "ruled_out",
+    "evidence": "Blended CPC was \u00a31.214 in both weeks, contributing about -\u00a30.002 to the CPA change."
+   }
+  ],
+  "contributions": {
+   "total_change": 0.706,
+   "parts": [
+    {
+     "driver": "Conversion rate decline (5.85% to 5.66%)",
+     "value": 0.708
+    },
+    {
+     "driver": "CPC change (flat)",
+     "value": -0.002
+    }
+   ],
+   "remainder": 0.0
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from $21.24 to $24.34 (+$3.10, +14.6%). Cost was $8,293.76 for 390.47 conversions in the week before, and $9,889.39 for 406.29 last week. Almost all of the rise comes from SRCH_Comp, the competitor campaign, after its daily budget was tripled from $60 to $180 on 24 Nov (06:30 UTC, about noon IST). SRCH_Comp spend went from $679 to $2,186, and its share of account cost from 8% to 22%. It added only 16 conversions, at about $90 CPA, against a blended account CPA of about $21. Daily cost on SRCH_Comp was about $100 on 23 Nov and $300-390 on 24-29 Nov. Budget-lost impression share fell from 14.0% to 2.7%, and search impression share rose from 36.7% to 47.9%. Of the +$3.10: about +$2.76 is the extra SRCH_Comp spend at its prior CPA ($84.71), which is a mix effect. About +$0.09 is SRCH_Comp's own CPA slipping to $90.03 (conversion rate 1.82% to 1.72%). The remaining +$0.25 is small movement across the other four campaigns, whose combined CPA went from $19.91 to $20.17. Brand, Category, Solutions and PMax CPAs were essentially flat. GA4 shows google/cpc sessions up 14% and key events up about 4%, which fits more, lower-intent competitor traffic. The 19 Nov ad copy change is not a driver. Whether the extra competitor volume is worth about $90 per conversion is a decision for the client; it is incremental volume, not an efficiency problem elsewhere.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-bhdj-chg-0007\",\n      \"cause\": \"SRCH_Comp daily budget raised $60 to $180\",\n      \"label\": \"supported\",\n      \"evidence\": \"SRCH_Comp cost jumped from about $100/day to $290-390/day from 24 Nov, weekly cost rose from $679 to $2,186, and this high-CPA (~$90) spend explains about $2.76 of the $3.10 CPA increase.\"\n    },\n    {\n      \"change_event_id\": \"cl-bhdj-chg-0006\",\n      \"cause\": \"SRCH_Comp RSA headline changed to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"SRCH_Comp daily conversion rate stayed about 1.75-2.05% before and after 19 Nov, and the week-on-week CPA slip contributes only about $0.09 of the change.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Other campaigns' performance drift\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Combined CPA of the other four campaigns moved only from $19.91 to $20.17, about $0.25 of the total.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 3.10,\n    \"parts\": [\n      {\"driver\": \"SRCH_Comp spend increase from budget change (mix, at prior-week CPA)\", \"value\": 2.76},\n      {\"driver\": \"SRCH_Comp own CPA deterioration (84.71 to 90.03)\", \"value\": 0.09}\n    ],\n    \"remainder\": 0.25\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from $21.24 to $24.34 (+$3.10, +14.6%). Cost was $8,293.76 for 390.47 conversions in the week before, and $9,889.39 for 406.29 last week. Almost all of the rise comes from SRCH_Comp, the competitor campaign, after its daily budget was tripled from $60 to $180 on 24 Nov (06:30 UTC, about noon IST). SRCH_Comp spend went from $679 to $2,186, and its share of account cost from 8% to 22%. It added only 16 conversions, at about $90 CPA, against a blended account CPA of about $21. Daily cost on SRCH_Comp was about $100 on 23 Nov and $300-390 on 24-29 Nov. Budget-lost impression share fell from 14.0% to 2.7%, and search impression share rose from 36.7% to 47.9%. Of the +$3.10: about +$2.76 is the extra SRCH_Comp spend at its prior CPA ($84.71), which is a mix effect. About +$0.09 is SRCH_Comp's own CPA slipping to $90.03 (conversion rate 1.82% to 1.72%). The remaining +$0.25 is small movement across the other four campaigns, whose combined CPA went from $19.91 to $20.17. Brand, Category, Solutions and PMax CPAs were essentially flat. GA4 shows google/cpc sessions up 14% and key events up about 4%, which fits more, lower-intent competitor traffic. The 19 Nov ad copy change is not a driver. Whether the extra competitor volume is worth about $90 per conversion is a decision for the client; it is incremental volume, not an efficiency problem elsewhere.",
+  "causes": [
+   {
+    "change_event_id": "cl-bhdj-chg-0007",
+    "cause": "SRCH_Comp daily budget raised $60 to $180",
+    "label": "supported",
+    "evidence": "SRCH_Comp cost jumped from about $100/day to $290-390/day from 24 Nov, weekly cost rose from $679 to $2,186, and this high-CPA (~$90) spend explains about $2.76 of the $3.10 CPA increase."
+   },
+   {
+    "change_event_id": "cl-bhdj-chg-0006",
+    "cause": "SRCH_Comp RSA headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "SRCH_Comp daily conversion rate stayed about 1.75-2.05% before and after 19 Nov, and the week-on-week CPA slip contributes only about $0.09 of the change."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Other campaigns' performance drift",
+    "label": "ruled_out",
+    "evidence": "Combined CPA of the other four campaigns moved only from $19.91 to $20.17, about $0.25 of the total."
+   }
+  ],
+  "contributions": {
+   "total_change": 3.1,
+   "parts": [
+    {
+     "driver": "SRCH_Comp spend increase from budget change (mix, at prior-week CPA)",
+     "value": 2.76
+    },
+    {
+     "driver": "SRCH_Comp own CPA deterioration (84.71 to 90.03)",
+     "value": 0.09
+    }
+   ],
+   "remainder": 0.25
+  }
+ }
+}

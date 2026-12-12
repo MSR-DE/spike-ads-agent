@@ -1,0 +1,48 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from $30.12 to $32.67 (+$2.54, +8.4%). Cost was $9,680 the week before and $9,452 last week (-2%), but conversions fell from 321.35 to 289.36 (-10%). The whole drop sits in SRCH_Generic_Broad. Its conversions went from 98.73 to 67.23, its conversion rate from 3.07% to 2.16%, and its CPA from $57.92 to $81.95. Clicks (3,221 to 3,117), CPC ($1.78 to $1.77), impression share (about 55%) and budget-lost IS (10%) barely moved, so this is a conversion-rate problem, not a traffic or budget problem. If Generic_Broad had kept its prior conversion rate on last week's clicks, blended CPA would have been about $29.75. That means this one effect accounts for roughly +$2.91, and the other four campaigns together offset about -$0.37. Those four were stable: Brand $5.76 vs $5.88, PMax $23.19 vs $22.91, NonBrand $102 vs $104, Comp $153 vs $147. GA4 google/cpc key events fell from 295.7 to 265.7 (about -10%), so this is a real drop in conversions, not a Google Ads tracking issue. Two Generic_Broad changes landed in the same week: the Nov 30 switch to Target CPA and the Dec 2 final URL change to /pricing-v2. With weekly data I cannot say which one caused the conversion-rate drop, so check daily data before reverting either.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-v563-chg-0007\",\n      \"cause\": \"Generic_Broad bidding switched to Target CPA 38 (Nov 30, 10:00 PT)\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"The change falls inside last week and coincides with Generic_Broad conversions dropping 32%. However, clicks and CPC were flat, which is not the usual signature of a bidding change, and the final URL change overlaps it, so the two cannot be separated.\"\n    },\n    {\n      \"change_event_id\": \"cl-v563-chg-0008\",\n      \"cause\": \"Generic_Broad final URL changed to /pricing-v2 (Dec 2, 12:05 PT)\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"It went live mid-week and could explain the conversion-rate fall from 3.07% to 2.16%, but without daily data I cannot show whether the drop began before or after Dec 2.\"\n    },\n    {\n      \"change_event_id\": \"cl-v563-chg-0006\",\n      \"cause\": \"SRCH_Comp RSA headline change (Nov 27 PT)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"It took effect in the prior week, and Comp is only about 2% of conversions, so its $153 vs $147 CPA move cannot explain the $2.54 blended increase.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Tracking or measurement problem\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"GA4 google/cpc key events fell by about the same proportion as Google Ads conversions, so the drop is real.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Traffic, CPC or budget constraints\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Generic_Broad clicks, CPC, search IS and budget-lost IS were essentially unchanged week over week.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 2.54,\n    \"parts\": [\n      {\"driver\": \"SRCH_Generic_Broad conversion-rate drop (3.07% to 2.16%)\", \"value\": 2.91}\n    ],\n    \"remainder\": -0.37\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from $30.12 to $32.67 (+$2.54, +8.4%). Cost was $9,680 the week before and $9,452 last week (-2%), but conversions fell from 321.35 to 289.36 (-10%). The whole drop sits in SRCH_Generic_Broad. Its conversions went from 98.73 to 67.23, its conversion rate from 3.07% to 2.16%, and its CPA from $57.92 to $81.95. Clicks (3,221 to 3,117), CPC ($1.78 to $1.77), impression share (about 55%) and budget-lost IS (10%) barely moved, so this is a conversion-rate problem, not a traffic or budget problem. If Generic_Broad had kept its prior conversion rate on last week's clicks, blended CPA would have been about $29.75. That means this one effect accounts for roughly +$2.91, and the other four campaigns together offset about -$0.37. Those four were stable: Brand $5.76 vs $5.88, PMax $23.19 vs $22.91, NonBrand $102 vs $104, Comp $153 vs $147. GA4 google/cpc key events fell from 295.7 to 265.7 (about -10%), so this is a real drop in conversions, not a Google Ads tracking issue. Two Generic_Broad changes landed in the same week: the Nov 30 switch to Target CPA and the Dec 2 final URL change to /pricing-v2. With weekly data I cannot say which one caused the conversion-rate drop, so check daily data before reverting either.",
+  "causes": [
+   {
+    "change_event_id": "cl-v563-chg-0007",
+    "cause": "Generic_Broad bidding switched to Target CPA 38 (Nov 30, 10:00 PT)",
+    "label": "cannot_be_determined",
+    "evidence": "The change falls inside last week and coincides with Generic_Broad conversions dropping 32%. However, clicks and CPC were flat, which is not the usual signature of a bidding change, and the final URL change overlaps it, so the two cannot be separated."
+   },
+   {
+    "change_event_id": "cl-v563-chg-0008",
+    "cause": "Generic_Broad final URL changed to /pricing-v2 (Dec 2, 12:05 PT)",
+    "label": "cannot_be_determined",
+    "evidence": "It went live mid-week and could explain the conversion-rate fall from 3.07% to 2.16%, but without daily data I cannot show whether the drop began before or after Dec 2."
+   },
+   {
+    "change_event_id": "cl-v563-chg-0006",
+    "cause": "SRCH_Comp RSA headline change (Nov 27 PT)",
+    "label": "ruled_out",
+    "evidence": "It took effect in the prior week, and Comp is only about 2% of conversions, so its $153 vs $147 CPA move cannot explain the $2.54 blended increase."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Tracking or measurement problem",
+    "label": "ruled_out",
+    "evidence": "GA4 google/cpc key events fell by about the same proportion as Google Ads conversions, so the drop is real."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Traffic, CPC or budget constraints",
+    "label": "ruled_out",
+    "evidence": "Generic_Broad clicks, CPC, search IS and budget-lost IS were essentially unchanged week over week."
+   }
+  ],
+  "contributions": {
+   "total_change": 2.54,
+   "parts": [
+    {
+     "driver": "SRCH_Generic_Broad conversion-rate drop (3.07% to 2.16%)",
+     "value": 2.91
+    }
+   ],
+   "remainder": -0.37
+  }
+ }
+}

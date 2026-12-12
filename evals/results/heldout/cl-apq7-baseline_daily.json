@@ -1,0 +1,44 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from \u00a320.75 to \u00a321.45 (+\u00a30.71, +3.4%). Cost fell 1.7% (\u00a38,551 to \u00a38,408) but conversions fell 4.9% (412.2 to 391.9). The Nov 30 row is a partial week outside last_week, so I excluded it.\\n\\nThe increase comes almost entirely from SRCH_Generic_Broad. Its CPA rose from \u00a364.37 to \u00a369.73 (+\u00a35.36). Conversions fell 9.2% (81.9 to 74.4), conv rate fell from 3.36% to 3.18%, and CPC rose from \u00a32.16 to \u00a32.22. That adds about +\u00a31.02 to the blended CPA.\\n\\nOther campaigns' CPA movements net to about +\u00a30.10: Brand +\u00a30.21 CPA, PMax +\u00a30.22, Comp -\u00a32.45. Mix shift worked in our favour at about -\u00a30.41, because Generic, the costliest big campaign, fell from 19.9% to 18.98% of conversions.\\n\\nGA4 agrees directionally: google/cpc key events fell 4.2% (379.2 to 363.4) and sessions fell 2.4%.\\n\\nThe SRCH_Comp ad copy change on Nov 19 does not explain the rise. Comp CPA improved (\u00a396.46 to \u00a394.01) and Comp is only about 3% of conversions. No change in the history touches Generic during the window. The data cannot say why Generic's conversion rate dipped. The week-on-week move is also modest against Generic's recent range of \u00a364-\u00a369.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-apq7-chg-0007\",\n      \"cause\": \"SRCH_Comp RSA headline change ('Quality you can trust' to 'Winter Sale Now On')\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"The change was made on Nov 19 (Sydney time). Comp CPA fell from \u00a396.46 to \u00a394.01 and contributed about -\u00a30.07 to the blended CPA, with daily Comp CPA flat before and after the change.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"SRCH_Generic_Broad conversion rate drop and CPC rise\",\n      \"label\": \"supported\",\n      \"evidence\": \"Generic CPA rose from \u00a364.37 to \u00a369.73 as conv rate fell from 3.36% to 3.18% and CPC rose from \u00a32.16 to \u00a32.22, contributing about +\u00a31.02 to the blended CPA.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Root cause of Generic's conversion rate dip\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"No change-history event touches Generic in the last three weeks and the data has no search-term or demand detail to explain the dip.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 0.706,\n    \"parts\": [\n      {\"driver\": \"SRCH_Generic_Broad CPA deterioration\", \"value\": 1.017},\n      {\"driver\": \"CPA changes in Brand, PMax and Comp (net)\", \"value\": 0.096},\n      {\"driver\": \"Conversion mix shift away from Generic\", \"value\": -0.408}\n    ],\n    \"remainder\": 0.001\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u00a320.75 to \u00a321.45 (+\u00a30.71, +3.4%). Cost fell 1.7% (\u00a38,551 to \u00a38,408) but conversions fell 4.9% (412.2 to 391.9). The Nov 30 row is a partial week outside last_week, so I excluded it.\n\nThe increase comes almost entirely from SRCH_Generic_Broad. Its CPA rose from \u00a364.37 to \u00a369.73 (+\u00a35.36). Conversions fell 9.2% (81.9 to 74.4), conv rate fell from 3.36% to 3.18%, and CPC rose from \u00a32.16 to \u00a32.22. That adds about +\u00a31.02 to the blended CPA.\n\nOther campaigns' CPA movements net to about +\u00a30.10: Brand +\u00a30.21 CPA, PMax +\u00a30.22, Comp -\u00a32.45. Mix shift worked in our favour at about -\u00a30.41, because Generic, the costliest big campaign, fell from 19.9% to 18.98% of conversions.\n\nGA4 agrees directionally: google/cpc key events fell 4.2% (379.2 to 363.4) and sessions fell 2.4%.\n\nThe SRCH_Comp ad copy change on Nov 19 does not explain the rise. Comp CPA improved (\u00a396.46 to \u00a394.01) and Comp is only about 3% of conversions. No change in the history touches Generic during the window. The data cannot say why Generic's conversion rate dipped. The week-on-week move is also modest against Generic's recent range of \u00a364-\u00a369.",
+  "causes": [
+   {
+    "change_event_id": "cl-apq7-chg-0007",
+    "cause": "SRCH_Comp RSA headline change ('Quality you can trust' to 'Winter Sale Now On')",
+    "label": "ruled_out",
+    "evidence": "The change was made on Nov 19 (Sydney time). Comp CPA fell from \u00a396.46 to \u00a394.01 and contributed about -\u00a30.07 to the blended CPA, with daily Comp CPA flat before and after the change."
+   },
+   {
+    "change_event_id": null,
+    "cause": "SRCH_Generic_Broad conversion rate drop and CPC rise",
+    "label": "supported",
+    "evidence": "Generic CPA rose from \u00a364.37 to \u00a369.73 as conv rate fell from 3.36% to 3.18% and CPC rose from \u00a32.16 to \u00a32.22, contributing about +\u00a31.02 to the blended CPA."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Root cause of Generic's conversion rate dip",
+    "label": "cannot_be_determined",
+    "evidence": "No change-history event touches Generic in the last three weeks and the data has no search-term or demand detail to explain the dip."
+   }
+  ],
+  "contributions": {
+   "total_change": 0.706,
+   "parts": [
+    {
+     "driver": "SRCH_Generic_Broad CPA deterioration",
+     "value": 1.017
+    },
+    {
+     "driver": "CPA changes in Brand, PMax and Comp (net)",
+     "value": 0.096
+    },
+    {
+     "driver": "Conversion mix shift away from Generic",
+     "value": -0.408
+    }
+   ],
+   "remainder": 0.001
+  }
+ }
+}

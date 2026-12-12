@@ -1,0 +1,76 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Google Ads cost per conversion barely moved: \u00a319.24 in the week before (\u00a39,192.51 / 477.79 conversions) to \u00a319.06 last week (\u00a39,032.25 / 473.77), a fall of \u00a30.18 (-0.9%). Cost fell 1.7% and conversions fell 0.8%, so CPA edged down. This is within normal weekly noise (the prior six weeks ran roughly \u00a318.9\u201319.6 on my calculation), so I would not call it a real trend. Splitting the \u00a30.18 into mix and within-campaign effects: SRCH_Generic_Broad CPA improved from \u00a338.65 to \u00a337.72, worth -\u00a30.26. Search - Competitor improved from \u00a3118.24 to \u00a3113.46, worth -\u00a30.10. NonBrand and Brand together contributed -\u00a30.04. Shopping CPA rose from \u00a319.27 to \u00a320.37, worth +\u00a30.09. Conversions shifted slightly toward the high-CPA Competitor and NonBrand campaigns and away from Generic and Shopping, which added +\u00a30.14. The only change in the log inside the window is the Competitor RSA headline swap on 10 Dec (16:05 IST, in the week before). Competitor volume is about 10 conversions a week, so I can't attribute its CPA movement to that edit. The three negative-keyword changes from early November predate both weeks. GA4 google/cpc key events (439.88 to 436.00) show no tracking break.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-8rf6-chg-0005\",\n      \"cause\": \"Competitor RSA headline changed to 'Winter Sale Now On' (10 Dec)\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"Competitor CPA went from \u00a3118.24 to \u00a3113.46 on about 10 conversions a week, a worth of about -\u00a30.10 on account CPA, and the edit landed mid-way through the week before, so the effect is not separable from noise.\"\n    },\n    {\n      \"change_event_id\": \"cl-8rf6-chg-0004\",\n      \"cause\": \"Negative keyword 'cheap' (phrase) added to SRCH_Generic_Broad (13 Nov)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"It predates both comparison weeks by about 4 weeks, and Generic CPA was steady at \u00a337.6\u201338.7 from 16 Nov to 7 Dec before dipping to \u00a337.72.\"\n    },\n    {\n      \"change_event_id\": \"cl-8rf6-chg-0003\",\n      \"cause\": \"Negative keyword 'free' (broad) added to Search - Competitor (4 Nov)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"It was made six weeks before the comparison and Competitor CPA stayed in a \u00a3109\u2013118 band afterwards, so it does not explain the last-week move.\"\n    },\n    {\n      \"change_event_id\": \"cl-8rf6-chg-0002\",\n      \"cause\": \"Negative keyword 'free' (broad) added to SRCH_Generic_Broad (2 Nov)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"It predates both weeks by over a month, and Generic CPA has stayed in a stable \u00a337.6\u201339.7 range since.\"\n    },\n    {\n      \"change_event_id\": \"cl-8rf6-chg-0001\",\n      \"cause\": \"Negative keyword 'free' (broad) added to Brand | Exact (2 Nov)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Brand CPA was \u00a35.19 in the week before and \u00a35.19 last week, so it is unchanged and this edit is not a driver.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Campaign mix shift between weeks\",\n      \"label\": \"supported\",\n      \"evidence\": \"A slightly larger share of conversions came from high-CPA Competitor and NonBrand campaigns, adding about +\u00a30.14 to account CPA.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Within-campaign CPA improvement, mainly Generic Broad and Competitor\",\n      \"label\": \"supported\",\n      \"evidence\": \"Generic CPA fell \u00a30.93 and Competitor CPA fell \u00a34.79, a combined -\u00a30.36 on account CPA, partly offset by Shopping +\u00a30.09.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": -0.175,\n    \"parts\": [\n      {\"driver\": \"Conversion mix shift across campaigns\", \"value\": 0.141},\n      {\"driver\": \"SRCH_Generic_Broad CPA improvement\", \"value\": -0.263},\n      {\"driver\": \"Search - Competitor CPA improvement\", \"value\": -0.101},\n      {\"driver\": \"Shopping CPA increase\", \"value\": 0.089},\n      {\"driver\": \"Brand and NonBrand CPA changes\", \"value\": -0.041}\n    ],\n    \"remainder\": 0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Google Ads cost per conversion barely moved: \u00a319.24 in the week before (\u00a39,192.51 / 477.79 conversions) to \u00a319.06 last week (\u00a39,032.25 / 473.77), a fall of \u00a30.18 (-0.9%). Cost fell 1.7% and conversions fell 0.8%, so CPA edged down. This is within normal weekly noise (the prior six weeks ran roughly \u00a318.9\u201319.6 on my calculation), so I would not call it a real trend. Splitting the \u00a30.18 into mix and within-campaign effects: SRCH_Generic_Broad CPA improved from \u00a338.65 to \u00a337.72, worth -\u00a30.26. Search - Competitor improved from \u00a3118.24 to \u00a3113.46, worth -\u00a30.10. NonBrand and Brand together contributed -\u00a30.04. Shopping CPA rose from \u00a319.27 to \u00a320.37, worth +\u00a30.09. Conversions shifted slightly toward the high-CPA Competitor and NonBrand campaigns and away from Generic and Shopping, which added +\u00a30.14. The only change in the log inside the window is the Competitor RSA headline swap on 10 Dec (16:05 IST, in the week before). Competitor volume is about 10 conversions a week, so I can't attribute its CPA movement to that edit. The three negative-keyword changes from early November predate both weeks. GA4 google/cpc key events (439.88 to 436.00) show no tracking break.",
+  "causes": [
+   {
+    "change_event_id": "cl-8rf6-chg-0005",
+    "cause": "Competitor RSA headline changed to 'Winter Sale Now On' (10 Dec)",
+    "label": "cannot_be_determined",
+    "evidence": "Competitor CPA went from \u00a3118.24 to \u00a3113.46 on about 10 conversions a week, a worth of about -\u00a30.10 on account CPA, and the edit landed mid-way through the week before, so the effect is not separable from noise."
+   },
+   {
+    "change_event_id": "cl-8rf6-chg-0004",
+    "cause": "Negative keyword 'cheap' (phrase) added to SRCH_Generic_Broad (13 Nov)",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks by about 4 weeks, and Generic CPA was steady at \u00a337.6\u201338.7 from 16 Nov to 7 Dec before dipping to \u00a337.72."
+   },
+   {
+    "change_event_id": "cl-8rf6-chg-0003",
+    "cause": "Negative keyword 'free' (broad) added to Search - Competitor (4 Nov)",
+    "label": "ruled_out",
+    "evidence": "It was made six weeks before the comparison and Competitor CPA stayed in a \u00a3109\u2013118 band afterwards, so it does not explain the last-week move."
+   },
+   {
+    "change_event_id": "cl-8rf6-chg-0002",
+    "cause": "Negative keyword 'free' (broad) added to SRCH_Generic_Broad (2 Nov)",
+    "label": "ruled_out",
+    "evidence": "It predates both weeks by over a month, and Generic CPA has stayed in a stable \u00a337.6\u201339.7 range since."
+   },
+   {
+    "change_event_id": "cl-8rf6-chg-0001",
+    "cause": "Negative keyword 'free' (broad) added to Brand | Exact (2 Nov)",
+    "label": "ruled_out",
+    "evidence": "Brand CPA was \u00a35.19 in the week before and \u00a35.19 last week, so it is unchanged and this edit is not a driver."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Campaign mix shift between weeks",
+    "label": "supported",
+    "evidence": "A slightly larger share of conversions came from high-CPA Competitor and NonBrand campaigns, adding about +\u00a30.14 to account CPA."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Within-campaign CPA improvement, mainly Generic Broad and Competitor",
+    "label": "supported",
+    "evidence": "Generic CPA fell \u00a30.93 and Competitor CPA fell \u00a34.79, a combined -\u00a30.36 on account CPA, partly offset by Shopping +\u00a30.09."
+   }
+  ],
+  "contributions": {
+   "total_change": -0.175,
+   "parts": [
+    {
+     "driver": "Conversion mix shift across campaigns",
+     "value": 0.141
+    },
+    {
+     "driver": "SRCH_Generic_Broad CPA improvement",
+     "value": -0.263
+    },
+    {
+     "driver": "Search - Competitor CPA improvement",
+     "value": -0.101
+    },
+    {
+     "driver": "Shopping CPA increase",
+     "value": 0.089
+    },
+    {
+     "driver": "Brand and NonBrand CPA changes",
+     "value": -0.041
+    }
+   ],
+   "remainder": 0
+  }
+ }
+}

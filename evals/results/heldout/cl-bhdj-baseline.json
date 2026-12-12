@@ -1,0 +1,30 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Google Ads CPA rose from $21.24 to $24.34 (+$3.10, +14.6%). Cost went from $8,293.76 to $9,889.39 and conversions from 390.47 to 406.29. The driver is SRCH_Comp. Its daily budget was raised from $60 to $180 on 24 Nov (12:00 IST). Its spend rose from $679 to $2,186 (3.2x) and conversions from 8.02 to 24.28. Budget-lost impression share fell from 14.0% to 2.7% and search impression share rose from 36.7% to 47.9%. SRCH_Comp runs at about $90 CPA against an account average of about $21. The extra $1,507 bought only 16.3 extra conversions, an incremental CPA of about $93. Its share of conversions went from 2.1% to 6.0%, and that mix shift explains about $2.77 of the $3.10 rise. The rest, about $0.33, is small CPA movement inside campaigns, mainly SRCH_Comp (+$5.3 to $90.03) and Brand (+$0.32), partly offset by Solutions (-$4.80). The other four campaigns were stable: Category $50.89, Solutions $98.37, PMax $20.60, Brand $7.93. GA4 fits this: google/cpc sessions rose 14% (6,584 to 7,519) but key events rose only 4%. The 19 Nov ad-copy change is not a cause. SRCH_Comp's CPC and conversion rate in the week of 16 Nov were in line with its prior weeks. Whether to keep the higher budget is a decision on whether $93 per incremental conversion is acceptable.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-bhdj-chg-0007\",\n      \"cause\": \"SRCH_Comp daily budget tripled ($60 to $180)\",\n      \"label\": \"supported\",\n      \"evidence\": \"SRCH_Comp cost rose from $679 to $2,186 and budget-lost IS fell from 14.0% to 2.7%. The extra spend converted at about $93 per conversion versus a $21 account CPA, which lifts blended CPA by about $2.77.\"\n    },\n    {\n      \"change_event_id\": \"cl-bhdj-chg-0006\",\n      \"cause\": \"SRCH_Comp RSA headline change to 'Winter Sale Now On' (19 Nov)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"In the week of 16 Nov, after the change, SRCH_Comp CPA ($84.71), CPC ($1.54) and conversion rate (1.82%) matched prior weeks, and last week's CPA move is explained by volume and mix.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 3.1,\n    \"parts\": [\n      {\"driver\": \"SRCH_Comp budget increase (conversion mix shift toward high-CPA campaign)\", \"value\": 2.77}\n    ],\n    \"remainder\": 0.33\n  }\n}\n```",
+ "parsed": {
+  "answer": "Google Ads CPA rose from $21.24 to $24.34 (+$3.10, +14.6%). Cost went from $8,293.76 to $9,889.39 and conversions from 390.47 to 406.29. The driver is SRCH_Comp. Its daily budget was raised from $60 to $180 on 24 Nov (12:00 IST). Its spend rose from $679 to $2,186 (3.2x) and conversions from 8.02 to 24.28. Budget-lost impression share fell from 14.0% to 2.7% and search impression share rose from 36.7% to 47.9%. SRCH_Comp runs at about $90 CPA against an account average of about $21. The extra $1,507 bought only 16.3 extra conversions, an incremental CPA of about $93. Its share of conversions went from 2.1% to 6.0%, and that mix shift explains about $2.77 of the $3.10 rise. The rest, about $0.33, is small CPA movement inside campaigns, mainly SRCH_Comp (+$5.3 to $90.03) and Brand (+$0.32), partly offset by Solutions (-$4.80). The other four campaigns were stable: Category $50.89, Solutions $98.37, PMax $20.60, Brand $7.93. GA4 fits this: google/cpc sessions rose 14% (6,584 to 7,519) but key events rose only 4%. The 19 Nov ad-copy change is not a cause. SRCH_Comp's CPC and conversion rate in the week of 16 Nov were in line with its prior weeks. Whether to keep the higher budget is a decision on whether $93 per incremental conversion is acceptable.",
+  "causes": [
+   {
+    "change_event_id": "cl-bhdj-chg-0007",
+    "cause": "SRCH_Comp daily budget tripled ($60 to $180)",
+    "label": "supported",
+    "evidence": "SRCH_Comp cost rose from $679 to $2,186 and budget-lost IS fell from 14.0% to 2.7%. The extra spend converted at about $93 per conversion versus a $21 account CPA, which lifts blended CPA by about $2.77."
+   },
+   {
+    "change_event_id": "cl-bhdj-chg-0006",
+    "cause": "SRCH_Comp RSA headline change to 'Winter Sale Now On' (19 Nov)",
+    "label": "ruled_out",
+    "evidence": "In the week of 16 Nov, after the change, SRCH_Comp CPA ($84.71), CPC ($1.54) and conversion rate (1.82%) matched prior weeks, and last week's CPA move is explained by volume and mix."
+   }
+  ],
+  "contributions": {
+   "total_change": 3.1,
+   "parts": [
+    {
+     "driver": "SRCH_Comp budget increase (conversion mix shift toward high-CPA campaign)",
+     "value": 2.77
+    }
+   ],
+   "remainder": 0.33
+  }
+ }
+}

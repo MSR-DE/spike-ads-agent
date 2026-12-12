@@ -1,0 +1,30 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from 19.69 to 22.61 (+2.93, +14.9%). Cost went from 8,720 to 9,667 (+10.9%) and conversions fell from 442.98 to 427.48 (-3.5%). Almost all of the rise comes from NonBrand | Category. Its cost jumped from 4,689.65 to 5,639.36 (+20%) while conversions fell from 53.47 to 41.91 (-22%), so its CPA went from 87.71 to 134.56. Clicks and impressions barely moved (2,455 to 2,432 clicks), so the cost came from price and quality: CPC rose from 1.91 to 2.32 and conversion rate fell from 2.18% to 1.72%. If NonBrand had held last week's numbers, blended CPA would have been about 19.85. That puts roughly +2.76 of the +2.93 on NonBrand, and the other +0.17 is small movement elsewhere. The likely cause is the bidding change on 16 Dec (16:30 UTC, 11:30 ET), which switched NonBrand from Target CPA 35 to Maximize Clicks. Timing fits, since the spike appears only in the week containing the change. Brand, Conquest and Shopping CPAs were flat (6.95, 121.31, 21.77), and impressions and search impression share were stable, so this is not a demand or budget issue. The 12 Dec Conquest ad copy change did not move Conquest CPA materially. GA4 google/cpc key events fell about 3.7%, which agrees directionally. Weekly data cannot isolate the post-change days, so the full-week effect of the bidding change is probably larger than shown. Recommend reverting to Target CPA or capping the bids.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-h7tq-chg-0008\",\n      \"cause\": \"NonBrand | Category bidding switched from Target CPA to Maximize Clicks\",\n      \"label\": \"supported\",\n      \"evidence\": \"The change on 16 Dec falls in last week, and NonBrand cost rose 20%, CPC went from 1.91 to 2.32 and conversions fell 22%, lifting its CPA from 87.71 to 134.56, while other campaigns were flat.\"\n    },\n    {\n      \"change_event_id\": \"cl-h7tq-chg-0007\",\n      \"cause\": \"Conquest RSA headline changed to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Conquest CPA moved only from 119.91 to 121.31 on about 7 conversions and 888 in spend, which is well within normal weekly variation and too small to explain a 2.93 blended rise.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 2.93,\n    \"parts\": [\n      {\"driver\": \"NonBrand | Category CPA deterioration (bidding change to Maximize Clicks)\", \"value\": 2.76}\n    ],\n    \"remainder\": 0.17\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from 19.69 to 22.61 (+2.93, +14.9%). Cost went from 8,720 to 9,667 (+10.9%) and conversions fell from 442.98 to 427.48 (-3.5%). Almost all of the rise comes from NonBrand | Category. Its cost jumped from 4,689.65 to 5,639.36 (+20%) while conversions fell from 53.47 to 41.91 (-22%), so its CPA went from 87.71 to 134.56. Clicks and impressions barely moved (2,455 to 2,432 clicks), so the cost came from price and quality: CPC rose from 1.91 to 2.32 and conversion rate fell from 2.18% to 1.72%. If NonBrand had held last week's numbers, blended CPA would have been about 19.85. That puts roughly +2.76 of the +2.93 on NonBrand, and the other +0.17 is small movement elsewhere. The likely cause is the bidding change on 16 Dec (16:30 UTC, 11:30 ET), which switched NonBrand from Target CPA 35 to Maximize Clicks. Timing fits, since the spike appears only in the week containing the change. Brand, Conquest and Shopping CPAs were flat (6.95, 121.31, 21.77), and impressions and search impression share were stable, so this is not a demand or budget issue. The 12 Dec Conquest ad copy change did not move Conquest CPA materially. GA4 google/cpc key events fell about 3.7%, which agrees directionally. Weekly data cannot isolate the post-change days, so the full-week effect of the bidding change is probably larger than shown. Recommend reverting to Target CPA or capping the bids.",
+  "causes": [
+   {
+    "change_event_id": "cl-h7tq-chg-0008",
+    "cause": "NonBrand | Category bidding switched from Target CPA to Maximize Clicks",
+    "label": "supported",
+    "evidence": "The change on 16 Dec falls in last week, and NonBrand cost rose 20%, CPC went from 1.91 to 2.32 and conversions fell 22%, lifting its CPA from 87.71 to 134.56, while other campaigns were flat."
+   },
+   {
+    "change_event_id": "cl-h7tq-chg-0007",
+    "cause": "Conquest RSA headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Conquest CPA moved only from 119.91 to 121.31 on about 7 conversions and 888 in spend, which is well within normal weekly variation and too small to explain a 2.93 blended rise."
+   }
+  ],
+  "contributions": {
+   "total_change": 2.93,
+   "parts": [
+    {
+     "driver": "NonBrand | Category CPA deterioration (bidding change to Maximize Clicks)",
+     "value": 2.76
+    }
+   ],
+   "remainder": 0.17
+  }
+ }
+}

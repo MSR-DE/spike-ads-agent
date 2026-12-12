@@ -1,0 +1,30 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Google Ads cost per conversion rose from \u20b921.59 to \u20b923.46 (+\u20b91.86, +8.6%) in the week of 14\u201320 Dec versus 7\u201313 Dec. Cost was \u20b97,981.61 \u2192 \u20b98,597.87 and conversions were 369.66 \u2192 366.56. The cause is almost entirely NonBrand | Category. On 17 Dec 09:00 its bidding changed from Target CPA (35) to Maximize Clicks. NonBrand CPA went from \u20b941.67 to \u20b954.27 for the week. Before the change (14\u201316 Dec) it was \u20b941.48. After it (17\u201320 Dec) it was \u20b967.59, with CPC at ~\u20b91.91 vs \u20b91.50 and conversion rate at 2.83% vs 3.62%. Weekly NonBrand cost rose \u20b9629 while conversions fell from 102.0 to 89.9. If NonBrand had kept last week's cost at the prior week's CPA, account CPA would have been ~\u20b921.84. So the bidding change explains about \u20b91.62 of the \u20b91.86 increase. The remaining ~\u20b90.24 is small movement elsewhere (the other four campaigns combined improved from \u20b913.94 to \u20b913.44). The 10 Dec Competitor ad copy change shows no effect: Competitor CPA was \u20b9103.39 before and \u20b9103.54 after. Impression share and budget-lost share were stable, so this is not a budget or auction-share issue. Two caveats: GA4 google/cpc key events fell only ~1.5% (343.97 \u2192 338.80), far less than the Ads NonBrand drop, so Ads conversion counts should be verified. The 21 Dec row is a partial week and was excluded. Recommend reverting NonBrand to Target CPA or adding a CPC cap.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-cwr9-chg-0007\",\n      \"cause\": \"NonBrand | Category bidding switched from Target CPA to Maximize Clicks\",\n      \"label\": \"supported\",\n      \"evidence\": \"NonBrand CPA went from ~\u20b941.5 on 14\u201316 Dec to ~\u20b967.6 on 17\u201320 Dec, with CPC up ~27% and conversion rate down from 3.62% to 2.83%, starting the day of the change.\"\n    },\n    {\n      \"change_event_id\": \"cl-cwr9-chg-0006\",\n      \"cause\": \"Competitor RSA #3 headline change to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Search - Competitor CPA was flat (\u20b9103.39 \u2192 \u20b9103.54) and conversion rate was unchanged at 1.74%, and the campaign is too small to move account CPA.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 1.86,\n    \"parts\": [\n      {\"driver\": \"NonBrand | Category bidding change (Maximize Clicks): higher CPC and lower conversion rate\", \"value\": 1.62}\n    ],\n    \"remainder\": 0.24\n  }\n}\n```",
+ "parsed": {
+  "answer": "Google Ads cost per conversion rose from \u20b921.59 to \u20b923.46 (+\u20b91.86, +8.6%) in the week of 14\u201320 Dec versus 7\u201313 Dec. Cost was \u20b97,981.61 \u2192 \u20b98,597.87 and conversions were 369.66 \u2192 366.56. The cause is almost entirely NonBrand | Category. On 17 Dec 09:00 its bidding changed from Target CPA (35) to Maximize Clicks. NonBrand CPA went from \u20b941.67 to \u20b954.27 for the week. Before the change (14\u201316 Dec) it was \u20b941.48. After it (17\u201320 Dec) it was \u20b967.59, with CPC at ~\u20b91.91 vs \u20b91.50 and conversion rate at 2.83% vs 3.62%. Weekly NonBrand cost rose \u20b9629 while conversions fell from 102.0 to 89.9. If NonBrand had kept last week's cost at the prior week's CPA, account CPA would have been ~\u20b921.84. So the bidding change explains about \u20b91.62 of the \u20b91.86 increase. The remaining ~\u20b90.24 is small movement elsewhere (the other four campaigns combined improved from \u20b913.94 to \u20b913.44). The 10 Dec Competitor ad copy change shows no effect: Competitor CPA was \u20b9103.39 before and \u20b9103.54 after. Impression share and budget-lost share were stable, so this is not a budget or auction-share issue. Two caveats: GA4 google/cpc key events fell only ~1.5% (343.97 \u2192 338.80), far less than the Ads NonBrand drop, so Ads conversion counts should be verified. The 21 Dec row is a partial week and was excluded. Recommend reverting NonBrand to Target CPA or adding a CPC cap.",
+  "causes": [
+   {
+    "change_event_id": "cl-cwr9-chg-0007",
+    "cause": "NonBrand | Category bidding switched from Target CPA to Maximize Clicks",
+    "label": "supported",
+    "evidence": "NonBrand CPA went from ~\u20b941.5 on 14\u201316 Dec to ~\u20b967.6 on 17\u201320 Dec, with CPC up ~27% and conversion rate down from 3.62% to 2.83%, starting the day of the change."
+   },
+   {
+    "change_event_id": "cl-cwr9-chg-0006",
+    "cause": "Competitor RSA #3 headline change to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Search - Competitor CPA was flat (\u20b9103.39 \u2192 \u20b9103.54) and conversion rate was unchanged at 1.74%, and the campaign is too small to move account CPA."
+   }
+  ],
+  "contributions": {
+   "total_change": 1.86,
+   "parts": [
+    {
+     "driver": "NonBrand | Category bidding change (Maximize Clicks): higher CPC and lower conversion rate",
+     "value": 1.62
+    }
+   ],
+   "remainder": 0.24
+  }
+ }
+}
