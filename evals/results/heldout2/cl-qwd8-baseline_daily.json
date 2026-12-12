@@ -1,0 +1,72 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from $19.91 to $21.59 (+$1.68, +8.4%). Spend was $9,638 \u2192 $10,366 and conversions were 484.1 \u2192 480.2. The increase comes almost entirely from SRCH_Generic_Broad. Its CPA went from $43.31 to $60.61, with cost up $658 (+15%) and conversions down from 101.4 to 83.3 (-18%). The other four campaigns were stable. Brand CPA was $8.31 vs $8.43, Conquest $99.91 vs $100.62, NonBrand $121.70 vs $119.34, and Shopping $18.80 vs $19.51. Generic Broad was on trend through Dec 1 (CPA $39.20). From Dec 2 it ran at $66-$82 a day (about $75 for Dec 2-6). Conversion rate fell from about 3.6% to about 2.3%, and CPC rose from $1.49 to $1.69. If Generic Broad had held its prior CPA at last week's spend, blended CPA would have been about $20.19. That puts roughly $1.40 of the $1.68 on Generic Broad, and the other $0.28 is spread across the other campaigns. Two changes hit Generic Broad on Dec 2, 90 minutes apart: the switch from Target CPA $40 to Maximize Conversions, and the final URL change to /pricing-v2. Together they plausibly explain the drop, but the data cannot say how much each caused. The Nov 28 Conquest ad copy change shows no effect. Recommendation: check the /pricing-v2 landing page and conversion tracking, and consider restoring the Target CPA bid strategy.\",\n  \"causes\": [\n    {\"change_event_id\": \"cl-qwd8-chg-0008\", \"cause\": \"Generic Broad bidding switched from Target CPA 40 to Maximize Conversions\", \"label\": \"cannot_be_determined\", \"evidence\": \"Generic Broad CPC rose from $1.49 to $1.69 and CPA jumped from $39 to $78 on Dec 2, but the URL change landed the same day, so the two effects cannot be separated.\"},\n    {\"change_event_id\": \"cl-qwd8-chg-0009\", \"cause\": \"Generic Broad final URL changed to /pricing-v2\", \"label\": \"cannot_be_determined\", \"evidence\": \"Conversion rate fell from about 3.6% to about 2.3% from Dec 2, but the bidding change happened 90 minutes earlier, so the effects are confounded.\"},\n    {\"change_event_id\": \"cl-qwd8-chg-0007\", \"cause\": \"Conquest RSA headline changed to Winter Sale\", \"label\": \"ruled_out\", \"evidence\": \"Conquest CPA was $99.91 vs $100.62 and conversion rate 2.21% vs 2.23%, and the campaign is under 7% of spend.\"},\n    {\"change_event_id\": \"cl-qwd8-chg-0006\", \"cause\": \"Negative keyword 'free' added to Conquest (Nov 9)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks, and Conquest CPA was flat at about $100 across Nov 16, Nov 23 and Nov 30.\"},\n    {\"change_event_id\": \"cl-qwd8-chg-0005\", \"cause\": \"Negative keyword 'jobs' added to NonBrand (Oct 31)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks, and NonBrand CPA was stable at $119-$122 in the last two weeks.\"},\n    {\"change_event_id\": \"cl-qwd8-chg-0004\", \"cause\": \"Negative keyword 'jobs' added to Generic Broad (Oct 22)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both weeks by over a month, and Generic Broad CPA held at about $43-$44 until Dec 1.\"},\n    {\"change_event_id\": \"cl-qwd8-chg-0003\", \"cause\": \"Negative keyword 'jobs' added to Brand (Oct 22)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both weeks, and Brand CPA was steady at $8.31-$8.43.\"},\n    {\"change_event_id\": \"cl-qwd8-chg-0002\", \"cause\": \"Negative keyword 'cheap' added to Brand (Oct 18)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both weeks, and Brand CPA was steady at $8.31-$8.43.\"},\n    {\"change_event_id\": \"cl-qwd8-chg-0001\", \"cause\": \"Negative keyword 'cheap' added to NonBrand (Oct 15)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both weeks, and NonBrand CPA was stable at $119-$122.\"}\n  ],\n  \"contributions\": {\n    \"total_change\": 1.68,\n    \"parts\": [\n      {\"driver\": \"SRCH_Generic_Broad CPA deterioration from Dec 2 (bidding change plus URL change, not separable)\", \"value\": 1.40}\n    ],\n    \"remainder\": 0.28\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from $19.91 to $21.59 (+$1.68, +8.4%). Spend was $9,638 \u2192 $10,366 and conversions were 484.1 \u2192 480.2. The increase comes almost entirely from SRCH_Generic_Broad. Its CPA went from $43.31 to $60.61, with cost up $658 (+15%) and conversions down from 101.4 to 83.3 (-18%). The other four campaigns were stable. Brand CPA was $8.31 vs $8.43, Conquest $99.91 vs $100.62, NonBrand $121.70 vs $119.34, and Shopping $18.80 vs $19.51. Generic Broad was on trend through Dec 1 (CPA $39.20). From Dec 2 it ran at $66-$82 a day (about $75 for Dec 2-6). Conversion rate fell from about 3.6% to about 2.3%, and CPC rose from $1.49 to $1.69. If Generic Broad had held its prior CPA at last week's spend, blended CPA would have been about $20.19. That puts roughly $1.40 of the $1.68 on Generic Broad, and the other $0.28 is spread across the other campaigns. Two changes hit Generic Broad on Dec 2, 90 minutes apart: the switch from Target CPA $40 to Maximize Conversions, and the final URL change to /pricing-v2. Together they plausibly explain the drop, but the data cannot say how much each caused. The Nov 28 Conquest ad copy change shows no effect. Recommendation: check the /pricing-v2 landing page and conversion tracking, and consider restoring the Target CPA bid strategy.",
+  "causes": [
+   {
+    "change_event_id": "cl-qwd8-chg-0008",
+    "cause": "Generic Broad bidding switched from Target CPA 40 to Maximize Conversions",
+    "label": "cannot_be_determined",
+    "evidence": "Generic Broad CPC rose from $1.49 to $1.69 and CPA jumped from $39 to $78 on Dec 2, but the URL change landed the same day, so the two effects cannot be separated."
+   },
+   {
+    "change_event_id": "cl-qwd8-chg-0009",
+    "cause": "Generic Broad final URL changed to /pricing-v2",
+    "label": "cannot_be_determined",
+    "evidence": "Conversion rate fell from about 3.6% to about 2.3% from Dec 2, but the bidding change happened 90 minutes earlier, so the effects are confounded."
+   },
+   {
+    "change_event_id": "cl-qwd8-chg-0007",
+    "cause": "Conquest RSA headline changed to Winter Sale",
+    "label": "ruled_out",
+    "evidence": "Conquest CPA was $99.91 vs $100.62 and conversion rate 2.21% vs 2.23%, and the campaign is under 7% of spend."
+   },
+   {
+    "change_event_id": "cl-qwd8-chg-0006",
+    "cause": "Negative keyword 'free' added to Conquest (Nov 9)",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks, and Conquest CPA was flat at about $100 across Nov 16, Nov 23 and Nov 30."
+   },
+   {
+    "change_event_id": "cl-qwd8-chg-0005",
+    "cause": "Negative keyword 'jobs' added to NonBrand (Oct 31)",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks, and NonBrand CPA was stable at $119-$122 in the last two weeks."
+   },
+   {
+    "change_event_id": "cl-qwd8-chg-0004",
+    "cause": "Negative keyword 'jobs' added to Generic Broad (Oct 22)",
+    "label": "ruled_out",
+    "evidence": "It predates both weeks by over a month, and Generic Broad CPA held at about $43-$44 until Dec 1."
+   },
+   {
+    "change_event_id": "cl-qwd8-chg-0003",
+    "cause": "Negative keyword 'jobs' added to Brand (Oct 22)",
+    "label": "ruled_out",
+    "evidence": "It predates both weeks, and Brand CPA was steady at $8.31-$8.43."
+   },
+   {
+    "change_event_id": "cl-qwd8-chg-0002",
+    "cause": "Negative keyword 'cheap' added to Brand (Oct 18)",
+    "label": "ruled_out",
+    "evidence": "It predates both weeks, and Brand CPA was steady at $8.31-$8.43."
+   },
+   {
+    "change_event_id": "cl-qwd8-chg-0001",
+    "cause": "Negative keyword 'cheap' added to NonBrand (Oct 15)",
+    "label": "ruled_out",
+    "evidence": "It predates both weeks, and NonBrand CPA was stable at $119-$122."
+   }
+  ],
+  "contributions": {
+   "total_change": 1.68,
+   "parts": [
+    {
+     "driver": "SRCH_Generic_Broad CPA deterioration from Dec 2 (bidding change plus URL change, not separable)",
+     "value": 1.4
+    }
+   ],
+   "remainder": 0.28
+  }
+ }
+}

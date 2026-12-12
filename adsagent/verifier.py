@@ -116,7 +116,14 @@ class Verifier:
     def check_text(self, text: str, report: VerifyReport) -> None:
         masked = _mask(text, self.name_patterns + STRIP_PATTERNS[:1])
         # Remember figure references before masking them away.
-        refs = [(m.start(), m.end(), FIG_REF.findall(m.group(0))) for m in FIG_REF_ANY.finditer(masked)]
+        refs: list[tuple[int, int, list[str]]] = []
+        for m in FIG_REF_ANY.finditer(masked):
+            ids = FIG_REF.findall(m.group(0))
+            if refs and not masked[refs[-1][1]:m.start()].strip():
+                # Adjacent references ("5.66 to 5.78 [F1][F2]") form one citation group.
+                refs[-1] = (refs[-1][0], m.end(), refs[-1][2] + ids)
+            else:
+                refs.append((m.start(), m.end(), ids))
         for _, _, ids in refs:
             for fid in ids:
                 if fid not in report.cited_figures:

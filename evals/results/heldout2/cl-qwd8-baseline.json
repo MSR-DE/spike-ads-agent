@@ -1,0 +1,40 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from $19.91 (week_before: $9,638.05 / 484.10 conv) to $21.59 (last_week: $10,365.92 / 480.16 conv), +$1.68 (+8.4%). Almost all of it is SRCH_Generic_Broad. Its CPA went from $43.31 to $60.61, cost from $4,391.89 to $5,049.72 (+$658), and conversions from 101.41 to 83.31 (-18). Clicks were flat (2,955 to 2,991), so this was a price and conversion-rate move, not a traffic move. CPC rose from $1.49 to $1.69 and conversion rate fell from 3.43% to 2.79%. Holding Generic Broad at last week's level with everything else as actual, CPA would have been about $19.48. Of the +$1.68: about +$1.20 is Generic Broad's higher CPC, about +$0.90 is its lower conversion rate, and about -$0.42 is other campaigns, which were slightly better (Brand and Shopping conversions up). The other campaigns' CPAs were stable. GA4 agrees: google/cpc sessions rose (7,796 to 7,877) while key events fell (450.4 to 440.9). The likely cause is the Dec 2 (Wednesday) Generic Broad bidding change from Target CPA $40 to Maximize Conversions, and/or the final URL change to /pricing-v2 about 1.5 hours later. Both happened mid-week and weekly data can't separate them or show whether the decline began before Dec 2. The CPC/conversion-rate split is arithmetic, not proven causation. Daily data would settle it.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-qwd8-chg-0008\",\n      \"cause\": \"Generic Broad bidding change from Target CPA $40 to Maximize Conversions\",\n      \"label\": \"supported\",\n      \"evidence\": \"Generic Broad CPC rose 1.49 to 1.69 and CPA 43.31 to 60.61 in the week the cap was removed on Dec 2, but weekly data can't isolate it from the same-day URL change.\"\n    },\n    {\n      \"change_event_id\": \"cl-qwd8-chg-0009\",\n      \"cause\": \"Generic Broad RSA final URL changed to /pricing-v2\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"Generic Broad conversion rate fell 3.43% to 2.79% with flat clicks, which is consistent with a landing page effect, but the change was made 1.5 hours after the bidding change and the weekly data cannot separate them.\"\n    },\n    {\n      \"change_event_id\": \"cl-qwd8-chg-0007\",\n      \"cause\": \"Conquest RSA #3 headline change to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"The change was made Nov 28 (week_before), and Conquest CPA was stable (100.62 to 99.91) with conversion rate flat (2.23% to 2.21%), so it did not drive the account CPA rise.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 1.68,\n    \"parts\": [\n      {\"driver\": \"SRCH_Generic_Broad higher CPC (1.49 to 1.69)\", \"value\": 1.2},\n      {\"driver\": \"SRCH_Generic_Broad lower conversion rate/volume (3.43% to 2.79%)\", \"value\": 0.9}\n    ],\n    \"remainder\": -0.42\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from $19.91 (week_before: $9,638.05 / 484.10 conv) to $21.59 (last_week: $10,365.92 / 480.16 conv), +$1.68 (+8.4%). Almost all of it is SRCH_Generic_Broad. Its CPA went from $43.31 to $60.61, cost from $4,391.89 to $5,049.72 (+$658), and conversions from 101.41 to 83.31 (-18). Clicks were flat (2,955 to 2,991), so this was a price and conversion-rate move, not a traffic move. CPC rose from $1.49 to $1.69 and conversion rate fell from 3.43% to 2.79%. Holding Generic Broad at last week's level with everything else as actual, CPA would have been about $19.48. Of the +$1.68: about +$1.20 is Generic Broad's higher CPC, about +$0.90 is its lower conversion rate, and about -$0.42 is other campaigns, which were slightly better (Brand and Shopping conversions up). The other campaigns' CPAs were stable. GA4 agrees: google/cpc sessions rose (7,796 to 7,877) while key events fell (450.4 to 440.9). The likely cause is the Dec 2 (Wednesday) Generic Broad bidding change from Target CPA $40 to Maximize Conversions, and/or the final URL change to /pricing-v2 about 1.5 hours later. Both happened mid-week and weekly data can't separate them or show whether the decline began before Dec 2. The CPC/conversion-rate split is arithmetic, not proven causation. Daily data would settle it.",
+  "causes": [
+   {
+    "change_event_id": "cl-qwd8-chg-0008",
+    "cause": "Generic Broad bidding change from Target CPA $40 to Maximize Conversions",
+    "label": "supported",
+    "evidence": "Generic Broad CPC rose 1.49 to 1.69 and CPA 43.31 to 60.61 in the week the cap was removed on Dec 2, but weekly data can't isolate it from the same-day URL change."
+   },
+   {
+    "change_event_id": "cl-qwd8-chg-0009",
+    "cause": "Generic Broad RSA final URL changed to /pricing-v2",
+    "label": "cannot_be_determined",
+    "evidence": "Generic Broad conversion rate fell 3.43% to 2.79% with flat clicks, which is consistent with a landing page effect, but the change was made 1.5 hours after the bidding change and the weekly data cannot separate them."
+   },
+   {
+    "change_event_id": "cl-qwd8-chg-0007",
+    "cause": "Conquest RSA #3 headline change to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "The change was made Nov 28 (week_before), and Conquest CPA was stable (100.62 to 99.91) with conversion rate flat (2.23% to 2.21%), so it did not drive the account CPA rise."
+   }
+  ],
+  "contributions": {
+   "total_change": 1.68,
+   "parts": [
+    {
+     "driver": "SRCH_Generic_Broad higher CPC (1.49 to 1.69)",
+     "value": 1.2
+    },
+    {
+     "driver": "SRCH_Generic_Broad lower conversion rate/volume (3.43% to 2.79%)",
+     "value": 0.9
+    }
+   ],
+   "remainder": -0.42
+  }
+ }
+}

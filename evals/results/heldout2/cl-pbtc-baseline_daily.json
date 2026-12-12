@@ -1,0 +1,34 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads cost per conversion rose from \u20b923.42 to \u20b927.81 (+\u20b94.40, +18.8%). Cost rose from \u20b911,454.59 to \u20b913,605.66 (+18.8%) while conversions were flat (489.20 to 489.21). The cause is the Competitor | Conquest daily budget increase from 60 to 180 on 9 Nov. Competitor spend rose from \u20b9919.78 to \u20b93,261.50 (+\u20b92,341.72), and its impressions went from 11.7k to 41.5k. Its budget-lost impression share fell from 14.2% to 2.1%, and search impression share rose from 37.0% to 48.9%. Competitor conversions rose only from 7.94 to 27.80, so the extra spend bought conversions at about \u20b9118 each, roughly 5x the account average. Competitor's own CPA barely moved (\u20b9115.84 to \u20b9117.32). The increase came from mix: Competitor went from 1.6% to 5.7% of conversions. A mix-versus-rate split gives about +\u20b93.96 from mix shift (Competitor alone +\u20b94.70, offset by -\u20b90.74 from the other campaigns) and +\u20b90.44 from small within-campaign CPA drifts. The 5 Nov Conquest ad copy change is ruled out: Competitor conv rate was 2.35% the week before and 2.31% last week, with no break after 5 Nov. NonBrand, PMax-free Shopping and Brand were stable. Caveat: total conversions did not rise despite the extra spend, because Brand and NonBrand conversions dipped within their normal ranges. The extra Competitor volume therefore looks non-incremental at the account level. GA4 agrees: google/cpc sessions rose 9% (8,023 to 8,765) but key events stayed flat (450.7 to 450.3).\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-pbtc-chg-0005\",\n      \"cause\": \"Competitor | Conquest daily budget tripled (60 to 180)\",\n      \"label\": \"supported\",\n      \"evidence\": \"Competitor daily spend jumped from about \u20b9110-140 to \u20b9410-510 from 9 Nov, with marginal CPA near \u20b9118 against an account CPA of \u20b923, and mix shift explains about \u20b93.96 of the \u20b94.40 rise.\"\n    },\n    {\n      \"change_event_id\": \"cl-pbtc-chg-0004\",\n      \"cause\": \"Conquest RSA #3 headline change to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Competitor conv rate was 2.35% the week before and 2.31% last week, daily conv rates showed no step change after 5 Nov, and its CPA moved only \u20b9115.84 to \u20b9117.32, worth about \u20b90.08 of the blended change.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 4.40,\n    \"parts\": [\n      {\"driver\": \"Mix shift toward Competitor | Conquest after budget increase (net of other campaigns)\", \"value\": 3.96},\n      {\"driver\": \"Within-campaign CPA changes (all campaigns)\", \"value\": 0.44}\n    ],\n    \"remainder\": 0.00\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads cost per conversion rose from \u20b923.42 to \u20b927.81 (+\u20b94.40, +18.8%). Cost rose from \u20b911,454.59 to \u20b913,605.66 (+18.8%) while conversions were flat (489.20 to 489.21). The cause is the Competitor | Conquest daily budget increase from 60 to 180 on 9 Nov. Competitor spend rose from \u20b9919.78 to \u20b93,261.50 (+\u20b92,341.72), and its impressions went from 11.7k to 41.5k. Its budget-lost impression share fell from 14.2% to 2.1%, and search impression share rose from 37.0% to 48.9%. Competitor conversions rose only from 7.94 to 27.80, so the extra spend bought conversions at about \u20b9118 each, roughly 5x the account average. Competitor's own CPA barely moved (\u20b9115.84 to \u20b9117.32). The increase came from mix: Competitor went from 1.6% to 5.7% of conversions. A mix-versus-rate split gives about +\u20b93.96 from mix shift (Competitor alone +\u20b94.70, offset by -\u20b90.74 from the other campaigns) and +\u20b90.44 from small within-campaign CPA drifts. The 5 Nov Conquest ad copy change is ruled out: Competitor conv rate was 2.35% the week before and 2.31% last week, with no break after 5 Nov. NonBrand, PMax-free Shopping and Brand were stable. Caveat: total conversions did not rise despite the extra spend, because Brand and NonBrand conversions dipped within their normal ranges. The extra Competitor volume therefore looks non-incremental at the account level. GA4 agrees: google/cpc sessions rose 9% (8,023 to 8,765) but key events stayed flat (450.7 to 450.3).",
+  "causes": [
+   {
+    "change_event_id": "cl-pbtc-chg-0005",
+    "cause": "Competitor | Conquest daily budget tripled (60 to 180)",
+    "label": "supported",
+    "evidence": "Competitor daily spend jumped from about \u20b9110-140 to \u20b9410-510 from 9 Nov, with marginal CPA near \u20b9118 against an account CPA of \u20b923, and mix shift explains about \u20b93.96 of the \u20b94.40 rise."
+   },
+   {
+    "change_event_id": "cl-pbtc-chg-0004",
+    "cause": "Conquest RSA #3 headline change to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Competitor conv rate was 2.35% the week before and 2.31% last week, daily conv rates showed no step change after 5 Nov, and its CPA moved only \u20b9115.84 to \u20b9117.32, worth about \u20b90.08 of the blended change."
+   }
+  ],
+  "contributions": {
+   "total_change": 4.4,
+   "parts": [
+    {
+     "driver": "Mix shift toward Competitor | Conquest after budget increase (net of other campaigns)",
+     "value": 3.96
+    },
+    {
+     "driver": "Within-campaign CPA changes (all campaigns)",
+     "value": 0.44
+    }
+   ],
+   "remainder": 0.0
+  }
+ }
+}

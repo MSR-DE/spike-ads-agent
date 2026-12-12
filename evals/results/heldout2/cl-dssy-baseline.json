@@ -1,0 +1,40 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from \u20b921.67 to \u20b922.22 (+\u20b90.55, +2.5%). Cost was \u20b98,717 \u2192 \u20b98,795 and conversions were 402.3 \u2192 395.9. The small net rise hides two offsetting moves. (1) Search - Generic deteriorated: conversions fell from 110.3 to 80.4 (-27%) on flat cost (\u20b94,397 \u2192 \u20b94,382) and flat clicks (3,241 \u2192 3,276). Conversion rate fell from 3.40% to 2.45% and CPA rose from \u20b939.85 to \u20b954.53. Holding Generic conversions at last week's level would have lowered blended CPA by about \u20b91.56, so this added about +\u20b91.56. (2) SRCH_Brand_Core improved: conversions rose from 242.3 to 266.1 (conv rate 8.79% \u2192 9.33%, CPA \u20b97.70 \u2192 \u20b97.30). That offset about \u20b91.22. The remaining +\u20b90.21 is mainly slightly higher spend, mostly Brand (+\u20b977), and small movements in Comp and Services. The likeliest cause of the Generic drop is the switch from Maximize Conversions to Target CPA (38) at 09:45 Sydney on 23 Nov, the first morning of the week. Generic is now well above its target. This is timing-based and rests on one week of data, so the learning period could be involved. The Generic final-URL change on 25 Nov (Sydney time) overlaps and cannot be separated using weekly data. The Comp ad-copy change is not a meaningful driver. GA4 google/cpc key events fell only 2.6% (376.9 \u2192 367.1), so the Generic drop was largely offset by Brand gains.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-dssy-chg-0008\",\n      \"cause\": \"Search - Generic switched to Target CPA 38\",\n      \"label\": \"supported\",\n      \"evidence\": \"The change took effect Mon 23 Nov 09:45 Sydney time, and Generic conv rate fell from 3.40% to 2.45% and CPA rose from 39.85 to 54.53 on flat clicks and cost. It is the only campaign with a material deterioration, though one week of data cannot rule out a learning-period effect.\"\n    },\n    {\n      \"change_event_id\": \"cl-dssy-chg-0009\",\n      \"cause\": \"Generic RSA final URL changed to /pricing-v2\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"It went live Tue 25 Nov 16:15 Sydney time, partway through a week already affected by the bidding change, and weekly data cannot separate the two effects.\"\n    },\n    {\n      \"change_event_id\": \"cl-dssy-chg-0007\",\n      \"cause\": \"SRCH_Comp RSA headline changed to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Comp is only about \u20b9877 of spend and about 10 conversions per week, and its CPA moved from 79.10 to 83.78, within its usual 76-80 range, so it cannot explain the blended change.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 0.55,\n    \"parts\": [\n      {\"driver\": \"Search - Generic conversion drop (conv rate 3.40% to 2.45%)\", \"value\": 1.56},\n      {\"driver\": \"SRCH_Brand_Core conversion gain (conv rate 8.79% to 9.33%)\", \"value\": -1.22}\n    ],\n    \"remainder\": 0.21\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u20b921.67 to \u20b922.22 (+\u20b90.55, +2.5%). Cost was \u20b98,717 \u2192 \u20b98,795 and conversions were 402.3 \u2192 395.9. The small net rise hides two offsetting moves. (1) Search - Generic deteriorated: conversions fell from 110.3 to 80.4 (-27%) on flat cost (\u20b94,397 \u2192 \u20b94,382) and flat clicks (3,241 \u2192 3,276). Conversion rate fell from 3.40% to 2.45% and CPA rose from \u20b939.85 to \u20b954.53. Holding Generic conversions at last week's level would have lowered blended CPA by about \u20b91.56, so this added about +\u20b91.56. (2) SRCH_Brand_Core improved: conversions rose from 242.3 to 266.1 (conv rate 8.79% \u2192 9.33%, CPA \u20b97.70 \u2192 \u20b97.30). That offset about \u20b91.22. The remaining +\u20b90.21 is mainly slightly higher spend, mostly Brand (+\u20b977), and small movements in Comp and Services. The likeliest cause of the Generic drop is the switch from Maximize Conversions to Target CPA (38) at 09:45 Sydney on 23 Nov, the first morning of the week. Generic is now well above its target. This is timing-based and rests on one week of data, so the learning period could be involved. The Generic final-URL change on 25 Nov (Sydney time) overlaps and cannot be separated using weekly data. The Comp ad-copy change is not a meaningful driver. GA4 google/cpc key events fell only 2.6% (376.9 \u2192 367.1), so the Generic drop was largely offset by Brand gains.",
+  "causes": [
+   {
+    "change_event_id": "cl-dssy-chg-0008",
+    "cause": "Search - Generic switched to Target CPA 38",
+    "label": "supported",
+    "evidence": "The change took effect Mon 23 Nov 09:45 Sydney time, and Generic conv rate fell from 3.40% to 2.45% and CPA rose from 39.85 to 54.53 on flat clicks and cost. It is the only campaign with a material deterioration, though one week of data cannot rule out a learning-period effect."
+   },
+   {
+    "change_event_id": "cl-dssy-chg-0009",
+    "cause": "Generic RSA final URL changed to /pricing-v2",
+    "label": "cannot_be_determined",
+    "evidence": "It went live Tue 25 Nov 16:15 Sydney time, partway through a week already affected by the bidding change, and weekly data cannot separate the two effects."
+   },
+   {
+    "change_event_id": "cl-dssy-chg-0007",
+    "cause": "SRCH_Comp RSA headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Comp is only about \u20b9877 of spend and about 10 conversions per week, and its CPA moved from 79.10 to 83.78, within its usual 76-80 range, so it cannot explain the blended change."
+   }
+  ],
+  "contributions": {
+   "total_change": 0.55,
+   "parts": [
+    {
+     "driver": "Search - Generic conversion drop (conv rate 3.40% to 2.45%)",
+     "value": 1.56
+    },
+    {
+     "driver": "SRCH_Brand_Core conversion gain (conv rate 8.79% to 9.33%)",
+     "value": -1.22
+    }
+   ],
+   "remainder": 0.21
+  }
+ }
+}

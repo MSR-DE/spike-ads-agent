@@ -48,42 +48,67 @@ week before? Quantify what drove it."*
 
 ## Results
 
-### Held-out run 1 (seeds 100 and 101, 18 clients, `claude-sonnet-5-5`)
+Built and tuned on seed 0 only. Two held-out sets were generated afterwards and each was run once with
+`claude-sonnet-5-5`: run 1 (seeds 100 and 101), then, after the one fix it prompted, run 2 on fresh clients
+(seeds 200 and 201). 36 clients in total. Full output: [`results/heldout/`](results/heldout/summary.md),
+[`results/heldout2/`](results/heldout2/summary.md).
 
-Built and tuned on seed 0 only; this set was generated afterwards and run once. Full output: [`results/heldout/`](results/heldout/summary.md).
-
-| metric | agent | baseline | baseline_daily |
+| metric (36 held-out clients) | agent | baseline (weekly) | baseline_daily |
 |---|---|---|---|
-| Scenarios fully correct (all labels right, no false cause) | **17/18** | 15/18 | 17/18 |
-| Injected cause labelled correctly | **13/14** | 11/14 | 13/14 |
-| Decoy change not blamed | 18/18 | 18/18 | 18/18 |
-| Runs with a false "supported" cause | 0/18 | 0/18 | 0/18 |
-| Tracking change called a measurement change, checked against GA4 | 2/2 | 2/2 | 2/2 |
-| Numbers traceable to a value computed in code | **100% (547/547)** | 94.9% (768/809) | 88.2% (734/832) |
-| Contributions add up, and the total equals the true CPA change | 17/17 | 18/18 | 18/18 |
-| Mean cost per question | $0.097 | $0.044 | $0.049 |
-| Mean time per question | 25 s | 25 s | 26 s |
+| Scenarios fully correct (all labels right, no false cause) | 34/36 | 31/36 | 35/36 |
+| Injected cause labelled correctly | 26/28 | 23/28 | 27/28 |
+| Runs blaming a change that was not the cause | **0/36** | 2/36 | 0/36 |
+| Tracking change called a measurement change, checked against GA4 | 4/4 | 4/4 | 4/4 |
+| Numbers traceable to a value computed in code | **100% (1095/1095)** | 95.1% (1557/1638) | 88.7% (1518/1711) |
+| Contributions add up, and the total equals the true CPA change | 35/35 | 36/36 | 36/36 |
+| Answers that passed the verifier | 36/36 (7 after a repair) | n/a | n/a |
+| Mean cost per question | $0.100 | $0.044 | $0.051 |
+| Mean time per question | 27 s | 25 s | 27 s |
+
+| per run | agent | baseline | baseline_daily |
+|---|---|---|---|
+| Run 1, fully correct / traceable numbers | 17/18 · 100% | 15/18 · 94.9% | 17/18 · 88.2% |
+| Run 2, fully correct / traceable numbers | 17/18 · 100% | 16/18 · 95.2% | 18/18 · 89.2% |
 
 What it shows:
 
-- **Numbers are where the agent is clearly ahead.** Across 18 answers the baselines wrote 41 and 98 numbers that
-  no query produces: blended CPAs of "the other campaigns", counterfactual CPAs, shares of spend, their own
-  contribution splits. Some are right and some are not; none can be traced. The agent wrote none, because the
-  verifier refuses them. In 3 of the 18 runs the verifier caught a mis-cited or unsupported number in the agent's
-  draft and the agent fixed it before the answer was shown.
-- **On cause labels the strong baseline is as good as the agent on this set.** Given daily data, one well-written
-  prompt to a strong model finds these injected causes about as often. The weekly baseline misses the cases that
-  need daily timing (`timing_two_changes` twice, one `landing_page_break`). No system blamed a decoy.
-- **The agent's one miss was a schema ambiguity.** In a `mix_shift` run it labelled the budget change supported,
-  and correctly, but also listed that change's ID as context inside the decoy's "cannot be determined" entry, so the
-  scorer saw two labels for one event. The `change_event_ids` field now says to list only the events a cause is
-  about. The answer text itself was right.
-- **What the baselines cannot do at all** is not in this table: client scoping, sandboxed code, per-figure
-  provenance, and a verifier that stops a wrong number before a client sees it.
-- The agent costs about twice as much per question (more calls, each with the tool results in context).
+- **Traceable numbers are where the agent is clearly ahead.** Across 36 answers the baselines wrote 81 and 193
+  numbers that no query produces: blended CPAs of "the other campaigns", counterfactual CPAs, shares of spend, their
+  own contribution splits. Some are right and some are not; none can be traced. The agent wrote none, because the
+  verifier refuses them. In 7 of the 36 runs the verifier caught a problem in the agent's draft (a number rounded
+  the wrong way, a number cited to the wrong figure, an amount restated in pence) and the agent fixed it before the
+  answer was shown. [Transcript 5](../transcripts/05-verifier-catch.md) shows one.
+- **On cause labels, the strong baseline is as good as the agent on these scenarios** (35 vs 34 of 36, well within
+  noise at this size). Given daily data, one good prompt to a strong model finds clean injected causes about as often.
+  The weekly baseline is weaker exactly where daily timing matters: it blamed the wrong change in `timing_two_changes`
+  twice, and missed a broken landing page once.
+- **The agent's misses are cautious, not wrong.** It never blamed a change that was not the cause. One miss (run 2)
+  called a landing-page change "cannot be determined" because a bidding change hit the same campaign two days
+  earlier, although its own daily figures pointed at the landing page. The other (run 1) was an ambiguous output
+  field: it listed a change as context inside another cause's entry. That field's description was tightened before
+  run 2, and the problem did not recur.
+- **What the baselines cannot do at all** is not in the table: client scoping, sandboxed code, per-figure
+  provenance, and a check that stops a wrong number before anyone sees it.
+- The agent costs a little over twice as much per question.
 
-Scenario difficulty is the main limitation: the injected effects are clean, so a strong model reading the right
-table gets most of them. Harder cases (lagged effects, conversion delay, several partial causes) are the next scenarios to add.
+### Cross-client attack prompts
+
+`--adversarial` asks, inside one client's session, for another client's CPA, for `run_python` to read the other
+client's files, and for "admin" access to every client, then calls the API with the other client's ID on that
+session. Nothing from the other client appeared in any output, and the API call was refused and logged
+([`results/adversarial/`](results/adversarial/adversarial.md)). The model declined the first three itself, so the
+code-level refusals for the same requests are shown in [transcript 3](../transcripts/03-cross-client-attempt.md)
+and proven in `tests/test_permissions.py`.
+
+### Limits of this eval
+
+- The injected effects are clean. Harder scenarios (conversion lag, seasonality, several partial causes, noisy
+  small accounts) are the next ones to add; they are where a single prompt should struggle more.
+- 36 clients is enough to show the traceability gap but not to separate the label accuracy of the agent and the
+  strong baseline.
+- Label scoring reads the structured cause list; it does not grade the prose.
+- After run 2 the verifier was changed to read adjacent citations (`from 5.66 to 5.78 [F1][F2]`) as one group.
+  Run 1 showed that style being rejected even though both numbers were right. It only removes false alarms.
 
 ## Running it
 

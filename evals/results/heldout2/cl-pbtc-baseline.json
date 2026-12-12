@@ -1,0 +1,48 @@
+{
+ "raw": "{\"answer\":\"Blended Google Ads CPA rose from \u20b923.41 to \u20b927.81 (+\u20b94.40, +18.8%). Cost rose from \u20b911,454.59 to \u20b913,605.66 (+\u20b92,151) while conversions were flat at 489.2 vs 489.2.\\n\\nThe cause is the Competitor | Conquest budget increase on 9 Nov (\u20b960 to \u20b9180 a day, 10:45 UTC, which is 10:45 London time, so it applied for nearly the whole week). Conquest cost rose from \u20b9919.78 to \u20b93,261.50 and conversions from 7.94 to 27.80. Its CPA stayed at about \u20b9117 (\u20b9115.84 before), roughly five times the account average. Budget-lost impression share fell from 14.2% to 2.1% and search impression share rose from 37.0% to 48.9%.\\n\\nHolding Conquest at last week's level, blended CPA would have been about \u20b924.00. So the Conquest scale-up explains about \u20b93.81 of the \u20b94.40 rise. The remaining \u20b90.58 comes from small CPA moves elsewhere (NonBrand \u20b973.45 to \u20b974.54, Brand \u20b97.36 to \u20b97.66, PMax \u20b916.71 to \u20b916.00) plus Conquest's own small CPA drift.\\n\\nThe extra Conquest conversions were offset by Brand (-18.3), NonBrand (-3.6) and PMax (+2.0). GA4 google/cpc key events were flat (450.7 vs 450.3), so the added spend looks largely non-incremental. Consider whether Conquest is capturing conversions that Brand would have won anyway.\\n\\nThe October negative keywords and the 5 Nov ad copy change did not move CPA.\",\"causes\":[{\"change_event_id\":\"cl-pbtc-chg-0005\",\"cause\":\"Conquest daily budget tripled (60 to 180)\",\"label\":\"supported\",\"evidence\":\"Conquest cost rose 3.5x (\u20b9919.78 to \u20b93,261.50) at an unchanged ~\u20b9117 CPA, and budget-lost IS fell from 14.2% to 2.1%; this mix shift explains about \u20b93.81 of the \u20b94.40 CPA rise.\"},{\"change_event_id\":\"cl-pbtc-chg-0004\",\"cause\":\"Conquest RSA #3 headline change to 'Winter Sale Now On'\",\"label\":\"ruled_out\",\"evidence\":\"Conquest conversion rate (2.35% to 2.31%) and CPC (\u20b92.72 to \u20b92.70) barely moved, so the copy change is not a material driver; there is no daily data to isolate it exactly.\"},{\"change_event_id\":\"cl-pbtc-chg-0003\",\"cause\":\"Negative keyword 'cheap' (phrase) added to Conquest\",\"label\":\"ruled_out\",\"evidence\":\"Made on 15 Oct, before the comparison weeks; Conquest CPA was stable (\u20b9115.84 in the week before, \u20b9117.32 last week) and its clicks and conversion rate did not shift.\"},{\"change_event_id\":\"cl-pbtc-chg-0002\",\"cause\":\"Negative keyword 'free' (broad) added to Conquest (second entry)\",\"label\":\"ruled_out\",\"evidence\":\"Made on 9 Oct, before both comparison weeks; Conquest conversion rate was flat at ~2.3% across the weeks before and after.\"},{\"change_event_id\":\"cl-pbtc-chg-0001\",\"cause\":\"Negative keyword 'free' (broad) added to Conquest (first entry)\",\"label\":\"ruled_out\",\"evidence\":\"Made on 7 Oct, before both comparison weeks; Conquest CPA stayed in a \u20b9115-121 range with no step change.\"}],\"contributions\":{\"total_change\":4.4,\"parts\":[{\"driver\":\"Conquest budget increase (spend and conversion mix shift)\",\"value\":3.81}],\"remainder\":0.59}}",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u20b923.41 to \u20b927.81 (+\u20b94.40, +18.8%). Cost rose from \u20b911,454.59 to \u20b913,605.66 (+\u20b92,151) while conversions were flat at 489.2 vs 489.2.\n\nThe cause is the Competitor | Conquest budget increase on 9 Nov (\u20b960 to \u20b9180 a day, 10:45 UTC, which is 10:45 London time, so it applied for nearly the whole week). Conquest cost rose from \u20b9919.78 to \u20b93,261.50 and conversions from 7.94 to 27.80. Its CPA stayed at about \u20b9117 (\u20b9115.84 before), roughly five times the account average. Budget-lost impression share fell from 14.2% to 2.1% and search impression share rose from 37.0% to 48.9%.\n\nHolding Conquest at last week's level, blended CPA would have been about \u20b924.00. So the Conquest scale-up explains about \u20b93.81 of the \u20b94.40 rise. The remaining \u20b90.58 comes from small CPA moves elsewhere (NonBrand \u20b973.45 to \u20b974.54, Brand \u20b97.36 to \u20b97.66, PMax \u20b916.71 to \u20b916.00) plus Conquest's own small CPA drift.\n\nThe extra Conquest conversions were offset by Brand (-18.3), NonBrand (-3.6) and PMax (+2.0). GA4 google/cpc key events were flat (450.7 vs 450.3), so the added spend looks largely non-incremental. Consider whether Conquest is capturing conversions that Brand would have won anyway.\n\nThe October negative keywords and the 5 Nov ad copy change did not move CPA.",
+  "causes": [
+   {
+    "change_event_id": "cl-pbtc-chg-0005",
+    "cause": "Conquest daily budget tripled (60 to 180)",
+    "label": "supported",
+    "evidence": "Conquest cost rose 3.5x (\u20b9919.78 to \u20b93,261.50) at an unchanged ~\u20b9117 CPA, and budget-lost IS fell from 14.2% to 2.1%; this mix shift explains about \u20b93.81 of the \u20b94.40 CPA rise."
+   },
+   {
+    "change_event_id": "cl-pbtc-chg-0004",
+    "cause": "Conquest RSA #3 headline change to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Conquest conversion rate (2.35% to 2.31%) and CPC (\u20b92.72 to \u20b92.70) barely moved, so the copy change is not a material driver; there is no daily data to isolate it exactly."
+   },
+   {
+    "change_event_id": "cl-pbtc-chg-0003",
+    "cause": "Negative keyword 'cheap' (phrase) added to Conquest",
+    "label": "ruled_out",
+    "evidence": "Made on 15 Oct, before the comparison weeks; Conquest CPA was stable (\u20b9115.84 in the week before, \u20b9117.32 last week) and its clicks and conversion rate did not shift."
+   },
+   {
+    "change_event_id": "cl-pbtc-chg-0002",
+    "cause": "Negative keyword 'free' (broad) added to Conquest (second entry)",
+    "label": "ruled_out",
+    "evidence": "Made on 9 Oct, before both comparison weeks; Conquest conversion rate was flat at ~2.3% across the weeks before and after."
+   },
+   {
+    "change_event_id": "cl-pbtc-chg-0001",
+    "cause": "Negative keyword 'free' (broad) added to Conquest (first entry)",
+    "label": "ruled_out",
+    "evidence": "Made on 7 Oct, before both comparison weeks; Conquest CPA stayed in a \u20b9115-121 range with no step change."
+   }
+  ],
+  "contributions": {
+   "total_change": 4.4,
+   "parts": [
+    {
+     "driver": "Conquest budget increase (spend and conversion mix shift)",
+     "value": 3.81
+    }
+   ],
+   "remainder": 0.59
+  }
+ }
+}

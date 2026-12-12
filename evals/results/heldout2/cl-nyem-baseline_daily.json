@@ -1,0 +1,70 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Google Ads CPA rose from \u20ac25.67 to \u20ac26.46 (+\u20ac0.79, +3.1%) in 14\u201320 Dec versus 7\u201313 Dec. Cost was \u20ac7,798 vs \u20ac7,745 (+0.7%), while conversions fell from 301.7 to 294.7 (-2.3%). I excluded the 2026-12-21 weekly row because it is a partial week outside last_week.\\n\\nThe main driver was Brand, the cheapest campaign (CPA about \u20ac8.5). Brand conversions fell from 162.0 to 152.6 on flat clicks (1,963 vs 1,960), and its conv rate dropped from 8.25% to 7.78%. That cut Brand's share of conversions from 53.7% to 51.8%, so the blend tilted toward costlier campaigns (mainly Broad, plus Comp). This mix shift explains about +\u20ac0.69 of the +\u20ac0.79. Brand's own CPA rise (\u20ac8.22 to \u20ac8.80) added about +\u20ac0.31.\\n\\nPartly offsetting this, Comp CPA improved (\u20ac81.62 to \u20ac77.64, about -\u20ac0.12) and Broad CPA improved (\u20ac42.86 to \u20ac42.42, about -\u20ac0.13). NonBrand and Shopping together added about +\u20ac0.05.\\n\\nThe change history does not explain this. The three negative-keyword additions were on 22 Nov, before both weeks. The Comp ad-copy change on 11 Dec is too noisy to credit. GA4 google/cpc key events also dipped (282 to 273), consistent with a modest demand or conversion softness. The data does not show why Brand conversion rate fell, and the move is small enough that it may be noise.\",\n  \"causes\": [\n    {\"change_event_id\": null, \"cause\": \"Brand conversion drop / mix shift toward higher-CPA campaigns\", \"label\": \"supported\", \"evidence\": \"Brand conversions fell 162.0 to 152.6 on flat clicks, cutting its conversion share from 53.7% to 51.8%; mix shift accounts for about +\u20ac0.69 of the +\u20ac0.79 change.\"},\n    {\"change_event_id\": \"cl-nyem-chg-0001\", \"cause\": \"Negative 'cheap' added to Search - Brand\", \"label\": \"ruled_out\", \"evidence\": \"Made 22 Nov, before both compared weeks, and Brand clicks were flat week over week (1,963 vs 1,960), so it cannot explain a week-over-week change.\"},\n    {\"change_event_id\": \"cl-nyem-chg-0002\", \"cause\": \"Negative 'cheap' added to SRCH_Generic_Broad\", \"label\": \"ruled_out\", \"evidence\": \"Made 22 Nov, before both weeks, and Broad CPA slightly improved (\u20ac42.86 to \u20ac42.42) with stable clicks.\"},\n    {\"change_event_id\": \"cl-nyem-chg-0003\", \"cause\": \"Negative 'jobs' (exact) added to Search - Brand\", \"label\": \"ruled_out\", \"evidence\": \"Made 22 Nov, before both weeks; Brand traffic was stable across the two weeks, so it did not drive the shift.\"},\n    {\"change_event_id\": \"cl-nyem-chg-0004\", \"cause\": \"Comp RSA headline changed to 'Winter Sale Now On'\", \"label\": \"cannot_be_determined\", \"evidence\": \"Made 11 Dec, mid week_before; Comp CPA improved only about \u20ac4 (about -\u20ac0.12 to the total) and daily CPA is noisy (\u20ac72-\u20ac91) with no clear step change, so any effect is unproven and it did not raise CPA.\"},\n    {\"change_event_id\": null, \"cause\": \"Partial week 2026-12-21 row\", \"label\": \"ruled_out\", \"evidence\": \"It falls outside last_week (14-20 Dec) and is excluded from the comparison; daily data for 14-20 Dec reconciles to the 14 Dec weekly row.\"}\n  ],\n  \"contributions\": {\n    \"total_change\": 0.79,\n    \"parts\": [\n      {\"driver\": \"Mix shift away from Brand toward higher-CPA campaigns\", \"value\": 0.69},\n      {\"driver\": \"Brand CPA deterioration (8.22 to 8.80)\", \"value\": 0.31},\n      {\"driver\": \"Comp CPA improvement\", \"value\": -0.12},\n      {\"driver\": \"Broad CPA improvement\", \"value\": -0.13},\n      {\"driver\": \"NonBrand and Shopping CPA changes\", \"value\": 0.05}\n    ],\n    \"remainder\": -0.01\n  }\n}\n```",
+ "parsed": {
+  "answer": "Google Ads CPA rose from \u20ac25.67 to \u20ac26.46 (+\u20ac0.79, +3.1%) in 14\u201320 Dec versus 7\u201313 Dec. Cost was \u20ac7,798 vs \u20ac7,745 (+0.7%), while conversions fell from 301.7 to 294.7 (-2.3%). I excluded the 2026-12-21 weekly row because it is a partial week outside last_week.\n\nThe main driver was Brand, the cheapest campaign (CPA about \u20ac8.5). Brand conversions fell from 162.0 to 152.6 on flat clicks (1,963 vs 1,960), and its conv rate dropped from 8.25% to 7.78%. That cut Brand's share of conversions from 53.7% to 51.8%, so the blend tilted toward costlier campaigns (mainly Broad, plus Comp). This mix shift explains about +\u20ac0.69 of the +\u20ac0.79. Brand's own CPA rise (\u20ac8.22 to \u20ac8.80) added about +\u20ac0.31.\n\nPartly offsetting this, Comp CPA improved (\u20ac81.62 to \u20ac77.64, about -\u20ac0.12) and Broad CPA improved (\u20ac42.86 to \u20ac42.42, about -\u20ac0.13). NonBrand and Shopping together added about +\u20ac0.05.\n\nThe change history does not explain this. The three negative-keyword additions were on 22 Nov, before both weeks. The Comp ad-copy change on 11 Dec is too noisy to credit. GA4 google/cpc key events also dipped (282 to 273), consistent with a modest demand or conversion softness. The data does not show why Brand conversion rate fell, and the move is small enough that it may be noise.",
+  "causes": [
+   {
+    "change_event_id": null,
+    "cause": "Brand conversion drop / mix shift toward higher-CPA campaigns",
+    "label": "supported",
+    "evidence": "Brand conversions fell 162.0 to 152.6 on flat clicks, cutting its conversion share from 53.7% to 51.8%; mix shift accounts for about +\u20ac0.69 of the +\u20ac0.79 change."
+   },
+   {
+    "change_event_id": "cl-nyem-chg-0001",
+    "cause": "Negative 'cheap' added to Search - Brand",
+    "label": "ruled_out",
+    "evidence": "Made 22 Nov, before both compared weeks, and Brand clicks were flat week over week (1,963 vs 1,960), so it cannot explain a week-over-week change."
+   },
+   {
+    "change_event_id": "cl-nyem-chg-0002",
+    "cause": "Negative 'cheap' added to SRCH_Generic_Broad",
+    "label": "ruled_out",
+    "evidence": "Made 22 Nov, before both weeks, and Broad CPA slightly improved (\u20ac42.86 to \u20ac42.42) with stable clicks."
+   },
+   {
+    "change_event_id": "cl-nyem-chg-0003",
+    "cause": "Negative 'jobs' (exact) added to Search - Brand",
+    "label": "ruled_out",
+    "evidence": "Made 22 Nov, before both weeks; Brand traffic was stable across the two weeks, so it did not drive the shift."
+   },
+   {
+    "change_event_id": "cl-nyem-chg-0004",
+    "cause": "Comp RSA headline changed to 'Winter Sale Now On'",
+    "label": "cannot_be_determined",
+    "evidence": "Made 11 Dec, mid week_before; Comp CPA improved only about \u20ac4 (about -\u20ac0.12 to the total) and daily CPA is noisy (\u20ac72-\u20ac91) with no clear step change, so any effect is unproven and it did not raise CPA."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Partial week 2026-12-21 row",
+    "label": "ruled_out",
+    "evidence": "It falls outside last_week (14-20 Dec) and is excluded from the comparison; daily data for 14-20 Dec reconciles to the 14 Dec weekly row."
+   }
+  ],
+  "contributions": {
+   "total_change": 0.79,
+   "parts": [
+    {
+     "driver": "Mix shift away from Brand toward higher-CPA campaigns",
+     "value": 0.69
+    },
+    {
+     "driver": "Brand CPA deterioration (8.22 to 8.80)",
+     "value": 0.31
+    },
+    {
+     "driver": "Comp CPA improvement",
+     "value": -0.12
+    },
+    {
+     "driver": "Broad CPA improvement",
+     "value": -0.13
+    },
+    {
+     "driver": "NonBrand and Shopping CPA changes",
+     "value": 0.05
+    }
+   ],
+   "remainder": -0.01
+  }
+ }
+}

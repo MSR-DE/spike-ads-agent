@@ -62,17 +62,19 @@ failures the unverifiable numbers are removed and the answer says so. Each answe
 
 Generated clients with a known cause (bid switch, budget cut, conversion-counting change, broken landing page, two
 changes the same day, no change, market-wide CPC rise, two changes in one week, mix shift), each with a decoy
-change, random IDs, timezones and currencies. Compared with the same model given the data in one prompt; scored
-deterministically. Held-out run, 18 clients:
+change, random IDs, timezones and currencies. Compared with the same model given the data in one prompt, scored
+deterministically. Two held-out runs, 36 clients:
 
 | | agent | one prompt, weekly data | one prompt, plus daily data |
 |---|---|---|---|
-| Scenarios fully correct | **17/18** | 15/18 | 17/18 |
-| Numbers traceable to a value computed in code | **100%** | 94.9% | 88.2% |
-| Cost per question | $0.097 | $0.044 | $0.049 |
+| Scenarios fully correct | 34/36 | 31/36 | 35/36 |
+| Runs blaming a change that was not the cause | **0** | 2 | 0 |
+| Numbers traceable to a value computed in code | **100%** | 95.1% | 88.7% |
+| Cost per question | $0.100 | $0.044 | $0.051 |
 
-On labels the agent matches the strong baseline and beats the weekly one where daily timing matters. Its clear
-lead is traceability. Details and error analysis: [`evals/README.md`](evals/README.md).
+On cause labels the agent and the strong baseline are level; the agent's two misses were cautious ("cannot be
+determined"), never a wrong cause. The clear difference is traceability: the baselines wrote 81 and 193 numbers that
+nobody can trace, the agent none. Details and error analysis: [`evals/README.md`](evals/README.md).
 
 ## Next
 

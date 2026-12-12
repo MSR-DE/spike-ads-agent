@@ -1,0 +1,34 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from \u00a326.20 to \u00a328.05 (+\u00a31.85, +7.1%) in w/c 23 Nov versus w/c 16 Nov. Cost fell 4.9% (\u00a39,041 to \u00a38,601) but conversions fell 11.1% (345.1 to 306.7).\\n\\nThe cause was a mix shift away from cheap Brand conversions, not worse efficiency. On 26 Nov SRCH_Brand_Core's daily budget was cut from \u00a3300 to \u00a3200. Brand cost fell from about \u00a3365/day (23-25 Nov) to about \u00a3222/day (26-29 Nov), and conversions from about 34.5/day to about 21/day. For the week, Brand cost fell \u00a3550 (2,534 to 1,984) and conversions fell 40.8 (228.2 to 187.4). Budget-lost impression share rose from 2.8% to 15.8%, and search impression share fell from 90.2% to 77.0%. GA4 google/cpc key events fell from 318.7 to 284.7, which agrees.\\n\\nBrand's own CPA improved slightly (\u00a311.11 to \u00a310.59). Generic (\u00a376.84 to \u00a375.81), PMax (\u00a314.84 to \u00a314.83) and Conquest (\u00a3168.46 to \u00a3170.11) were broadly flat.\\n\\nDecomposition:\\n- Mix shift, with Brand's share of conversions dropping from 66% to 61%: +\u00a32.35.\\n- Within-campaign CPA changes: -\u00a30.50 (Brand -\u00a30.32, Generic -\u00a30.22, Conquest +\u00a30.03).\\n- Rounding: \u00a30.00.\\n\\nThe Conquest ad copy change on 21 Nov is not a material driver. The partial week starting 30 Nov is excluded.\\n\\nThe cut lost about 41 conversions for about \u00a3550 saved, roughly \u00a313 each. If volume matters, restore the Brand budget.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-h6tg-chg-0008\",\n      \"cause\": \"SRCH_Brand_Core daily budget cut \u00a3300 to \u00a3200 (26 Nov)\",\n      \"label\": \"supported\",\n      \"evidence\": \"Brand daily conversions fell from about 34/day to about 21/day and budget-lost IS rose from 2.8% to 15.8%, shifting mix to higher-CPA campaigns for about +\u00a32.35 of CPA.\"\n    },\n    {\n      \"change_event_id\": \"cl-h6tg-chg-0007\",\n      \"cause\": \"Conquest RSA #3 headline change (21 Nov)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Conquest CPA moved only \u00a3168.46 to \u00a3170.11 (conv rate 1.77% to 1.73%) on about \u00a31k weekly spend, contributing about +\u00a30.03 to blended CPA.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 1.85,\n    \"parts\": [\n      {\"driver\": \"Mix shift away from Brand (budget cut 26 Nov)\", \"value\": 2.35},\n      {\"driver\": \"Within-campaign CPA changes (Brand, Generic, Conquest, PMax)\", \"value\": -0.5}\n    ],\n    \"remainder\": 0.0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u00a326.20 to \u00a328.05 (+\u00a31.85, +7.1%) in w/c 23 Nov versus w/c 16 Nov. Cost fell 4.9% (\u00a39,041 to \u00a38,601) but conversions fell 11.1% (345.1 to 306.7).\n\nThe cause was a mix shift away from cheap Brand conversions, not worse efficiency. On 26 Nov SRCH_Brand_Core's daily budget was cut from \u00a3300 to \u00a3200. Brand cost fell from about \u00a3365/day (23-25 Nov) to about \u00a3222/day (26-29 Nov), and conversions from about 34.5/day to about 21/day. For the week, Brand cost fell \u00a3550 (2,534 to 1,984) and conversions fell 40.8 (228.2 to 187.4). Budget-lost impression share rose from 2.8% to 15.8%, and search impression share fell from 90.2% to 77.0%. GA4 google/cpc key events fell from 318.7 to 284.7, which agrees.\n\nBrand's own CPA improved slightly (\u00a311.11 to \u00a310.59). Generic (\u00a376.84 to \u00a375.81), PMax (\u00a314.84 to \u00a314.83) and Conquest (\u00a3168.46 to \u00a3170.11) were broadly flat.\n\nDecomposition:\n- Mix shift, with Brand's share of conversions dropping from 66% to 61%: +\u00a32.35.\n- Within-campaign CPA changes: -\u00a30.50 (Brand -\u00a30.32, Generic -\u00a30.22, Conquest +\u00a30.03).\n- Rounding: \u00a30.00.\n\nThe Conquest ad copy change on 21 Nov is not a material driver. The partial week starting 30 Nov is excluded.\n\nThe cut lost about 41 conversions for about \u00a3550 saved, roughly \u00a313 each. If volume matters, restore the Brand budget.",
+  "causes": [
+   {
+    "change_event_id": "cl-h6tg-chg-0008",
+    "cause": "SRCH_Brand_Core daily budget cut \u00a3300 to \u00a3200 (26 Nov)",
+    "label": "supported",
+    "evidence": "Brand daily conversions fell from about 34/day to about 21/day and budget-lost IS rose from 2.8% to 15.8%, shifting mix to higher-CPA campaigns for about +\u00a32.35 of CPA."
+   },
+   {
+    "change_event_id": "cl-h6tg-chg-0007",
+    "cause": "Conquest RSA #3 headline change (21 Nov)",
+    "label": "ruled_out",
+    "evidence": "Conquest CPA moved only \u00a3168.46 to \u00a3170.11 (conv rate 1.77% to 1.73%) on about \u00a31k weekly spend, contributing about +\u00a30.03 to blended CPA."
+   }
+  ],
+  "contributions": {
+   "total_change": 1.85,
+   "parts": [
+    {
+     "driver": "Mix shift away from Brand (budget cut 26 Nov)",
+     "value": 2.35
+    },
+    {
+     "driver": "Within-campaign CPA changes (Brand, Generic, Conquest, PMax)",
+     "value": -0.5
+    }
+   ],
+   "remainder": 0.0
+  }
+ }
+}

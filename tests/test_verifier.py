@@ -80,3 +80,12 @@ def test_names_dates_ids_and_small_counts_are_not_figures():
     text = "Brand RSA #3 changed on Dec 1 (Tuesday 1 December, 09:30 ET); see acme-chg-0011 and R4. Two of 3 campaigns moved in week 48 of 2026."
     rep = v.verify_text_only(text)
     assert rep.ok, rep.to_dict()
+
+
+def test_adjacent_citations_form_one_group():
+    """'from 12.94 to 17.79 [Fa][Fb]' is a common citation style; a wrong value in the same style is still caught."""
+    reg, f, v = setup()
+    ok = v.verify_text_only(f"Brand CPA moved from $12.94 to $17.79 [{f['base'].id}][{f['cur'].id}].")
+    assert ok.ok, ok.to_dict()
+    bad = v.verify_text_only(f"Brand CPA moved from $12.94 to $18.50 [{f['base'].id}][{f['cur'].id}].")
+    assert [x.kind for x in bad.violations] == ["citation_mismatch"]

@@ -1,0 +1,36 @@
+{
+ "raw": "{\"answer\":\"Blended Google Ads CPA rose from \u20ac22.70 to \u20ac23.88 (+\u20ac1.17, +5.2%). Spend rose 3.3% (\u20ac7,359 to \u20ac7,601) while conversions fell 1.8% (324.15 to 318.35). The cause is Search - Generic. Its clicks rose 3.7% (2,943 to 3,053) and CPC was flat at \u20ac1.58-1.59. Its conversions fell 19% (66.96 to 53.93), because conversion rate dropped from 2.28% to 1.77%. Generic CPA went from \u20ac69.49 to \u20ac90.13. Impressions, search impression share (55.6% to 55.6%) and budget-lost share were stable, so this is not an auction or traffic problem. If Generic had kept last week's click volume at the prior conversion rate, blended CPA would have been about \u20ac22.77. That makes the Generic conversion-rate drop worth about +\u20ac1.11 of the +\u20ac1.17, leaving about \u20ac0.06 for other movement. Brand, Conquest and PMax CPAs were essentially flat. The most likely trigger is the Generic RSA final URL change to /pricing-v2 on 7 Jan at 01:30 UTC (12:30 Sydney). The timing fits, but the data is weekly, so I can't confirm the drop began after the change. The GA4 google/cpc key events fell less (302 to 294), so check the landing page and conversion tracking on pricing-v2. The 30 Dec Conquest ad copy change had no visible effect.\",\"causes\":[{\"change_event_id\":\"cl-94rs-chg-0008\",\"cause\":\"Generic RSA final URL changed to /pricing-v2\",\"label\":\"supported\",\"evidence\":\"The change landed mid-week in last_week, and Generic conv rate fell from 2.28% to 1.77% with flat clicks, CPC and impression share; weekly data can't pinpoint the exact start of the drop.\"},{\"change_event_id\":\"cl-94rs-chg-0007\",\"cause\":\"Conquest RSA headline changed to 'Winter Sale Now On'\",\"label\":\"ruled_out\",\"evidence\":\"Conquest conv rate (1.75% to 1.76%) and CPA (\u20ac126.17 to \u20ac125.31) were essentially unchanged, and the campaign is too small to move blended CPA.\"},{\"change_event_id\":null,\"cause\":\"Auction, CPC or budget pressure\",\"label\":\"ruled_out\",\"evidence\":\"CPC, search impression share and budget-lost share were flat in every campaign, so the CPA rise is a conversion-rate effect, not a cost-per-click effect.\"}],\"contributions\":{\"total_change\":1.17,\"parts\":[{\"driver\":\"Search - Generic conversion rate drop (2.28% to 1.77%)\",\"value\":1.11}],\"remainder\":0.06}}",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u20ac22.70 to \u20ac23.88 (+\u20ac1.17, +5.2%). Spend rose 3.3% (\u20ac7,359 to \u20ac7,601) while conversions fell 1.8% (324.15 to 318.35). The cause is Search - Generic. Its clicks rose 3.7% (2,943 to 3,053) and CPC was flat at \u20ac1.58-1.59. Its conversions fell 19% (66.96 to 53.93), because conversion rate dropped from 2.28% to 1.77%. Generic CPA went from \u20ac69.49 to \u20ac90.13. Impressions, search impression share (55.6% to 55.6%) and budget-lost share were stable, so this is not an auction or traffic problem. If Generic had kept last week's click volume at the prior conversion rate, blended CPA would have been about \u20ac22.77. That makes the Generic conversion-rate drop worth about +\u20ac1.11 of the +\u20ac1.17, leaving about \u20ac0.06 for other movement. Brand, Conquest and PMax CPAs were essentially flat. The most likely trigger is the Generic RSA final URL change to /pricing-v2 on 7 Jan at 01:30 UTC (12:30 Sydney). The timing fits, but the data is weekly, so I can't confirm the drop began after the change. The GA4 google/cpc key events fell less (302 to 294), so check the landing page and conversion tracking on pricing-v2. The 30 Dec Conquest ad copy change had no visible effect.",
+  "causes": [
+   {
+    "change_event_id": "cl-94rs-chg-0008",
+    "cause": "Generic RSA final URL changed to /pricing-v2",
+    "label": "supported",
+    "evidence": "The change landed mid-week in last_week, and Generic conv rate fell from 2.28% to 1.77% with flat clicks, CPC and impression share; weekly data can't pinpoint the exact start of the drop."
+   },
+   {
+    "change_event_id": "cl-94rs-chg-0007",
+    "cause": "Conquest RSA headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Conquest conv rate (1.75% to 1.76%) and CPA (\u20ac126.17 to \u20ac125.31) were essentially unchanged, and the campaign is too small to move blended CPA."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Auction, CPC or budget pressure",
+    "label": "ruled_out",
+    "evidence": "CPC, search impression share and budget-lost share were flat in every campaign, so the CPA rise is a conversion-rate effect, not a cost-per-click effect."
+   }
+  ],
+  "contributions": {
+   "total_change": 1.17,
+   "parts": [
+    {
+     "driver": "Search - Generic conversion rate drop (2.28% to 1.77%)",
+     "value": 1.11
+    }
+   ],
+   "remainder": 0.06
+  }
+ }
+}

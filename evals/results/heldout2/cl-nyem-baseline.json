@@ -1,0 +1,38 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from \u20ac25.67 to \u20ac26.46 (+\u20ac0.79, +3.1%). Cost was \u20ac7,745 \u2192 \u20ac7,798 (+0.7%) and conversions fell from 301.67 to 294.66 (-2.3%). The cause is a lower conversion rate, not pricier clicks. Blended CPC fell from \u20ac1.266 to \u20ac1.256, which cut CPA by about \u20ac0.19. Click-to-conversion rate fell from 4.93% to 4.75%, which added about \u20ac0.98. Search - Brand accounts for roughly 94% of that conversion-rate effect (about \u20ac0.93). Brand clicks were flat (1,963 \u2192 1,960) but conversions fell from 161.96 to 152.57, so its conversion rate went from 8.25% to 7.78% and its CPA from \u20ac8.22 to \u20ac8.80. Other campaigns netted to about \u20ac0.06. NonBrand | Solutions CPA also worsened (\u20ac128.97 \u2192 \u20ac129.31), but it only has about 10 conversions a week, so that is within normal noise. Impression share and budget-lost share were stable in every campaign, so this is not an auction or budget issue. The SRCH_Comp ad copy change on 11 Dec is not the cause, because Comp CPA improved (\u20ac81.62 \u2192 \u20ac77.64). I cannot tell from this data why Brand converted less. GA4 shows Google CPC key events down 3% (282.3 \u2192 273.0), which matches. The 2026-12-21 rows are a partial week and were excluded.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-nyem-chg-0004\",\n      \"cause\": \"SRCH_Comp RSA #3 headline change to 'Winter Sale Now On' (11 Dec)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"SRCH_Comp conversion rate rose 1.81% \u2192 1.87% and CPA fell \u20ac81.62 \u2192 \u20ac77.64, so it did not raise blended CPA.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Search - Brand conversion rate decline (8.25% \u2192 7.78%) with flat clicks\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"Brand conversions fell 161.96 \u2192 152.57 on flat clicks, but nothing in the change history or data explains why.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 0.79,\n    \"parts\": [\n      {\"driver\": \"Lower blended CPC (cost efficiency of clicks)\", \"value\": -0.195},\n      {\"driver\": \"Search - Brand conversion rate decline\", \"value\": 0.93},\n      {\"driver\": \"Conversion rate change in all other campaigns (net)\", \"value\": 0.055}\n    ],\n    \"remainder\": 0.0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u20ac25.67 to \u20ac26.46 (+\u20ac0.79, +3.1%). Cost was \u20ac7,745 \u2192 \u20ac7,798 (+0.7%) and conversions fell from 301.67 to 294.66 (-2.3%). The cause is a lower conversion rate, not pricier clicks. Blended CPC fell from \u20ac1.266 to \u20ac1.256, which cut CPA by about \u20ac0.19. Click-to-conversion rate fell from 4.93% to 4.75%, which added about \u20ac0.98. Search - Brand accounts for roughly 94% of that conversion-rate effect (about \u20ac0.93). Brand clicks were flat (1,963 \u2192 1,960) but conversions fell from 161.96 to 152.57, so its conversion rate went from 8.25% to 7.78% and its CPA from \u20ac8.22 to \u20ac8.80. Other campaigns netted to about \u20ac0.06. NonBrand | Solutions CPA also worsened (\u20ac128.97 \u2192 \u20ac129.31), but it only has about 10 conversions a week, so that is within normal noise. Impression share and budget-lost share were stable in every campaign, so this is not an auction or budget issue. The SRCH_Comp ad copy change on 11 Dec is not the cause, because Comp CPA improved (\u20ac81.62 \u2192 \u20ac77.64). I cannot tell from this data why Brand converted less. GA4 shows Google CPC key events down 3% (282.3 \u2192 273.0), which matches. The 2026-12-21 rows are a partial week and were excluded.",
+  "causes": [
+   {
+    "change_event_id": "cl-nyem-chg-0004",
+    "cause": "SRCH_Comp RSA #3 headline change to 'Winter Sale Now On' (11 Dec)",
+    "label": "ruled_out",
+    "evidence": "SRCH_Comp conversion rate rose 1.81% \u2192 1.87% and CPA fell \u20ac81.62 \u2192 \u20ac77.64, so it did not raise blended CPA."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Search - Brand conversion rate decline (8.25% \u2192 7.78%) with flat clicks",
+    "label": "cannot_be_determined",
+    "evidence": "Brand conversions fell 161.96 \u2192 152.57 on flat clicks, but nothing in the change history or data explains why."
+   }
+  ],
+  "contributions": {
+   "total_change": 0.79,
+   "parts": [
+    {
+     "driver": "Lower blended CPC (cost efficiency of clicks)",
+     "value": -0.195
+    },
+    {
+     "driver": "Search - Brand conversion rate decline",
+     "value": 0.93
+    },
+    {
+     "driver": "Conversion rate change in all other campaigns (net)",
+     "value": 0.055
+    }
+   ],
+   "remainder": 0.0
+  }
+ }
+}

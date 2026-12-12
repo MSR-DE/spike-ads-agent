@@ -1,0 +1,40 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Google Ads cost per conversion rose from \u20b931.74 to \u20b938.28 (+\u20b96.54, +21%). Cost fell 4% (\u20b912,270.56 to \u20b911,749.65) but conversions fell 21% (386.64 to 306.95).\\n\\nMain driver (about +\u20b95.98): the Search - Brand daily budget cut from 300 to 200 on 4 Jan. Brand search impression share fell from 90.4% to 66.1%, with 27.0% now lost to budget. Brand cost fell \u20b9594.58 and conversions fell 75.2 (256.1 to 180.9). Brand converts at about \u20b97 per conversion, so losing it raised the blended average even though Brand's own CPA was stable (\u20b97.11 to \u20b96.78). Brand's cost fell on 4 Jan itself, though the change was logged at 15:15 UTC, so some of the drop may predate the cut. The pattern holds on every day from 4 to 10 Jan.\\n\\nSecondary driver (about +\u20b90.75): NonBrand | Category conversion rate fell from 2.47% to 2.22%. Clicks rose while conversions fell from 83.5 to 76.0, so its CPA rose from \u20b990.98 to \u20b9100.58. The dip starts on 1 Jan, before the budget change, and no change event explains it. Its cause cannot be determined from this data.\\n\\nOther campaigns net to about -\u20b90.19. The 30 Dec SRCH_Comp ad copy change shows no harm: conversion rate 2.24% to 2.28%.\\n\\nGA4 agrees: google/cpc sessions fell 11% (7,783 to 6,893) and key events fell 21% (361.9 to 284.8).\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-ruz8-chg-0007\",\n      \"cause\": \"Search - Brand daily budget cut 300 to 200\",\n      \"label\": \"supported\",\n      \"evidence\": \"Brand impression share fell from 90.4% to 66.1% with 27% lost to budget, and Brand conversions fell 256 to 181. Losing this cheap volume (about \u20b97 per conversion) accounts for about +\u20b95.98 of the +\u20b96.54 change.\"\n    },\n    {\n      \"change_event_id\": \"cl-ruz8-chg-0006\",\n      \"cause\": \"SRCH_Comp RSA headline change to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"SRCH_Comp conversion rate was stable (2.24% to 2.28%) and its CPA moved only \u20b9126.33 to \u20b9128.09, so it is not behind the account-level rise.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"NonBrand | Category conversion rate decline (2.47% to 2.22%)\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"It adds about +\u20b90.75, starts on 1 Jan, and has no matching change event, so the data cannot explain it.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 6.54,\n    \"parts\": [\n      {\"driver\": \"Search - Brand budget cut (lost low-CPA conversions)\", \"value\": 5.98},\n      {\"driver\": \"NonBrand | Category conversion rate decline\", \"value\": 0.75}\n    ],\n    \"remainder\": -0.19\n  }\n}\n```",
+ "parsed": {
+  "answer": "Google Ads cost per conversion rose from \u20b931.74 to \u20b938.28 (+\u20b96.54, +21%). Cost fell 4% (\u20b912,270.56 to \u20b911,749.65) but conversions fell 21% (386.64 to 306.95).\n\nMain driver (about +\u20b95.98): the Search - Brand daily budget cut from 300 to 200 on 4 Jan. Brand search impression share fell from 90.4% to 66.1%, with 27.0% now lost to budget. Brand cost fell \u20b9594.58 and conversions fell 75.2 (256.1 to 180.9). Brand converts at about \u20b97 per conversion, so losing it raised the blended average even though Brand's own CPA was stable (\u20b97.11 to \u20b96.78). Brand's cost fell on 4 Jan itself, though the change was logged at 15:15 UTC, so some of the drop may predate the cut. The pattern holds on every day from 4 to 10 Jan.\n\nSecondary driver (about +\u20b90.75): NonBrand | Category conversion rate fell from 2.47% to 2.22%. Clicks rose while conversions fell from 83.5 to 76.0, so its CPA rose from \u20b990.98 to \u20b9100.58. The dip starts on 1 Jan, before the budget change, and no change event explains it. Its cause cannot be determined from this data.\n\nOther campaigns net to about -\u20b90.19. The 30 Dec SRCH_Comp ad copy change shows no harm: conversion rate 2.24% to 2.28%.\n\nGA4 agrees: google/cpc sessions fell 11% (7,783 to 6,893) and key events fell 21% (361.9 to 284.8).",
+  "causes": [
+   {
+    "change_event_id": "cl-ruz8-chg-0007",
+    "cause": "Search - Brand daily budget cut 300 to 200",
+    "label": "supported",
+    "evidence": "Brand impression share fell from 90.4% to 66.1% with 27% lost to budget, and Brand conversions fell 256 to 181. Losing this cheap volume (about \u20b97 per conversion) accounts for about +\u20b95.98 of the +\u20b96.54 change."
+   },
+   {
+    "change_event_id": "cl-ruz8-chg-0006",
+    "cause": "SRCH_Comp RSA headline change to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "SRCH_Comp conversion rate was stable (2.24% to 2.28%) and its CPA moved only \u20b9126.33 to \u20b9128.09, so it is not behind the account-level rise."
+   },
+   {
+    "change_event_id": null,
+    "cause": "NonBrand | Category conversion rate decline (2.47% to 2.22%)",
+    "label": "cannot_be_determined",
+    "evidence": "It adds about +\u20b90.75, starts on 1 Jan, and has no matching change event, so the data cannot explain it."
+   }
+  ],
+  "contributions": {
+   "total_change": 6.54,
+   "parts": [
+    {
+     "driver": "Search - Brand budget cut (lost low-CPA conversions)",
+     "value": 5.98
+    },
+    {
+     "driver": "NonBrand | Category conversion rate decline",
+     "value": 0.75
+    }
+   ],
+   "remainder": -0.19
+  }
+ }
+}

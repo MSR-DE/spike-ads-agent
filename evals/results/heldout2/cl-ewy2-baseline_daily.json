@@ -1,0 +1,76 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from \u20b917.78 to \u20b922.00 (+\u20b94.22, +23.7%). Cost rose from \u20b98,042 to \u20b99,083 (+13%) while conversions fell from 452.2 to 412.8 (-8.7%). Two things drove it. (1) CPC rose 16% (\u20b91.05 to \u20b91.22), worth about +\u20b92.90 of the CPA increase. (2) Conversion rate fell from 5.92% to 5.56%, worth about +\u20b91.32. The CPC rise is in all four Search campaigns (Brand 0.60 to 0.72, Competitor 1.84 to 2.18, Generic 1.49 to 1.79, Services 2.36 to 2.81, each about +19-20%). Shopping CPC was flat at about 0.50. Daily data shows the step-up began on Jan 6; Jan 4-5 CPCs were still at normal levels. Search impression share and budget-lost share were flat, so this is not a budget or share change. The data does not show why CPCs rose. The conversion-rate drop is almost all Search - Brand: its rate fell from 11.20% to 9.88% on flat clicks (2,786 to 2,793), losing about 36 of the roughly 39 lost conversions. The Brand dip began Jan 5, before the Jan 6 ad copy edit, and Brand's rate was 10.04% on Jan 6-10 against 9.53% on Jan 4-5. The ad edit therefore cannot be shown to have caused it. It also cannot explain the CPC rise in the other campaigns. GA4 google/cpc key events fell 7.9%, which is consistent with the Ads decline. The negative keyword additions all predate both weeks and are ruled out.\",\n  \"causes\": [\n    {\"change_event_id\": null, \"cause\": \"Search CPC inflation across all Search campaigns\", \"label\": \"supported\", \"evidence\": \"Blended CPC rose 1.05 to 1.22 (about +\u20b92.90 of CPA), with every Search campaign up 18-20% from Jan 6 while Shopping was flat; the data gives no reason for it.\"},\n    {\"change_event_id\": null, \"cause\": \"Brand conversion rate decline\", \"label\": \"supported\", \"evidence\": \"Brand conv rate fell 11.20% to 9.88% on flat clicks, and blended conv rate fell 5.92% to 5.56% (about +\u20b91.32 of CPA).\"},\n    {\"change_event_id\": \"cl-ewy2-chg-0007\", \"cause\": \"Brand RSA headline change to 'Winter Sale Now On' (Jan 6)\", \"label\": \"cannot_be_determined\", \"evidence\": \"The Brand rate dip started Jan 5 (8.87%) before the edit, then recovered to 9.4-11.1% afterwards, and a Brand ad cannot explain CPC increases in other campaigns.\"},\n    {\"change_event_id\": \"cl-ewy2-chg-0006\", \"cause\": \"Negative 'cheap' (phrase) added to Services (Dec 16)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks, and Services CPA was stable at 77-81 through Dec 28 before rising only in the last week.\"},\n    {\"change_event_id\": \"cl-ewy2-chg-0005\", \"cause\": \"Negative 'jobs' (exact) added to Services (Dec 5)\", \"label\": \"ruled_out\", \"evidence\": \"It was made weeks before the comparison window and Services metrics were stable in the week before last week.\"},\n    {\"change_event_id\": \"cl-ewy2-chg-0004\", \"cause\": \"Negative 'cheap' (phrase) added to Competitor (Dec 2)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both weeks; Competitor CPA was steady around 78-82 until the CPC rise in the last week.\"},\n    {\"change_event_id\": \"cl-ewy2-chg-0003\", \"cause\": \"Negative 'free' (broad) added to Services (Nov 28)\", \"label\": \"ruled_out\", \"evidence\": \"It was made over five weeks before last week and Services was stable through Dec 28.\"},\n    {\"change_event_id\": \"cl-ewy2-chg-0002\", \"cause\": \"Negative 'free' (broad) added to Competitor (Nov 22)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both weeks by over a month and Competitor performance was stable after it.\"},\n    {\"change_event_id\": \"cl-ewy2-chg-0001\", \"cause\": \"Negative 'cheap' (phrase) added to Competitor (Nov 20)\", \"label\": \"ruled_out\", \"evidence\": \"It predates the comparison window by over a month, with Competitor CPA stable at roughly 76-82 afterwards.\"}\n  ],\n  \"contributions\": {\n    \"total_change\": 4.22,\n    \"parts\": [\n      {\"driver\": \"Higher CPC (Search campaigns, +16% blended)\", \"value\": 2.9},\n      {\"driver\": \"Lower conversion rate (mainly Brand)\", \"value\": 1.32}\n    ],\n    \"remainder\": 0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u20b917.78 to \u20b922.00 (+\u20b94.22, +23.7%). Cost rose from \u20b98,042 to \u20b99,083 (+13%) while conversions fell from 452.2 to 412.8 (-8.7%). Two things drove it. (1) CPC rose 16% (\u20b91.05 to \u20b91.22), worth about +\u20b92.90 of the CPA increase. (2) Conversion rate fell from 5.92% to 5.56%, worth about +\u20b91.32. The CPC rise is in all four Search campaigns (Brand 0.60 to 0.72, Competitor 1.84 to 2.18, Generic 1.49 to 1.79, Services 2.36 to 2.81, each about +19-20%). Shopping CPC was flat at about 0.50. Daily data shows the step-up began on Jan 6; Jan 4-5 CPCs were still at normal levels. Search impression share and budget-lost share were flat, so this is not a budget or share change. The data does not show why CPCs rose. The conversion-rate drop is almost all Search - Brand: its rate fell from 11.20% to 9.88% on flat clicks (2,786 to 2,793), losing about 36 of the roughly 39 lost conversions. The Brand dip began Jan 5, before the Jan 6 ad copy edit, and Brand's rate was 10.04% on Jan 6-10 against 9.53% on Jan 4-5. The ad edit therefore cannot be shown to have caused it. It also cannot explain the CPC rise in the other campaigns. GA4 google/cpc key events fell 7.9%, which is consistent with the Ads decline. The negative keyword additions all predate both weeks and are ruled out.",
+  "causes": [
+   {
+    "change_event_id": null,
+    "cause": "Search CPC inflation across all Search campaigns",
+    "label": "supported",
+    "evidence": "Blended CPC rose 1.05 to 1.22 (about +\u20b92.90 of CPA), with every Search campaign up 18-20% from Jan 6 while Shopping was flat; the data gives no reason for it."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Brand conversion rate decline",
+    "label": "supported",
+    "evidence": "Brand conv rate fell 11.20% to 9.88% on flat clicks, and blended conv rate fell 5.92% to 5.56% (about +\u20b91.32 of CPA)."
+   },
+   {
+    "change_event_id": "cl-ewy2-chg-0007",
+    "cause": "Brand RSA headline change to 'Winter Sale Now On' (Jan 6)",
+    "label": "cannot_be_determined",
+    "evidence": "The Brand rate dip started Jan 5 (8.87%) before the edit, then recovered to 9.4-11.1% afterwards, and a Brand ad cannot explain CPC increases in other campaigns."
+   },
+   {
+    "change_event_id": "cl-ewy2-chg-0006",
+    "cause": "Negative 'cheap' (phrase) added to Services (Dec 16)",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks, and Services CPA was stable at 77-81 through Dec 28 before rising only in the last week."
+   },
+   {
+    "change_event_id": "cl-ewy2-chg-0005",
+    "cause": "Negative 'jobs' (exact) added to Services (Dec 5)",
+    "label": "ruled_out",
+    "evidence": "It was made weeks before the comparison window and Services metrics were stable in the week before last week."
+   },
+   {
+    "change_event_id": "cl-ewy2-chg-0004",
+    "cause": "Negative 'cheap' (phrase) added to Competitor (Dec 2)",
+    "label": "ruled_out",
+    "evidence": "It predates both weeks; Competitor CPA was steady around 78-82 until the CPC rise in the last week."
+   },
+   {
+    "change_event_id": "cl-ewy2-chg-0003",
+    "cause": "Negative 'free' (broad) added to Services (Nov 28)",
+    "label": "ruled_out",
+    "evidence": "It was made over five weeks before last week and Services was stable through Dec 28."
+   },
+   {
+    "change_event_id": "cl-ewy2-chg-0002",
+    "cause": "Negative 'free' (broad) added to Competitor (Nov 22)",
+    "label": "ruled_out",
+    "evidence": "It predates both weeks by over a month and Competitor performance was stable after it."
+   },
+   {
+    "change_event_id": "cl-ewy2-chg-0001",
+    "cause": "Negative 'cheap' (phrase) added to Competitor (Nov 20)",
+    "label": "ruled_out",
+    "evidence": "It predates the comparison window by over a month, with Competitor CPA stable at roughly 76-82 afterwards."
+   }
+  ],
+  "contributions": {
+   "total_change": 4.22,
+   "parts": [
+    {
+     "driver": "Higher CPC (Search campaigns, +16% blended)",
+     "value": 2.9
+    },
+    {
+     "driver": "Lower conversion rate (mainly Brand)",
+     "value": 1.32
+    }
+   ],
+   "remainder": 0
+  }
+ }
+}

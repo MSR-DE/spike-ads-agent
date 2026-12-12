@@ -1,0 +1,36 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from $15.98 to $16.59 (+$0.61, about +3.8%). Cost was nearly flat ($6,889 to $6,909), but conversions fell from 431.0 to 416.4. Almost all of that is Search - Generic. Its conversions dropped from 78.4 to 62.0 on slightly fewer clicks (2,080 to 2,064), so conversion rate fell from 3.77% to 3.01% and CPA rose from $45.16 to $57.42. Daily data shows the break on 17 Dec. Generic conversion rate was 3.7-3.9% on 14-16 Dec, then 2.35%, 2.18%, 2.44% and 2.62% on 17-20 Dec, and CPA was $66-80 against about $45. This lines up with the 17 Dec 15:15 UTC final URL change on Generic RSA #1 (/pricing to /pricing-v2), so that is the most likely cause. Had Generic held its prior conversion rate, I estimate about 15.7 more conversions and a blended CPA of about $15.99, which accounts for roughly +$0.60 of the +$0.61. The 14 Dec switch to Target CPA ($38) does not explain it: Generic performed normally on 14-16 Dec, after the change and before the URL edit. The 12 Dec competitor ad copy change shows no harm, as Competitor CPA improved from $125.80 to $121.83. Brand and Shopping were stable. GA4 google/cpc key events fell by a smaller amount (390.7 to 381.9) on flat sessions, which fits a conversion-rate problem rather than a traffic problem. Recommend checking the pricing-v2 page and its conversion tracking, or reverting the URL.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-tjxp-chg-0006\",\n      \"cause\": \"Generic RSA final URL changed to /pricing-v2\",\n      \"label\": \"supported\",\n      \"evidence\": \"Generic conversion rate fell from about 3.8% to about 2.4% starting 17 Dec (the day of the change), with CPA rising to $66-80 while clicks and CPC were unchanged.\"\n    },\n    {\n      \"change_event_id\": \"cl-tjxp-chg-0005\",\n      \"cause\": \"Generic bidding switched from Max Conversions to Target CPA $38\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"On 14-16 Dec, after the change, Generic conversion rate (3.74-3.87%) and CPA ($43-47) matched the prior week, and the deterioration began only on 17 Dec.\"\n    },\n    {\n      \"change_event_id\": \"cl-tjxp-chg-0004\",\n      \"cause\": \"Competitor RSA #3 headline changed to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Competitor conversion rate rose from 1.60% to 1.66% and CPA fell from $125.80 to $121.83, and the campaign is under 2% of conversions.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 0.61,\n    \"parts\": [\n      {\"driver\": \"Search - Generic conversion rate drop (from 17 Dec, after final URL change)\", \"value\": 0.60}\n    ],\n    \"remainder\": 0.01\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from $15.98 to $16.59 (+$0.61, about +3.8%). Cost was nearly flat ($6,889 to $6,909), but conversions fell from 431.0 to 416.4. Almost all of that is Search - Generic. Its conversions dropped from 78.4 to 62.0 on slightly fewer clicks (2,080 to 2,064), so conversion rate fell from 3.77% to 3.01% and CPA rose from $45.16 to $57.42. Daily data shows the break on 17 Dec. Generic conversion rate was 3.7-3.9% on 14-16 Dec, then 2.35%, 2.18%, 2.44% and 2.62% on 17-20 Dec, and CPA was $66-80 against about $45. This lines up with the 17 Dec 15:15 UTC final URL change on Generic RSA #1 (/pricing to /pricing-v2), so that is the most likely cause. Had Generic held its prior conversion rate, I estimate about 15.7 more conversions and a blended CPA of about $15.99, which accounts for roughly +$0.60 of the +$0.61. The 14 Dec switch to Target CPA ($38) does not explain it: Generic performed normally on 14-16 Dec, after the change and before the URL edit. The 12 Dec competitor ad copy change shows no harm, as Competitor CPA improved from $125.80 to $121.83. Brand and Shopping were stable. GA4 google/cpc key events fell by a smaller amount (390.7 to 381.9) on flat sessions, which fits a conversion-rate problem rather than a traffic problem. Recommend checking the pricing-v2 page and its conversion tracking, or reverting the URL.",
+  "causes": [
+   {
+    "change_event_id": "cl-tjxp-chg-0006",
+    "cause": "Generic RSA final URL changed to /pricing-v2",
+    "label": "supported",
+    "evidence": "Generic conversion rate fell from about 3.8% to about 2.4% starting 17 Dec (the day of the change), with CPA rising to $66-80 while clicks and CPC were unchanged."
+   },
+   {
+    "change_event_id": "cl-tjxp-chg-0005",
+    "cause": "Generic bidding switched from Max Conversions to Target CPA $38",
+    "label": "ruled_out",
+    "evidence": "On 14-16 Dec, after the change, Generic conversion rate (3.74-3.87%) and CPA ($43-47) matched the prior week, and the deterioration began only on 17 Dec."
+   },
+   {
+    "change_event_id": "cl-tjxp-chg-0004",
+    "cause": "Competitor RSA #3 headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Competitor conversion rate rose from 1.60% to 1.66% and CPA fell from $125.80 to $121.83, and the campaign is under 2% of conversions."
+   }
+  ],
+  "contributions": {
+   "total_change": 0.61,
+   "parts": [
+    {
+     "driver": "Search - Generic conversion rate drop (from 17 Dec, after final URL change)",
+     "value": 0.6
+    }
+   ],
+   "remainder": 0.01
+  }
+ }
+}

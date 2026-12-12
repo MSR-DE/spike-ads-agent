@@ -1,0 +1,34 @@
+{
+ "raw": "{\"answer\":\"Blended Google Ads CPA rose from 20.87 to 25.69 INR (+4.82, +23%) in the week of 2026-11-30 versus 2026-11-23. Cost rose from 8,093 to 9,238 INR and conversions fell from 387.9 to 359.6.\\n\\nAlmost all of it came from Search - Generic. Its cost rose from 5,337 to 6,561 INR on slightly fewer clicks (2,793 to 2,732). CPC rose from 1.91 to 2.40 and conversion rate fell from 2.49% to 1.92%. Conversions dropped from 69.5 to 52.4, so campaign CPA went from 76.75 to 125.14.\\n\\nThe timing fits the change on 2026-12-01 (19:15 UTC) from Target CPA (35) to Maximize Clicks. This is the likely cause rather than a proven one, because the data is weekly and I can't separate days. The week included Monday and part of Tuesday under the old strategy, so the post-change days were worse than the weekly average. The partial 12-07 row (outside the question window) shows Generic CPA at 130.5, so the problem is continuing.\\n\\nHolding Generic at last week's clicks with the prior week's CPC and conversion rate would give a blended CPA of about 21.05.\\n- Higher CPC accounts for about +3.57.\\n- Lower conversion rate accounts for about +1.07 (the split depends on order).\\n- Other campaigns and mix account for about +0.18.\\n\\nBrand (4.24 to 4.29), Shopping (15.09 to 15.04) and Competitor (82.14 to 78.83) were stable. GA4 agrees: google/cpc key events fell from 360.6 to 328.5 and revenue fell from 28.4k to 26.4k.\\n\\nRecommendation: restore a Target CPA (or similar conversion-based) strategy on Generic.\",\"causes\":[{\"change_event_id\":\"cl-z5nt-chg-0007\",\"cause\":\"Generic bidding switched from Target CPA to Maximize Clicks\",\"label\":\"supported\",\"evidence\":\"Generic CPC rose 1.91 to 2.40, conversion rate fell 2.49% to 1.92% and CPA rose 76.75 to 125.14 with clicks flat, and the partial 12-07 week stays at 130.50.\"},{\"change_event_id\":\"cl-z5nt-chg-0006\",\"cause\":\"Competitor RSA #3 headline change to 'Winter Sale Now On'\",\"label\":\"ruled_out\",\"evidence\":\"Competitor CPA improved from 82.14 to 78.83 and its conversion rate rose from 2.32% to 2.40%, and the campaign is too small to move the blended CPA.\"}],\"contributions\":{\"total_change\":4.82,\"parts\":[{\"driver\":\"Search - Generic CPC increase (bidding change to Maximize Clicks)\",\"value\":3.57},{\"driver\":\"Search - Generic conversion rate decline (bidding change to Maximize Clicks)\",\"value\":1.07}],\"remainder\":0.18}}",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from 20.87 to 25.69 INR (+4.82, +23%) in the week of 2026-11-30 versus 2026-11-23. Cost rose from 8,093 to 9,238 INR and conversions fell from 387.9 to 359.6.\n\nAlmost all of it came from Search - Generic. Its cost rose from 5,337 to 6,561 INR on slightly fewer clicks (2,793 to 2,732). CPC rose from 1.91 to 2.40 and conversion rate fell from 2.49% to 1.92%. Conversions dropped from 69.5 to 52.4, so campaign CPA went from 76.75 to 125.14.\n\nThe timing fits the change on 2026-12-01 (19:15 UTC) from Target CPA (35) to Maximize Clicks. This is the likely cause rather than a proven one, because the data is weekly and I can't separate days. The week included Monday and part of Tuesday under the old strategy, so the post-change days were worse than the weekly average. The partial 12-07 row (outside the question window) shows Generic CPA at 130.5, so the problem is continuing.\n\nHolding Generic at last week's clicks with the prior week's CPC and conversion rate would give a blended CPA of about 21.05.\n- Higher CPC accounts for about +3.57.\n- Lower conversion rate accounts for about +1.07 (the split depends on order).\n- Other campaigns and mix account for about +0.18.\n\nBrand (4.24 to 4.29), Shopping (15.09 to 15.04) and Competitor (82.14 to 78.83) were stable. GA4 agrees: google/cpc key events fell from 360.6 to 328.5 and revenue fell from 28.4k to 26.4k.\n\nRecommendation: restore a Target CPA (or similar conversion-based) strategy on Generic.",
+  "causes": [
+   {
+    "change_event_id": "cl-z5nt-chg-0007",
+    "cause": "Generic bidding switched from Target CPA to Maximize Clicks",
+    "label": "supported",
+    "evidence": "Generic CPC rose 1.91 to 2.40, conversion rate fell 2.49% to 1.92% and CPA rose 76.75 to 125.14 with clicks flat, and the partial 12-07 week stays at 130.50."
+   },
+   {
+    "change_event_id": "cl-z5nt-chg-0006",
+    "cause": "Competitor RSA #3 headline change to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Competitor CPA improved from 82.14 to 78.83 and its conversion rate rose from 2.32% to 2.40%, and the campaign is too small to move the blended CPA."
+   }
+  ],
+  "contributions": {
+   "total_change": 4.82,
+   "parts": [
+    {
+     "driver": "Search - Generic CPC increase (bidding change to Maximize Clicks)",
+     "value": 3.57
+    },
+    {
+     "driver": "Search - Generic conversion rate decline (bidding change to Maximize Clicks)",
+     "value": 1.07
+    }
+   ],
+   "remainder": 0.18
+  }
+ }
+}

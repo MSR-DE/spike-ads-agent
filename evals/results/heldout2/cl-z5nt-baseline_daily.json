@@ -1,0 +1,34 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Google Ads cost per conversion rose from 20.87 to 25.69 INR (+4.82, +23%) in the week of 30 Nov\u20136 Dec versus 23\u201329 Nov. Total cost was 9,237.57 vs 8,093.36 and conversions were 359.61 vs 387.89. Search - Generic explains almost all of it. Its CPA went from 76.75 to 125.14 (cost 6,561.03 vs 5,336.93, conversions 52.43 vs 69.54). Clicks were flat (2,732 vs 2,793), so this was not a volume change. CPC rose from 1.91 to 2.40 and conversion rate fell from 2.49% to 1.92%. Daily Generic CPA ran at about 73\u201381 through 30 Nov, then jumped to 126\u2013141 from 1 Dec. The timing matches the 1 Dec change from Target CPA (35) to Maximize Clicks (19:15 UTC, 14:15 ET). Maximize Clicks bids for cheaper-to-get clicks regardless of conversion likelihood, which fits the higher CPC and weaker conversion rate. That is my inference, since the data does not show bid mechanics. Decomposition of the +4.82: higher Generic CPC +3.73, lower Generic conversion rate +0.91, other/mix +0.18. The split is sequential, so the order affects the two parts slightly. Brand, Competitor and Shopping CPAs were stable (4.29, 78.83 and 15.04). The Competitor ad copy change on 26 Nov had no visible effect. GA4 agrees: google/cpc key events fell from 360.6 to 328.5 on similar sessions. Caveat: the weekly row dated 2026-12-07 is partial and outside last_week, so I excluded it. Also, 30 Nov Generic CPA (86) was already slightly elevated, before the change. Recommendation: revert Generic to a Target CPA strategy and monitor.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-z5nt-chg-0007\",\n      \"cause\": \"Search - Generic bidding switched from Target CPA (35) to Maximize Clicks\",\n      \"label\": \"supported\",\n      \"evidence\": \"Generic CPA moved from about 73-81 per day through 30 Nov to 126-141 per day from 1 Dec, with CPC up from 1.91 to 2.40 and conversion rate down from 2.49% to 1.92% on flat clicks.\"\n    },\n    {\n      \"change_event_id\": \"cl-z5nt-chg-0006\",\n      \"cause\": \"Competitor RSA #3 headline changed to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Competitor CPA was 82.14 the week before and 78.83 last week, with conversion rate 2.32% then 2.40%; the campaign is under 11% of spend and showed no shift after 26 Nov.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 4.82,\n    \"parts\": [\n      {\"driver\": \"Search - Generic CPC increase (Maximize Clicks)\", \"value\": 3.73},\n      {\"driver\": \"Search - Generic conversion rate decline\", \"value\": 0.91}\n    ],\n    \"remainder\": 0.18\n  }\n}\n```",
+ "parsed": {
+  "answer": "Google Ads cost per conversion rose from 20.87 to 25.69 INR (+4.82, +23%) in the week of 30 Nov\u20136 Dec versus 23\u201329 Nov. Total cost was 9,237.57 vs 8,093.36 and conversions were 359.61 vs 387.89. Search - Generic explains almost all of it. Its CPA went from 76.75 to 125.14 (cost 6,561.03 vs 5,336.93, conversions 52.43 vs 69.54). Clicks were flat (2,732 vs 2,793), so this was not a volume change. CPC rose from 1.91 to 2.40 and conversion rate fell from 2.49% to 1.92%. Daily Generic CPA ran at about 73\u201381 through 30 Nov, then jumped to 126\u2013141 from 1 Dec. The timing matches the 1 Dec change from Target CPA (35) to Maximize Clicks (19:15 UTC, 14:15 ET). Maximize Clicks bids for cheaper-to-get clicks regardless of conversion likelihood, which fits the higher CPC and weaker conversion rate. That is my inference, since the data does not show bid mechanics. Decomposition of the +4.82: higher Generic CPC +3.73, lower Generic conversion rate +0.91, other/mix +0.18. The split is sequential, so the order affects the two parts slightly. Brand, Competitor and Shopping CPAs were stable (4.29, 78.83 and 15.04). The Competitor ad copy change on 26 Nov had no visible effect. GA4 agrees: google/cpc key events fell from 360.6 to 328.5 on similar sessions. Caveat: the weekly row dated 2026-12-07 is partial and outside last_week, so I excluded it. Also, 30 Nov Generic CPA (86) was already slightly elevated, before the change. Recommendation: revert Generic to a Target CPA strategy and monitor.",
+  "causes": [
+   {
+    "change_event_id": "cl-z5nt-chg-0007",
+    "cause": "Search - Generic bidding switched from Target CPA (35) to Maximize Clicks",
+    "label": "supported",
+    "evidence": "Generic CPA moved from about 73-81 per day through 30 Nov to 126-141 per day from 1 Dec, with CPC up from 1.91 to 2.40 and conversion rate down from 2.49% to 1.92% on flat clicks."
+   },
+   {
+    "change_event_id": "cl-z5nt-chg-0006",
+    "cause": "Competitor RSA #3 headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Competitor CPA was 82.14 the week before and 78.83 last week, with conversion rate 2.32% then 2.40%; the campaign is under 11% of spend and showed no shift after 26 Nov."
+   }
+  ],
+  "contributions": {
+   "total_change": 4.82,
+   "parts": [
+    {
+     "driver": "Search - Generic CPC increase (Maximize Clicks)",
+     "value": 3.73
+    },
+    {
+     "driver": "Search - Generic conversion rate decline",
+     "value": 0.91
+    }
+   ],
+   "remainder": 0.18
+  }
+ }
+}

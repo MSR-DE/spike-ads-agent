@@ -1,0 +1,30 @@
+{
+ "raw": "{\"answer\":\"Google Ads CPA rose from \u00a326.20 to \u00a328.05 (+\u00a31.85, +7.1%) in w/c 23 Nov. Cost fell from \u00a39,041 to \u00a38,601 and conversions fell from 345.1 to 306.7. Conversions fell faster than cost because the lost volume was the cheapest in the account.\\n\\nThe driver was SRCH_Brand_Core. Its conversions fell from 228.2 to 187.4 (-40.8) and cost fell from \u00a32,534 to \u00a31,984. Budget-lost impression share rose from 2.8% to 15.8%, and search IS fell from 90.2% to 77.0%. This matches the 26 Nov budget cut from \u00a3300 to \u00a3200 a day. Brand CPA was flat to slightly better (\u00a311.11 to \u00a310.59), so the problem is lost volume, not efficiency.\\n\\nBrand converts at about \u00a310.6 against roughly \u00a315 for Shopping, \u00a376 for Generic and \u00a3170 for Conquest. Losing its conversions shifts the mix to expensive campaigns. Holding brand at last week's 228.2 conversions at its actual CPA would give a blended CPA of about \u00a326.00. That puts about +\u00a32.05 on the mix shift from the brand cut. The other -\u00a30.20 comes from small efficiency changes elsewhere, mainly brand CPA improving.\\n\\nGeneric, Conquest and Shopping were stable. GA4 agrees: google/cpc sessions fell from 6,608 to 6,076 while other channels were flat, so this is not a tracking or demand problem.\\n\\nThe 30 Nov row is a partial week and is excluded. It shows brand lost IS at 26.9%, so the squeeze may be deepening.\",\"causes\":[{\"change_event_id\":\"cl-h6tg-chg-0008\",\"cause\":\"Brand daily budget cut \u00a3300 to \u00a3200\",\"label\":\"supported\",\"evidence\":\"Brand budget-lost IS rose from 2.8% to 15.8% and brand conversions fell 228.2 to 187.4. Losing the cheapest conversions (CPA about \u00a310.6) lifted blended CPA by about \u00a32.05.\"},{\"change_event_id\":\"cl-h6tg-chg-0007\",\"cause\":\"Conquest RSA headline change to 'Winter Sale Now On'\",\"label\":\"ruled_out\",\"evidence\":\"Conquest has only about 6 conversions a week and moved from 6.26 to 6.02, with CPA \u00a3168 to \u00a3170 and conv rate 1.77% to 1.73%, which is too small to move the blended CPA.\"}],\"contributions\":{\"total_change\":1.849,\"parts\":[{\"driver\":\"Brand budget cut: loss of low-CPA brand conversions (mix shift)\",\"value\":2.049}],\"remainder\":-0.2}}",
+ "parsed": {
+  "answer": "Google Ads CPA rose from \u00a326.20 to \u00a328.05 (+\u00a31.85, +7.1%) in w/c 23 Nov. Cost fell from \u00a39,041 to \u00a38,601 and conversions fell from 345.1 to 306.7. Conversions fell faster than cost because the lost volume was the cheapest in the account.\n\nThe driver was SRCH_Brand_Core. Its conversions fell from 228.2 to 187.4 (-40.8) and cost fell from \u00a32,534 to \u00a31,984. Budget-lost impression share rose from 2.8% to 15.8%, and search IS fell from 90.2% to 77.0%. This matches the 26 Nov budget cut from \u00a3300 to \u00a3200 a day. Brand CPA was flat to slightly better (\u00a311.11 to \u00a310.59), so the problem is lost volume, not efficiency.\n\nBrand converts at about \u00a310.6 against roughly \u00a315 for Shopping, \u00a376 for Generic and \u00a3170 for Conquest. Losing its conversions shifts the mix to expensive campaigns. Holding brand at last week's 228.2 conversions at its actual CPA would give a blended CPA of about \u00a326.00. That puts about +\u00a32.05 on the mix shift from the brand cut. The other -\u00a30.20 comes from small efficiency changes elsewhere, mainly brand CPA improving.\n\nGeneric, Conquest and Shopping were stable. GA4 agrees: google/cpc sessions fell from 6,608 to 6,076 while other channels were flat, so this is not a tracking or demand problem.\n\nThe 30 Nov row is a partial week and is excluded. It shows brand lost IS at 26.9%, so the squeeze may be deepening.",
+  "causes": [
+   {
+    "change_event_id": "cl-h6tg-chg-0008",
+    "cause": "Brand daily budget cut \u00a3300 to \u00a3200",
+    "label": "supported",
+    "evidence": "Brand budget-lost IS rose from 2.8% to 15.8% and brand conversions fell 228.2 to 187.4. Losing the cheapest conversions (CPA about \u00a310.6) lifted blended CPA by about \u00a32.05."
+   },
+   {
+    "change_event_id": "cl-h6tg-chg-0007",
+    "cause": "Conquest RSA headline change to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Conquest has only about 6 conversions a week and moved from 6.26 to 6.02, with CPA \u00a3168 to \u00a3170 and conv rate 1.77% to 1.73%, which is too small to move the blended CPA."
+   }
+  ],
+  "contributions": {
+   "total_change": 1.849,
+   "parts": [
+    {
+     "driver": "Brand budget cut: loss of low-CPA brand conversions (mix shift)",
+     "value": 2.049
+    }
+   ],
+   "remainder": -0.2
+  }
+ }
+}

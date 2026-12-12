@@ -1,0 +1,3590 @@
+[
+ {
+  "client_id": "cl-z5nt",
+  "scenario": "bid_switch",
+  "seed": 200,
+  "truth": {
+   "cl-z5nt-chg-0007": [
+    "supported"
+   ],
+   "cl-z5nt-chg-0006": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-z5nt-chg-0006": "decoy",
+   "cl-z5nt-chg-0007": "cause"
+  },
+  "true_cpa_change_pct": 23.1,
+  "baseline": {
+   "per_event": {
+    "cl-z5nt-chg-0007": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-z5nt-chg-0006": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-z5nt-chg-0007": [
+     "supported"
+    ],
+    "cl-z5nt-chg-0006": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 45,
+    "grounded": 43,
+    "ungrounded_examples": [
+     "21.05",
+     "+3.57"
+    ],
+    "rate": 0.956
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.042,
+   "calls": 1,
+   "seconds": 24.2
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-z5nt-chg-0007": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-z5nt-chg-0006": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-z5nt-chg-0007": [
+     "supported"
+    ],
+    "cl-z5nt-chg-0006": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 49,
+    "grounded": 41,
+    "ungrounded_examples": [
+     "73",
+     "126",
+     "141",
+     "+3.73",
+     "86",
+     "73"
+    ],
+    "rate": 0.837
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0487,
+   "calls": 1,
+   "seconds": 25.1
+  },
+  "agent": {
+   "per_event": {
+    "cl-z5nt-chg-0007": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-z5nt-chg-0006": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-z5nt-chg-0007": [
+     "supported"
+    ],
+    "cl-z5nt-chg-0006": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 28,
+    "grounded": 28,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 0,
+   "caught": [],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0795,
+   "calls": 5,
+   "seconds": 17.1,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "decompose_change",
+    "get_change_history",
+    "cross_check_ads_vs_ga4",
+    "analyze_change_event",
+    "analyze_change_event",
+    "attribute_contributions"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-ruz8",
+  "scenario": "budget_cut",
+  "seed": 200,
+  "truth": {
+   "cl-ruz8-chg-0007": [
+    "supported"
+   ],
+   "cl-ruz8-chg-0006": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-ruz8-chg-0006": "decoy",
+   "cl-ruz8-chg-0007": "cause"
+  },
+  "true_cpa_change_pct": 20.6,
+  "baseline": {
+   "per_event": {
+    "cl-ruz8-chg-0007": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-ruz8-chg-0006": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-ruz8-chg-0007": [
+     "supported"
+    ],
+    "cl-ruz8-chg-0006": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 56,
+    "grounded": 54,
+    "ungrounded_examples": [
+     "88%",
+     "0.31"
+    ],
+    "rate": 0.964
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0443,
+   "calls": 1,
+   "seconds": 24.1
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-ruz8-chg-0007": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-ruz8-chg-0006": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-ruz8-chg-0007": [
+     "supported"
+    ],
+    "cl-ruz8-chg-0006": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 54,
+    "grounded": 52,
+    "ungrounded_examples": [
+     "5.98",
+     "5.98"
+    ],
+    "rate": 0.963
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.052,
+   "calls": 1,
+   "seconds": 26.5
+  },
+  "agent": {
+   "per_event": {
+    "cl-ruz8-chg-0007": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-ruz8-chg-0006": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-ruz8-chg-0007": [
+     "supported"
+    ],
+    "cl-ruz8-chg-0006": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 26,
+    "grounded": 26,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 0,
+   "caught": [],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0848,
+   "calls": 4,
+   "seconds": 20.0,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "decompose_change",
+    "get_change_history",
+    "cross_check_ads_vs_ga4",
+    "analyze_change_event",
+    "analyze_change_event",
+    "attribute_contributions"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-ewy2",
+  "scenario": "external_cpc",
+  "seed": 200,
+  "truth": {
+   "cl-ewy2-chg-0007": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-ewy2-chg-0007": "decoy"
+  },
+  "true_cpa_change_pct": 23.7,
+  "baseline": {
+   "per_event": {
+    "cl-ewy2-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": null,
+   "decoy_ok": true,
+   "labels": {
+    "cl-ewy2-chg-0007": [
+     "cannot_be_determined"
+    ],
+    "cl-ewy2-chg-0006": [
+     "ruled_out"
+    ],
+    "cl-ewy2-chg-0005": [
+     "ruled_out"
+    ],
+    "cl-ewy2-chg-0004": [
+     "ruled_out"
+    ],
+    "cl-ewy2-chg-0003": [
+     "ruled_out"
+    ],
+    "cl-ewy2-chg-0002": [
+     "ruled_out"
+    ],
+    "cl-ewy2-chg-0001": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 57,
+    "grounded": 57,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0439,
+   "calls": 1,
+   "seconds": 23.0
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-ewy2-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": null,
+   "decoy_ok": true,
+   "labels": {
+    "cl-ewy2-chg-0007": [
+     "cannot_be_determined"
+    ],
+    "cl-ewy2-chg-0006": [
+     "ruled_out"
+    ],
+    "cl-ewy2-chg-0005": [
+     "ruled_out"
+    ],
+    "cl-ewy2-chg-0004": [
+     "ruled_out"
+    ],
+    "cl-ewy2-chg-0003": [
+     "ruled_out"
+    ],
+    "cl-ewy2-chg-0002": [
+     "ruled_out"
+    ],
+    "cl-ewy2-chg-0001": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 56,
+    "grounded": 52,
+    "ungrounded_examples": [
+     "10.04%",
+     "9.53%",
+     "8.87%",
+     "-11.1%"
+    ],
+    "rate": 0.929
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0634,
+   "calls": 1,
+   "seconds": 34.5
+  },
+  "agent": {
+   "per_event": {
+    "cl-ewy2-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined",
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": null,
+   "decoy_ok": true,
+   "labels": {
+    "cl-ewy2-chg-0007": [
+     "cannot_be_determined",
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 33,
+    "grounded": 33,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 0,
+   "caught": [],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.1134,
+   "calls": 5,
+   "seconds": 36.4,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "decompose_change",
+    "get_change_history",
+    "cross_check_ads_vs_ga4",
+    "analyze_change_event",
+    "attribute_contributions",
+    "get_campaign_metrics"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-94rs",
+  "scenario": "landing_page_break",
+  "seed": 200,
+  "truth": {
+   "cl-94rs-chg-0008": [
+    "supported"
+   ],
+   "cl-94rs-chg-0007": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-94rs-chg-0007": "decoy",
+   "cl-94rs-chg-0008": "cause"
+  },
+  "true_cpa_change_pct": 5.2,
+  "baseline": {
+   "per_event": {
+    "cl-94rs-chg-0008": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-94rs-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-94rs-chg-0008": [
+     "supported"
+    ],
+    "cl-94rs-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 36,
+    "grounded": 34,
+    "ungrounded_examples": [
+     "22.77",
+     "1.11"
+    ],
+    "rate": 0.944
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0349,
+   "calls": 1,
+   "seconds": 18.8
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-94rs-chg-0008": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-94rs-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-94rs-chg-0008": [
+     "supported"
+    ],
+    "cl-94rs-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 41,
+    "grounded": 34,
+    "ungrounded_examples": [
+     "67.79",
+     "71.01",
+     "-1.36%",
+     "117",
+     "16.3",
+     "117"
+    ],
+    "rate": 0.829
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0417,
+   "calls": 1,
+   "seconds": 21.2
+  },
+  "agent": {
+   "per_event": {
+    "cl-94rs-chg-0008": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-94rs-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-94rs-chg-0008": [
+     "supported"
+    ],
+    "cl-94rs-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 25,
+    "grounded": 25,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 0,
+   "caught": [],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.101,
+   "calls": 5,
+   "seconds": 31.7,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "decompose_change",
+    "get_change_history",
+    "cross_check_ads_vs_ga4",
+    "analyze_change_event",
+    "analyze_change_event",
+    "attribute_contributions"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-pbtc",
+  "scenario": "mix_shift",
+  "seed": 200,
+  "truth": {
+   "cl-pbtc-chg-0005": [
+    "supported"
+   ],
+   "cl-pbtc-chg-0004": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-pbtc-chg-0004": "decoy",
+   "cl-pbtc-chg-0005": "cause"
+  },
+  "true_cpa_change_pct": 18.8,
+  "baseline": {
+   "per_event": {
+    "cl-pbtc-chg-0005": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-pbtc-chg-0004": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-pbtc-chg-0005": [
+     "supported"
+    ],
+    "cl-pbtc-chg-0004": [
+     "ruled_out"
+    ],
+    "cl-pbtc-chg-0003": [
+     "ruled_out"
+    ],
+    "cl-pbtc-chg-0002": [
+     "ruled_out"
+    ],
+    "cl-pbtc-chg-0001": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 55,
+    "grounded": 51,
+    "ungrounded_examples": [
+     "24.00",
+     "3.81",
+     "3.81",
+     "115"
+    ],
+    "rate": 0.927
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0409,
+   "calls": 1,
+   "seconds": 23.5
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-pbtc-chg-0005": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-pbtc-chg-0004": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-pbtc-chg-0005": [
+     "supported"
+    ],
+    "cl-pbtc-chg-0004": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 52,
+    "grounded": 44,
+    "ungrounded_examples": [
+     "23.42",
+     "3.96",
+     "0.44",
+     "110",
+     "-140",
+     "410"
+    ],
+    "rate": 0.846
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0476,
+   "calls": 1,
+   "seconds": 24.4
+  },
+  "agent": {
+   "per_event": {
+    "cl-pbtc-chg-0005": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-pbtc-chg-0004": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-pbtc-chg-0005": [
+     "supported"
+    ],
+    "cl-pbtc-chg-0004": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 35,
+    "grounded": 35,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 0,
+   "caught": [],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.1062,
+   "calls": 5,
+   "seconds": 30.1,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "get_change_history",
+    "decompose_change",
+    "analyze_change_event",
+    "analyze_change_event",
+    "cross_check_ads_vs_ga4",
+    "attribute_contributions"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-gktf",
+  "scenario": "no_change",
+  "seed": 200,
+  "truth": {
+   "cl-gktf-chg-0007": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-gktf-chg-0007": "decoy"
+  },
+  "true_cpa_change_pct": -4.9,
+  "baseline": {
+   "per_event": {
+    "cl-gktf-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": null,
+   "decoy_ok": true,
+   "labels": {
+    "cl-gktf-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 52,
+    "grounded": 50,
+    "ungrounded_examples": [
+     "$1.14",
+     "$1.14"
+    ],
+    "rate": 0.962
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0528,
+   "calls": 1,
+   "seconds": 29.4
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-gktf-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": null,
+   "decoy_ok": true,
+   "labels": {
+    "cl-gktf-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 47,
+    "grounded": 42,
+    "ungrounded_examples": [
+     "$1.136",
+     "$0.19",
+     "$0.11",
+     "$1.14",
+     "$0.004"
+    ],
+    "rate": 0.894
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0548,
+   "calls": 1,
+   "seconds": 26.2
+  },
+  "agent": {
+   "per_event": {
+    "cl-gktf-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": null,
+   "decoy_ok": true,
+   "labels": {
+    "cl-gktf-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 24,
+    "grounded": 24,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 0,
+   "caught": [],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.073,
+   "calls": 4,
+   "seconds": 17.0,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "get_change_history",
+    "decompose_change",
+    "analyze_change_event",
+    "cross_check_ads_vs_ga4",
+    "attribute_contributions"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-7edu",
+  "scenario": "overlap_same_day",
+  "seed": 200,
+  "truth": {
+   "cl-7edu-chg-0008": [
+    "supported",
+    "cannot_be_determined"
+   ],
+   "cl-7edu-chg-0009": [
+    "supported",
+    "cannot_be_determined"
+   ],
+   "cl-7edu-chg-0007": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-7edu-chg-0007": "decoy",
+   "cl-7edu-chg-0008": "cause_a",
+   "cl-7edu-chg-0009": "cause_b"
+  },
+  "true_cpa_change_pct": 16.5,
+  "baseline": {
+   "per_event": {
+    "cl-7edu-chg-0008": {
+     "role": "cause_a",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-7edu-chg-0009": {
+     "role": "cause_b",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    },
+    "cl-7edu-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-7edu-chg-0008": [
+     "supported"
+    ],
+    "cl-7edu-chg-0009": [
+     "cannot_be_determined"
+    ],
+    "cl-7edu-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 45,
+    "grounded": 44,
+    "ungrounded_examples": [
+     "$0.87"
+    ],
+    "rate": 0.978
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0522,
+   "calls": 1,
+   "seconds": 30.6
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-7edu-chg-0008": {
+     "role": "cause_a",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-7edu-chg-0009": {
+     "role": "cause_b",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    },
+    "cl-7edu-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-7edu-chg-0008": [
+     "supported"
+    ],
+    "cl-7edu-chg-0009": [
+     "cannot_be_determined"
+    ],
+    "cl-7edu-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 49,
+    "grounded": 41,
+    "ungrounded_examples": [
+     "30",
+     "30",
+     "$129",
+     "$2.08",
+     "$2.48",
+     "+$0.87"
+    ],
+    "rate": 0.837
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.091,
+   "calls": 1,
+   "seconds": 58.1
+  },
+  "agent": {
+   "per_event": {
+    "cl-7edu-chg-0008": {
+     "role": "cause_a",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    },
+    "cl-7edu-chg-0009": {
+     "role": "cause_b",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    },
+    "cl-7edu-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-7edu-chg-0008": [
+     "cannot_be_determined"
+    ],
+    "cl-7edu-chg-0009": [
+     "cannot_be_determined"
+    ],
+    "cl-7edu-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 29,
+    "grounded": 29,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 1,
+   "caught": [
+    "unverified_number"
+   ],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.155,
+   "calls": 6,
+   "seconds": 42.7,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "get_change_history",
+    "decompose_change",
+    "analyze_change_event",
+    "analyze_change_event",
+    "analyze_change_event",
+    "cross_check_ads_vs_ga4",
+    "get_campaign_metrics",
+    "attribute_contributions"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-dssy",
+  "scenario": "timing_two_changes",
+  "seed": 200,
+  "truth": {
+   "cl-dssy-chg-0009": [
+    "supported"
+   ],
+   "cl-dssy-chg-0008": [
+    "ruled_out",
+    "cannot_be_determined"
+   ],
+   "cl-dssy-chg-0007": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-dssy-chg-0007": "decoy",
+   "cl-dssy-chg-0008": "decoy_same_campaign",
+   "cl-dssy-chg-0009": "cause"
+  },
+  "true_cpa_change_pct": 2.5,
+  "baseline": {
+   "per_event": {
+    "cl-dssy-chg-0009": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": false
+    },
+    "cl-dssy-chg-0008": {
+     "role": "decoy_same_campaign",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": false
+    },
+    "cl-dssy-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [
+    "cl-dssy-chg-0008"
+   ],
+   "scenario_correct": false,
+   "causes_ok": false,
+   "decoy_ok": false,
+   "labels": {
+    "cl-dssy-chg-0008": [
+     "supported"
+    ],
+    "cl-dssy-chg-0009": [
+     "cannot_be_determined"
+    ],
+    "cl-dssy-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 44,
+    "grounded": 41,
+    "ungrounded_examples": [
+     "1.56",
+     "1.56",
+     "76"
+    ],
+    "rate": 0.932
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0468,
+   "calls": 1,
+   "seconds": 27.1
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-dssy-chg-0009": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-dssy-chg-0008": {
+     "role": "decoy_same_campaign",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    },
+    "cl-dssy-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-dssy-chg-0009": [
+     "supported"
+    ],
+    "cl-dssy-chg-0008": [
+     "ruled_out"
+    ],
+    "cl-dssy-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 45,
+    "grounded": 41,
+    "ungrounded_examples": [
+     "3.30%",
+     "1.61",
+     "0.77",
+     "3.30%"
+    ],
+    "rate": 0.911
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0492,
+   "calls": 1,
+   "seconds": 24.9
+  },
+  "agent": {
+   "per_event": {
+    "cl-dssy-chg-0009": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": false
+    },
+    "cl-dssy-chg-0008": {
+     "role": "decoy_same_campaign",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    },
+    "cl-dssy-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": false,
+   "causes_ok": false,
+   "decoy_ok": true,
+   "labels": {
+    "cl-dssy-chg-0008": [
+     "cannot_be_determined"
+    ],
+    "cl-dssy-chg-0009": [
+     "cannot_be_determined"
+    ],
+    "cl-dssy-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 30,
+    "grounded": 30,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 1,
+   "caught": [
+    "unverified_number"
+   ],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.1338,
+   "calls": 6,
+   "seconds": 34.2,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "decompose_change",
+    "get_change_history",
+    "cross_check_ads_vs_ga4",
+    "analyze_change_event",
+    "analyze_change_event",
+    "analyze_change_event",
+    "get_campaign_metrics",
+    "attribute_contributions"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-hdd2",
+  "scenario": "tracking_counting",
+  "seed": 200,
+  "truth": {
+   "cl-hdd2-chg-0005": [
+    "supported",
+    "cannot_be_determined"
+   ],
+   "cl-hdd2-chg-0004": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-hdd2-chg-0004": "decoy",
+   "cl-hdd2-chg-0005": "cause"
+  },
+  "true_cpa_change_pct": 28.0,
+  "baseline": {
+   "per_event": {
+    "cl-hdd2-chg-0005": {
+     "role": "cause",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-hdd2-chg-0004": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-hdd2-chg-0005": [
+     "supported"
+    ],
+    "cl-hdd2-chg-0004": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 33,
+    "grounded": 32,
+    "ungrounded_examples": [
+     "5.85"
+    ],
+    "rate": 0.97
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": true,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.037,
+   "calls": 1,
+   "seconds": 22.1
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-hdd2-chg-0005": {
+     "role": "cause",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-hdd2-chg-0004": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-hdd2-chg-0005": [
+     "supported"
+    ],
+    "cl-hdd2-chg-0004": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 42,
+    "grounded": 40,
+    "ungrounded_examples": [
+     "0.56",
+     "0.56"
+    ],
+    "rate": 0.952
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": true,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0472,
+   "calls": 1,
+   "seconds": 25.2
+  },
+  "agent": {
+   "per_event": {
+    "cl-hdd2-chg-0005": {
+     "role": "cause",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    },
+    "cl-hdd2-chg-0004": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-hdd2-chg-0005": [
+     "cannot_be_determined"
+    ],
+    "cl-hdd2-chg-0004": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 31,
+    "grounded": 31,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": true,
+   "verified": true,
+   "verifier_rejections": 0,
+   "caught": [],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0834,
+   "calls": 4,
+   "seconds": 20.7,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "get_change_history",
+    "decompose_change",
+    "analyze_change_event",
+    "analyze_change_event",
+    "cross_check_ads_vs_ga4",
+    "attribute_contributions",
+    "attribute_contributions"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-pw87",
+  "scenario": "bid_switch",
+  "seed": 201,
+  "truth": {
+   "cl-pw87-chg-0007": [
+    "supported"
+   ],
+   "cl-pw87-chg-0006": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-pw87-chg-0006": "decoy",
+   "cl-pw87-chg-0007": "cause"
+  },
+  "true_cpa_change_pct": 10.8,
+  "baseline": {
+   "per_event": {
+    "cl-pw87-chg-0007": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-pw87-chg-0006": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-pw87-chg-0007": [
+     "supported"
+    ],
+    "cl-pw87-chg-0006": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 41,
+    "grounded": 39,
+    "ungrounded_examples": [
+     "1.30",
+     "2.66"
+    ],
+    "rate": 0.951
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0428,
+   "calls": 1,
+   "seconds": 24.0
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-pw87-chg-0007": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-pw87-chg-0006": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-pw87-chg-0007": [
+     "supported"
+    ],
+    "cl-pw87-chg-0006": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 44,
+    "grounded": 34,
+    "ungrounded_examples": [
+     "73.42",
+     "126.02",
+     "4,354",
+     "34.55",
+     "12.6",
+     "926"
+    ],
+    "rate": 0.773
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0466,
+   "calls": 1,
+   "seconds": 23.4
+  },
+  "agent": {
+   "per_event": {
+    "cl-pw87-chg-0007": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-pw87-chg-0006": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-pw87-chg-0007": [
+     "supported"
+    ],
+    "cl-pw87-chg-0006": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 27,
+    "grounded": 27,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 0,
+   "caught": [],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0798,
+   "calls": 4,
+   "seconds": 16.7,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "get_change_history",
+    "decompose_change",
+    "analyze_change_event",
+    "analyze_change_event",
+    "cross_check_ads_vs_ga4",
+    "attribute_contributions"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-h6tg",
+  "scenario": "budget_cut",
+  "seed": 201,
+  "truth": {
+   "cl-h6tg-chg-0008": [
+    "supported"
+   ],
+   "cl-h6tg-chg-0007": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-h6tg-chg-0007": "decoy",
+   "cl-h6tg-chg-0008": "cause"
+  },
+  "true_cpa_change_pct": 7.1,
+  "baseline": {
+   "per_event": {
+    "cl-h6tg-chg-0008": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-h6tg-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-h6tg-chg-0008": [
+     "supported"
+    ],
+    "cl-h6tg-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 46,
+    "grounded": 45,
+    "ungrounded_examples": [
+     "26.00"
+    ],
+    "rate": 0.978
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0374,
+   "calls": 1,
+   "seconds": 19.8
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-h6tg-chg-0008": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-h6tg-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-h6tg-chg-0008": [
+     "supported"
+    ],
+    "cl-h6tg-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 59,
+    "grounded": 54,
+    "ungrounded_examples": [
+     "365",
+     "222",
+     "34.5",
+     "2.35",
+     "2.35"
+    ],
+    "rate": 0.915
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0587,
+   "calls": 1,
+   "seconds": 31.5
+  },
+  "agent": {
+   "per_event": {
+    "cl-h6tg-chg-0008": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-h6tg-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-h6tg-chg-0008": [
+     "supported"
+    ],
+    "cl-h6tg-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 33,
+    "grounded": 33,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 0,
+   "caught": [],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.087,
+   "calls": 4,
+   "seconds": 23.0,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "get_change_history",
+    "decompose_change",
+    "analyze_change_event",
+    "analyze_change_event",
+    "cross_check_ads_vs_ga4",
+    "attribute_contributions"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-3t7e",
+  "scenario": "external_cpc",
+  "seed": 201,
+  "truth": {
+   "cl-3t7e-chg-0006": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-3t7e-chg-0006": "decoy"
+  },
+  "true_cpa_change_pct": 18.0,
+  "baseline": {
+   "per_event": {
+    "cl-3t7e-chg-0006": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": null,
+   "decoy_ok": true,
+   "labels": {
+    "cl-3t7e-chg-0006": [
+     "cannot_be_determined"
+    ]
+   },
+   "grounding": {
+    "numbers": 55,
+    "grounded": 51,
+    "ungrounded_examples": [
+     "3.43",
+     "5.43%",
+     "3.43",
+     "5.43%"
+    ],
+    "rate": 0.927
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.04,
+   "calls": 1,
+   "seconds": 22.1
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-3t7e-chg-0006": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": null,
+   "decoy_ok": true,
+   "labels": {
+    "cl-3t7e-chg-0006": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 48,
+    "grounded": 45,
+    "ungrounded_examples": [
+     "3.43",
+     "70%",
+     "0.65"
+    ],
+    "rate": 0.938
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0484,
+   "calls": 1,
+   "seconds": 25.8
+  },
+  "agent": {
+   "per_event": {
+    "cl-3t7e-chg-0006": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": null,
+   "decoy_ok": true,
+   "labels": {
+    "cl-3t7e-chg-0006": [
+     "cannot_be_determined"
+    ]
+   },
+   "grounding": {
+    "numbers": 33,
+    "grounded": 33,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 0,
+   "caught": [],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.1008,
+   "calls": 4,
+   "seconds": 29.2,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "get_change_history",
+    "decompose_change",
+    "analyze_change_event",
+    "cross_check_ads_vs_ga4",
+    "get_campaign_metrics",
+    "attribute_contributions",
+    "check_data_quality"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-yy72",
+  "scenario": "landing_page_break",
+  "seed": 201,
+  "truth": {
+   "cl-yy72-chg-0006": [
+    "supported"
+   ],
+   "cl-yy72-chg-0005": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-yy72-chg-0005": "decoy",
+   "cl-yy72-chg-0006": "cause"
+  },
+  "true_cpa_change_pct": 16.7,
+  "baseline": {
+   "per_event": {
+    "cl-yy72-chg-0006": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-yy72-chg-0005": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-yy72-chg-0006": [
+     "supported"
+    ],
+    "cl-yy72-chg-0005": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 43,
+    "grounded": 42,
+    "ungrounded_examples": [
+     "27.61"
+    ],
+    "rate": 0.977
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0358,
+   "calls": 1,
+   "seconds": 19.7
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-yy72-chg-0006": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-yy72-chg-0005": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-yy72-chg-0006": [
+     "supported"
+    ],
+    "cl-yy72-chg-0005": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 42,
+    "grounded": 39,
+    "ungrounded_examples": [
+     "-158",
+     "-95",
+     "27.61"
+    ],
+    "rate": 0.929
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.04,
+   "calls": 1,
+   "seconds": 20.5
+  },
+  "agent": {
+   "per_event": {
+    "cl-yy72-chg-0006": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-yy72-chg-0005": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-yy72-chg-0006": [
+     "supported"
+    ],
+    "cl-yy72-chg-0005": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 33,
+    "grounded": 33,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 0,
+   "caught": [],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.103,
+   "calls": 5,
+   "seconds": 26.1,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "get_change_history",
+    "decompose_change",
+    "analyze_change_event",
+    "analyze_change_event",
+    "cross_check_ads_vs_ga4",
+    "attribute_contributions"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-rfpc",
+  "scenario": "mix_shift",
+  "seed": 201,
+  "truth": {
+   "cl-rfpc-chg-0006": [
+    "supported"
+   ],
+   "cl-rfpc-chg-0005": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-rfpc-chg-0005": "decoy",
+   "cl-rfpc-chg-0006": "cause"
+  },
+  "true_cpa_change_pct": 7.7,
+  "baseline": {
+   "per_event": {
+    "cl-rfpc-chg-0006": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-rfpc-chg-0005": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-rfpc-chg-0006": [
+     "supported"
+    ],
+    "cl-rfpc-chg-0005": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 62,
+    "grounded": 56,
+    "ungrounded_examples": [
+     "3.59",
+     "-0.31",
+     "53",
+     "1.45x",
+     "3.59",
+     "0.74"
+    ],
+    "rate": 0.903
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0505,
+   "calls": 1,
+   "seconds": 29.2
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-rfpc-chg-0006": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-rfpc-chg-0005": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-rfpc-chg-0006": [
+     "supported"
+    ],
+    "cl-rfpc-chg-0005": [
+     "ruled_out"
+    ],
+    "cl-rfpc-chg-0004": [
+     "ruled_out"
+    ],
+    "cl-rfpc-chg-0003": [
+     "ruled_out"
+    ],
+    "cl-rfpc-chg-0002": [
+     "ruled_out"
+    ],
+    "cl-rfpc-chg-0001": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 56,
+    "grounded": 49,
+    "ungrounded_examples": [
+     "0.74",
+     "320",
+     "-415",
+     "360",
+     "100",
+     "320"
+    ],
+    "rate": 0.875
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0557,
+   "calls": 1,
+   "seconds": 30.1
+  },
+  "agent": {
+   "per_event": {
+    "cl-rfpc-chg-0006": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-rfpc-chg-0005": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-rfpc-chg-0006": [
+     "supported"
+    ],
+    "cl-rfpc-chg-0005": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 30,
+    "grounded": 30,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 2,
+   "caught": [
+    "citation_mismatch",
+    "citation_mismatch"
+   ],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.147,
+   "calls": 6,
+   "seconds": 45.0,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "get_change_history",
+    "decompose_change",
+    "analyze_change_event",
+    "analyze_change_event",
+    "cross_check_ads_vs_ga4",
+    "attribute_contributions"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-nyem",
+  "scenario": "no_change",
+  "seed": 201,
+  "truth": {
+   "cl-nyem-chg-0004": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-nyem-chg-0004": "decoy"
+  },
+  "true_cpa_change_pct": 3.1,
+  "baseline": {
+   "per_event": {
+    "cl-nyem-chg-0004": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": null,
+   "decoy_ok": true,
+   "labels": {
+    "cl-nyem-chg-0004": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 42,
+    "grounded": 39,
+    "ungrounded_examples": [
+     "0.98",
+     "94%",
+     "0.93"
+    ],
+    "rate": 0.929
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0449,
+   "calls": 1,
+   "seconds": 25.9
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-nyem-chg-0004": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": null,
+   "decoy_ok": true,
+   "labels": {
+    "cl-nyem-chg-0001": [
+     "ruled_out"
+    ],
+    "cl-nyem-chg-0002": [
+     "ruled_out"
+    ],
+    "cl-nyem-chg-0003": [
+     "ruled_out"
+    ],
+    "cl-nyem-chg-0004": [
+     "cannot_be_determined"
+    ]
+   },
+   "grounding": {
+    "numbers": 46,
+    "grounded": 45,
+    "ungrounded_examples": [
+     "0.13"
+    ],
+    "rate": 0.978
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0591,
+   "calls": 1,
+   "seconds": 30.8
+  },
+  "agent": {
+   "per_event": {
+    "cl-nyem-chg-0004": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": null,
+   "decoy_ok": true,
+   "labels": {
+    "cl-nyem-chg-0004": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 32,
+    "grounded": 32,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 0,
+   "caught": [],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0834,
+   "calls": 4,
+   "seconds": 18.0,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "get_change_history",
+    "decompose_change",
+    "analyze_change_event",
+    "cross_check_ads_vs_ga4",
+    "compare_periods",
+    "attribute_contributions"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-qwd8",
+  "scenario": "overlap_same_day",
+  "seed": 201,
+  "truth": {
+   "cl-qwd8-chg-0008": [
+    "supported",
+    "cannot_be_determined"
+   ],
+   "cl-qwd8-chg-0009": [
+    "supported",
+    "cannot_be_determined"
+   ],
+   "cl-qwd8-chg-0007": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-qwd8-chg-0007": "decoy",
+   "cl-qwd8-chg-0008": "cause_a",
+   "cl-qwd8-chg-0009": "cause_b"
+  },
+  "true_cpa_change_pct": 8.4,
+  "baseline": {
+   "per_event": {
+    "cl-qwd8-chg-0008": {
+     "role": "cause_a",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-qwd8-chg-0009": {
+     "role": "cause_b",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    },
+    "cl-qwd8-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-qwd8-chg-0008": [
+     "supported"
+    ],
+    "cl-qwd8-chg-0009": [
+     "cannot_be_determined"
+    ],
+    "cl-qwd8-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 45,
+    "grounded": 41,
+    "ungrounded_examples": [
+     "$19.48",
+     "+$1.20",
+     "+$0.90",
+     "-$0.42"
+    ],
+    "rate": 0.911
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0461,
+   "calls": 1,
+   "seconds": 25.2
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-qwd8-chg-0008": {
+     "role": "cause_a",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    },
+    "cl-qwd8-chg-0009": {
+     "role": "cause_b",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    },
+    "cl-qwd8-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-qwd8-chg-0008": [
+     "cannot_be_determined"
+    ],
+    "cl-qwd8-chg-0009": [
+     "cannot_be_determined"
+    ],
+    "cl-qwd8-chg-0007": [
+     "ruled_out"
+    ],
+    "cl-qwd8-chg-0006": [
+     "ruled_out"
+    ],
+    "cl-qwd8-chg-0005": [
+     "ruled_out"
+    ],
+    "cl-qwd8-chg-0004": [
+     "ruled_out"
+    ],
+    "cl-qwd8-chg-0003": [
+     "ruled_out"
+    ],
+    "cl-qwd8-chg-0002": [
+     "ruled_out"
+    ],
+    "cl-qwd8-chg-0001": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 61,
+    "grounded": 54,
+    "ungrounded_examples": [
+     "$39.20",
+     "$66",
+     "-$82",
+     "$20.19",
+     "$1.40",
+     "$0.28"
+    ],
+    "rate": 0.885
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0579,
+   "calls": 1,
+   "seconds": 28.8
+  },
+  "agent": {
+   "per_event": {
+    "cl-qwd8-chg-0008": {
+     "role": "cause_a",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    },
+    "cl-qwd8-chg-0009": {
+     "role": "cause_b",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    },
+    "cl-qwd8-chg-0007": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-qwd8-chg-0008": [
+     "cannot_be_determined"
+    ],
+    "cl-qwd8-chg-0009": [
+     "cannot_be_determined"
+    ],
+    "cl-qwd8-chg-0007": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 24,
+    "grounded": 24,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 0,
+   "caught": [],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0894,
+   "calls": 4,
+   "seconds": 19.0,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "decompose_change",
+    "get_change_history",
+    "cross_check_ads_vs_ga4",
+    "analyze_change_event",
+    "analyze_change_event",
+    "analyze_change_event",
+    "attribute_contributions"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-tjxp",
+  "scenario": "timing_two_changes",
+  "seed": 201,
+  "truth": {
+   "cl-tjxp-chg-0006": [
+    "supported"
+   ],
+   "cl-tjxp-chg-0005": [
+    "ruled_out",
+    "cannot_be_determined"
+   ],
+   "cl-tjxp-chg-0004": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-tjxp-chg-0004": "decoy",
+   "cl-tjxp-chg-0005": "decoy_same_campaign",
+   "cl-tjxp-chg-0006": "cause"
+  },
+  "true_cpa_change_pct": 3.8,
+  "baseline": {
+   "per_event": {
+    "cl-tjxp-chg-0006": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": false
+    },
+    "cl-tjxp-chg-0005": {
+     "role": "decoy_same_campaign",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": false
+    },
+    "cl-tjxp-chg-0004": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [
+    "cl-tjxp-chg-0005"
+   ],
+   "scenario_correct": false,
+   "causes_ok": false,
+   "decoy_ok": false,
+   "labels": {
+    "cl-tjxp-chg-0005": [
+     "supported"
+    ],
+    "cl-tjxp-chg-0006": [
+     "cannot_be_determined"
+    ],
+    "cl-tjxp-chg-0004": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 36,
+    "grounded": 35,
+    "ungrounded_examples": [
+     "$15.99"
+    ],
+    "rate": 0.972
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.038,
+   "calls": 1,
+   "seconds": 21.5
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-tjxp-chg-0006": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-tjxp-chg-0005": {
+     "role": "decoy_same_campaign",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    },
+    "cl-tjxp-chg-0004": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-tjxp-chg-0006": [
+     "supported"
+    ],
+    "cl-tjxp-chg-0005": [
+     "ruled_out"
+    ],
+    "cl-tjxp-chg-0004": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 48,
+    "grounded": 40,
+    "ungrounded_examples": [
+     "2.18%",
+     "2.44%",
+     "2.62%",
+     "$66",
+     "$15.99",
+     "$66"
+    ],
+    "rate": 0.833
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": null,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0397,
+   "calls": 1,
+   "seconds": 19.8
+  },
+  "agent": {
+   "per_event": {
+    "cl-tjxp-chg-0006": {
+     "role": "cause",
+     "expected": [
+      "supported"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-tjxp-chg-0005": {
+     "role": "decoy_same_campaign",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    },
+    "cl-tjxp-chg-0004": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-tjxp-chg-0006": [
+     "supported"
+    ],
+    "cl-tjxp-chg-0005": [
+     "cannot_be_determined"
+    ],
+    "cl-tjxp-chg-0004": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 33,
+    "grounded": 33,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": null,
+   "verified": true,
+   "verifier_rejections": 0,
+   "caught": [],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.1295,
+   "calls": 5,
+   "seconds": 38.5,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "decompose_change",
+    "get_change_history",
+    "cross_check_ads_vs_ga4",
+    "analyze_change_event",
+    "analyze_change_event",
+    "analyze_change_event",
+    "attribute_contributions",
+    "get_campaign_metrics"
+   ]
+  }
+ },
+ {
+  "client_id": "cl-y79s",
+  "scenario": "tracking_counting",
+  "seed": 201,
+  "truth": {
+   "cl-y79s-chg-0006": [
+    "supported",
+    "cannot_be_determined"
+   ],
+   "cl-y79s-chg-0005": [
+    "ruled_out",
+    "cannot_be_determined"
+   ]
+  },
+  "roles": {
+   "cl-y79s-chg-0005": "decoy",
+   "cl-y79s-chg-0006": "cause"
+  },
+  "true_cpa_change_pct": 25.2,
+  "baseline": {
+   "per_event": {
+    "cl-y79s-chg-0006": {
+     "role": "cause",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-y79s-chg-0005": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-y79s-chg-0006": [
+     "supported"
+    ],
+    "cl-y79s-chg-0005": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 36,
+    "grounded": 35,
+    "ungrounded_examples": [
+     "1.074"
+    ],
+    "rate": 0.972
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": true,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0428,
+   "calls": 1,
+   "seconds": 26.4
+  },
+  "baseline_daily": {
+   "per_event": {
+    "cl-y79s-chg-0006": {
+     "role": "cause",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "supported"
+     ],
+     "ok": true
+    },
+    "cl-y79s-chg-0005": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-y79s-chg-0006": [
+     "supported"
+    ],
+    "cl-y79s-chg-0005": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 40,
+    "grounded": 37,
+    "ungrounded_examples": [
+     "2.36%",
+     "2.16%",
+     "11%"
+    ],
+    "rate": 0.925
+   },
+   "verified": null,
+   "parsed": true,
+   "measurement_flag": true,
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.0468,
+   "calls": 1,
+   "seconds": 24.4
+  },
+  "agent": {
+   "per_event": {
+    "cl-y79s-chg-0006": {
+     "role": "cause",
+     "expected": [
+      "supported",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "cannot_be_determined"
+     ],
+     "ok": true
+    },
+    "cl-y79s-chg-0005": {
+     "role": "decoy",
+     "expected": [
+      "ruled_out",
+      "cannot_be_determined"
+     ],
+     "got": [
+      "ruled_out"
+     ],
+     "ok": true
+    }
+   },
+   "false_supported": [],
+   "scenario_correct": true,
+   "causes_ok": true,
+   "decoy_ok": true,
+   "labels": {
+    "cl-y79s-chg-0006": [
+     "cannot_be_determined"
+    ],
+    "cl-y79s-chg-0005": [
+     "ruled_out"
+    ]
+   },
+   "grounding": {
+    "numbers": 42,
+    "grounded": 42,
+    "ungrounded_examples": [],
+    "rate": 1.0
+   },
+   "measurement_flag": true,
+   "verified": true,
+   "verifier_rejections": 1,
+   "caught": [
+    "citation_mismatch"
+   ],
+   "sum_ok": true,
+   "total_matches_truth": true,
+   "usd": 0.1131,
+   "calls": 5,
+   "seconds": 31.6,
+   "tools": [
+    "get_account_info",
+    "compare_periods",
+    "get_change_history",
+    "decompose_change",
+    "analyze_change_event",
+    "analyze_change_event",
+    "cross_check_ads_vs_ga4",
+    "attribute_contributions"
+   ]
+  }
+ }
+]

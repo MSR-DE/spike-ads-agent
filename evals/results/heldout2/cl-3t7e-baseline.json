@@ -1,0 +1,52 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Google Ads cost per conversion rose from INR 21.99 to INR 25.95 (+INR 3.96, +18%). Cost rose 9.5% (INR 8,886.59 to 9,729.20) while conversions fell 7.2% (404.04 to 374.89).\\n\\nMain driver: higher CPC, worth about +INR 3.43 of the change. Blended CPC went from 1.19 to 1.38 (+15.6%) and clicks fell 5.3% (7,448 to 7,054). The rise sits in the three search campaigns: Brand 0.50 to 0.61, Comp 1.66 to 2.04, Generic Broad 1.98 to 2.31. PMax Shopping CPC was flat at about 0.60 and its CPA improved slightly (21.21 to 20.30). Generic Broad added the most cost (+562) and Brand's CPA rose from 4.61 to 5.75.\\n\\nSecondary driver: a lower conversion rate, worth about +INR 0.53. Blended conversion rate slipped from 5.43% to 5.31%, mainly on Brand (10.89% to 10.58%). This is small and close to normal weekly variation.\\n\\nRuled out: budget and impression share. Search IS was flat and budget-lost IS was unchanged. GA4 google/cpc key events fell 8.4%, in line with the Ads conversion drop, so this is not a tracking problem.\\n\\nUnexplained: the data does not show why search CPCs jumped. The only change in the last three weeks is the 2 Dec ad copy edit, and I can't tie it to the CPC rise or the conversion rate dip. Auction insights and daily data would be needed.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-3t7e-chg-0006\",\n      \"cause\": \"RSA headline change to 'Winter Sale Now On' (2 Dec)\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"The edit landed mid-week (Wed 2 Dec, 16:05 ET) on an ad whose campaign isn't identified, and with only weekly data I can't separate its effect from the CPC rise that hit Brand, Comp and Generic Broad.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Search CPC inflation (Brand, Comp, Generic Broad)\",\n      \"label\": \"supported\",\n      \"evidence\": \"Blended CPC rose from 1.19 to 1.38 on 5% fewer clicks, which accounts for about INR 3.43 of the INR 3.96 CPA increase; the underlying reason isn't visible in the data.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Lower conversion rate\",\n      \"label\": \"supported\",\n      \"evidence\": \"Blended conversion rate fell from 5.43% to 5.31%, mostly on Brand (10.89% to 10.58%), adding about INR 0.53.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Budget or impression share loss\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Search IS (Brand 90.1 to 90.5, Generic 55.2 to 55.7) and budget-lost IS (Generic 10.0 to 9.9) were essentially flat.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Conversion tracking issue\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"GA4 google/cpc key events fell 8.4% (376.66 to 345.03), consistent with the 7.2% drop in Ads conversions.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 3.96,\n    \"parts\": [\n      {\"driver\": \"Higher blended CPC (1.19 to 1.38)\", \"value\": 3.43},\n      {\"driver\": \"Lower blended conversion rate (5.43% to 5.31%)\", \"value\": 0.53}\n    ],\n    \"remainder\": 0.0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Google Ads cost per conversion rose from INR 21.99 to INR 25.95 (+INR 3.96, +18%). Cost rose 9.5% (INR 8,886.59 to 9,729.20) while conversions fell 7.2% (404.04 to 374.89).\n\nMain driver: higher CPC, worth about +INR 3.43 of the change. Blended CPC went from 1.19 to 1.38 (+15.6%) and clicks fell 5.3% (7,448 to 7,054). The rise sits in the three search campaigns: Brand 0.50 to 0.61, Comp 1.66 to 2.04, Generic Broad 1.98 to 2.31. PMax Shopping CPC was flat at about 0.60 and its CPA improved slightly (21.21 to 20.30). Generic Broad added the most cost (+562) and Brand's CPA rose from 4.61 to 5.75.\n\nSecondary driver: a lower conversion rate, worth about +INR 0.53. Blended conversion rate slipped from 5.43% to 5.31%, mainly on Brand (10.89% to 10.58%). This is small and close to normal weekly variation.\n\nRuled out: budget and impression share. Search IS was flat and budget-lost IS was unchanged. GA4 google/cpc key events fell 8.4%, in line with the Ads conversion drop, so this is not a tracking problem.\n\nUnexplained: the data does not show why search CPCs jumped. The only change in the last three weeks is the 2 Dec ad copy edit, and I can't tie it to the CPC rise or the conversion rate dip. Auction insights and daily data would be needed.",
+  "causes": [
+   {
+    "change_event_id": "cl-3t7e-chg-0006",
+    "cause": "RSA headline change to 'Winter Sale Now On' (2 Dec)",
+    "label": "cannot_be_determined",
+    "evidence": "The edit landed mid-week (Wed 2 Dec, 16:05 ET) on an ad whose campaign isn't identified, and with only weekly data I can't separate its effect from the CPC rise that hit Brand, Comp and Generic Broad."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Search CPC inflation (Brand, Comp, Generic Broad)",
+    "label": "supported",
+    "evidence": "Blended CPC rose from 1.19 to 1.38 on 5% fewer clicks, which accounts for about INR 3.43 of the INR 3.96 CPA increase; the underlying reason isn't visible in the data."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Lower conversion rate",
+    "label": "supported",
+    "evidence": "Blended conversion rate fell from 5.43% to 5.31%, mostly on Brand (10.89% to 10.58%), adding about INR 0.53."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Budget or impression share loss",
+    "label": "ruled_out",
+    "evidence": "Search IS (Brand 90.1 to 90.5, Generic 55.2 to 55.7) and budget-lost IS (Generic 10.0 to 9.9) were essentially flat."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Conversion tracking issue",
+    "label": "ruled_out",
+    "evidence": "GA4 google/cpc key events fell 8.4% (376.66 to 345.03), consistent with the 7.2% drop in Ads conversions."
+   }
+  ],
+  "contributions": {
+   "total_change": 3.96,
+   "parts": [
+    {
+     "driver": "Higher blended CPC (1.19 to 1.38)",
+     "value": 3.43
+    },
+    {
+     "driver": "Lower blended conversion rate (5.43% to 5.31%)",
+     "value": 0.53
+    }
+   ],
+   "remainder": 0.0
+  }
+ }
+}

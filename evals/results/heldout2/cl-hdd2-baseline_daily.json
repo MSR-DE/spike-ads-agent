@@ -1,0 +1,44 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Google Ads CPA rose from \u20ac23.26 to \u20ac29.77 (+\u20ac6.51, +28%). The main driver is a tracking change, not worse campaigns. The Purchase conversion action was switched from MANY_PER_CLICK to ONE_PER_CLICK on 1 Dec (08:00 UTC, 13:30 IST). Reported conversions fell 24% (311.61 to 237.12) while cost fell only 2.6% (\u20ac7,247.62 to \u20ac7,059.82). Clicks (6,681 to 6,562), CPC (\u20ac1.085 to \u20ac1.076) and impression share were flat. Conversion rate fell from 4.66% to 3.61%. The drop appears in every campaign starting 1 Dec: Brand 8.1% to 6.2%, Generic 2.65% to 2.03%, Shopping 2.97% to 2.30%, Competitor 2.40% to 1.95%. On 30 Nov, the last day before the change, conversion rates were normal. Rough split of the +\u20ac6.51: about +\u20ac6.14 from the counting change (estimated), about +\u20ac0.56 from a real softening, and about -\u20ac0.19 from slightly lower CPC. The real softening is based on GA4 google/cpc, where sessions fell 2.9% and key events fell 5.3%. GA4 revenue fell 6.4%, so there is a small genuine dip, but nothing like 24%. The Competitor ad copy edit on 25 Nov is ruled out. Recommendation: do not treat this CPA as a performance decline. Compare against the old counting basis, or restate the prior weeks, and re-baseline CPA targets and bidding.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-hdd2-chg-0005\",\n      \"cause\": \"Purchase counting type changed MANY_PER_CLICK to ONE_PER_CLICK\",\n      \"label\": \"supported\",\n      \"evidence\": \"Conversions fell 24% across all four campaigns from 1 Dec while clicks, CPC and impression share stayed flat, and GA4 google/cpc key events fell only 5.3%.\"\n    },\n    {\n      \"change_event_id\": \"cl-hdd2-chg-0004\",\n      \"cause\": \"Competitor RSA #3 headline change to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Competitor conversion rate stayed about 2.3-2.4% on 25-29 Nov after the edit, the drop began on 1 Dec in every campaign, and Competitor is only about 2.6% of conversions.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Genuine demand or traffic softness on google/cpc\",\n      \"label\": \"supported\",\n      \"evidence\": \"GA4 google/cpc sessions fell 2.9% (6,296 to 6,110) and key events per session fell about 2.4%, a small real effect, which the table below puts at about \u20ac0.56 of CPA.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 6.51,\n    \"parts\": [\n      {\"driver\": \"Conversion counting change (ONE_PER_CLICK), estimated\", \"value\": 6.14},\n      {\"driver\": \"Underlying conversion-rate softness (GA4-based)\", \"value\": 0.56},\n      {\"driver\": \"Lower CPC\", \"value\": -0.19}\n    ],\n    \"remainder\": 0.0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Google Ads CPA rose from \u20ac23.26 to \u20ac29.77 (+\u20ac6.51, +28%). The main driver is a tracking change, not worse campaigns. The Purchase conversion action was switched from MANY_PER_CLICK to ONE_PER_CLICK on 1 Dec (08:00 UTC, 13:30 IST). Reported conversions fell 24% (311.61 to 237.12) while cost fell only 2.6% (\u20ac7,247.62 to \u20ac7,059.82). Clicks (6,681 to 6,562), CPC (\u20ac1.085 to \u20ac1.076) and impression share were flat. Conversion rate fell from 4.66% to 3.61%. The drop appears in every campaign starting 1 Dec: Brand 8.1% to 6.2%, Generic 2.65% to 2.03%, Shopping 2.97% to 2.30%, Competitor 2.40% to 1.95%. On 30 Nov, the last day before the change, conversion rates were normal. Rough split of the +\u20ac6.51: about +\u20ac6.14 from the counting change (estimated), about +\u20ac0.56 from a real softening, and about -\u20ac0.19 from slightly lower CPC. The real softening is based on GA4 google/cpc, where sessions fell 2.9% and key events fell 5.3%. GA4 revenue fell 6.4%, so there is a small genuine dip, but nothing like 24%. The Competitor ad copy edit on 25 Nov is ruled out. Recommendation: do not treat this CPA as a performance decline. Compare against the old counting basis, or restate the prior weeks, and re-baseline CPA targets and bidding.",
+  "causes": [
+   {
+    "change_event_id": "cl-hdd2-chg-0005",
+    "cause": "Purchase counting type changed MANY_PER_CLICK to ONE_PER_CLICK",
+    "label": "supported",
+    "evidence": "Conversions fell 24% across all four campaigns from 1 Dec while clicks, CPC and impression share stayed flat, and GA4 google/cpc key events fell only 5.3%."
+   },
+   {
+    "change_event_id": "cl-hdd2-chg-0004",
+    "cause": "Competitor RSA #3 headline change to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Competitor conversion rate stayed about 2.3-2.4% on 25-29 Nov after the edit, the drop began on 1 Dec in every campaign, and Competitor is only about 2.6% of conversions."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Genuine demand or traffic softness on google/cpc",
+    "label": "supported",
+    "evidence": "GA4 google/cpc sessions fell 2.9% (6,296 to 6,110) and key events per session fell about 2.4%, a small real effect, which the table below puts at about \u20ac0.56 of CPA."
+   }
+  ],
+  "contributions": {
+   "total_change": 6.51,
+   "parts": [
+    {
+     "driver": "Conversion counting change (ONE_PER_CLICK), estimated",
+     "value": 6.14
+    },
+    {
+     "driver": "Underlying conversion-rate softness (GA4-based)",
+     "value": 0.56
+    },
+    {
+     "driver": "Lower CPC",
+     "value": -0.19
+    }
+   ],
+   "remainder": 0.0
+  }
+ }
+}

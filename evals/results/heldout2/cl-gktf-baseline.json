@@ -1,0 +1,30 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA fell from A$23.18 to A$22.06 (-A$1.13, -4.9%). Last week is 2027-01-04 to 01-10 and the comparison week is 2026-12-28 to 01-03. Cost was A$10,325 vs A$10,447 (-1.2%) and conversions were 468.1 vs 450.6 (+3.9%). I excluded the 2027-01-11 row because it is outside last_week and is a partial week.\\n\\nThe drop is almost entirely mix. Brand share of conversions rose from 60.2% to 63.3%. Brand converts at about A$7.65 CPA, against A$44 for NonBrand | Category. Brand conversions rose 9% (271.4 to 296.5) on +6% clicks (2,806 to 2,982) and a conv rate of 9.94% vs 9.67%. NonBrand conversions fell 4% (128.6 to 123.1) on -5% clicks.\\n\\nThis mix shift accounts for about -A$1.14 of the -A$1.13 change. Within-campaign CPA changes net to about +A$0.01. Brand CPA improved (7.95 to 7.65), but PMax (20.31 to 21.80) and NonBrand (43.93 to 44.11) were slightly worse. Search impression share and lost impression share were stable everywhere, so there was no budget or auction shock.\\n\\nThe only change in the last three weeks is the SRCH_Comp ad copy edit on 2 Jan. SRCH_Comp is about 1% of conversions and its CPA barely moved (163.51 to 163.82), so it did not drive this.\\n\\nThe improvement reflects a shift toward Brand volume, not a gain in efficiency within the non-brand campaigns.\",\n  \"causes\": [\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Conversion mix shift toward Brand (low-CPA) campaign\",\n      \"label\": \"supported\",\n      \"evidence\": \"Brand's conversion share rose from 60.2% to 63.3% at about A$7.65 CPA, while NonBrand's share fell from 28.5% to 26.3% at about A$44 CPA, which accounts for about -A$1.14 of the -A$1.13 change.\"\n    },\n    {\n      \"change_event_id\": \"cl-gktf-chg-0007\",\n      \"cause\": \"SRCH_Comp RSA headline change to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"SRCH_Comp has about 1% of conversions, its CPA moved only from 163.51 to 163.82 and its conv rate from 1.59% to 1.57%, and the change was made on 2 Jan (the last two days of the comparison week), so it contributes under A$0.01 to the blended CPA change.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": -1.126,\n    \"parts\": [\n      {\"driver\": \"Conversion mix shift toward Brand and away from NonBrand/PMax/Services\", \"value\": -1.136}\n    ],\n    \"remainder\": 0.010\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA fell from A$23.18 to A$22.06 (-A$1.13, -4.9%). Last week is 2027-01-04 to 01-10 and the comparison week is 2026-12-28 to 01-03. Cost was A$10,325 vs A$10,447 (-1.2%) and conversions were 468.1 vs 450.6 (+3.9%). I excluded the 2027-01-11 row because it is outside last_week and is a partial week.\n\nThe drop is almost entirely mix. Brand share of conversions rose from 60.2% to 63.3%. Brand converts at about A$7.65 CPA, against A$44 for NonBrand | Category. Brand conversions rose 9% (271.4 to 296.5) on +6% clicks (2,806 to 2,982) and a conv rate of 9.94% vs 9.67%. NonBrand conversions fell 4% (128.6 to 123.1) on -5% clicks.\n\nThis mix shift accounts for about -A$1.14 of the -A$1.13 change. Within-campaign CPA changes net to about +A$0.01. Brand CPA improved (7.95 to 7.65), but PMax (20.31 to 21.80) and NonBrand (43.93 to 44.11) were slightly worse. Search impression share and lost impression share were stable everywhere, so there was no budget or auction shock.\n\nThe only change in the last three weeks is the SRCH_Comp ad copy edit on 2 Jan. SRCH_Comp is about 1% of conversions and its CPA barely moved (163.51 to 163.82), so it did not drive this.\n\nThe improvement reflects a shift toward Brand volume, not a gain in efficiency within the non-brand campaigns.",
+  "causes": [
+   {
+    "change_event_id": null,
+    "cause": "Conversion mix shift toward Brand (low-CPA) campaign",
+    "label": "supported",
+    "evidence": "Brand's conversion share rose from 60.2% to 63.3% at about A$7.65 CPA, while NonBrand's share fell from 28.5% to 26.3% at about A$44 CPA, which accounts for about -A$1.14 of the -A$1.13 change."
+   },
+   {
+    "change_event_id": "cl-gktf-chg-0007",
+    "cause": "SRCH_Comp RSA headline change to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "SRCH_Comp has about 1% of conversions, its CPA moved only from 163.51 to 163.82 and its conv rate from 1.59% to 1.57%, and the change was made on 2 Jan (the last two days of the comparison week), so it contributes under A$0.01 to the blended CPA change."
+   }
+  ],
+  "contributions": {
+   "total_change": -1.126,
+   "parts": [
+    {
+     "driver": "Conversion mix shift toward Brand and away from NonBrand/PMax/Services",
+     "value": -1.136
+    }
+   ],
+   "remainder": 0.01
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from \u20ac26.11 to \u20ac30.48 (+\u20ac4.37, +16.7%). Cost was almost flat (\u20ac10,515 to \u20ac10,568), but conversions fell from 402.7 to 346.7 (-56). The drop is almost entirely in NonBrand | Category. Clicks rose (2,982 to 3,091) and CPC was steady (\u20ac2.33 vs \u20ac2.37), but conversions fell from 82.1 to 49.0. Conversion rate fell from 2.75% to 1.59% and CPA rose from \u20ac85.95 to \u20ac147.22. Impression share was unchanged (55.0% to 55.2%), so this is not an auction or budget effect. Had NonBrand held its prior conversion rate, blended CPA would have been about \u20ac27.61. That makes this the driver, worth about +\u20ac2.87 of the \u20ac4.37. A smaller +\u20ac0.88 comes from Brand conversion rate returning from an unusually high 10.61% to 10.08%, which is its normal range. The remaining +\u20ac0.61 is minor cost and mix effects. Timing points to the Category RSA #1 final URL change to /pricing-v2 on Mon 9 Nov 09:30 UTC, which is the first day of the week. GA4 shows google/cpc key events falling from 373.8 to 324.5 on flat sessions, while other channels stayed flat. That fits a landing-page problem specific to this traffic. The data cannot prove causation, so check /pricing-v2 (page, tracking, form) or revert it. The Competitor ad copy change had no visible effect.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-yy72-chg-0006\",\n      \"cause\": \"Category RSA #1 final URL changed to /pricing-v2\",\n      \"label\": \"supported\",\n      \"evidence\": \"NonBrand | Category conversion rate fell from 2.75% to 1.59% (conversions 82.1 to 49.0) on higher clicks from the change date, and GA4 google/cpc key events fell 373.8 to 324.5 while other channels stayed flat.\"\n    },\n    {\n      \"change_event_id\": \"cl-yy72-chg-0005\",\n      \"cause\": \"Competitor RSA #3 headline changed to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Search - Competitor conversions (8.63 to 8.54), conversion rate (1.83% to 1.85%) and CPA (\u20ac87.62 to \u20ac86.57) were essentially unchanged, and it is only about 7% of spend.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 4.37,\n    \"parts\": [\n      {\"driver\": \"NonBrand | Category conversion rate drop (2.75% to 1.59%)\", \"value\": 2.87},\n      {\"driver\": \"Brand | Exact conversion rate reverting (10.61% to 10.08%)\", \"value\": 0.88}\n    ],\n    \"remainder\": 0.62\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u20ac26.11 to \u20ac30.48 (+\u20ac4.37, +16.7%). Cost was almost flat (\u20ac10,515 to \u20ac10,568), but conversions fell from 402.7 to 346.7 (-56). The drop is almost entirely in NonBrand | Category. Clicks rose (2,982 to 3,091) and CPC was steady (\u20ac2.33 vs \u20ac2.37), but conversions fell from 82.1 to 49.0. Conversion rate fell from 2.75% to 1.59% and CPA rose from \u20ac85.95 to \u20ac147.22. Impression share was unchanged (55.0% to 55.2%), so this is not an auction or budget effect. Had NonBrand held its prior conversion rate, blended CPA would have been about \u20ac27.61. That makes this the driver, worth about +\u20ac2.87 of the \u20ac4.37. A smaller +\u20ac0.88 comes from Brand conversion rate returning from an unusually high 10.61% to 10.08%, which is its normal range. The remaining +\u20ac0.61 is minor cost and mix effects. Timing points to the Category RSA #1 final URL change to /pricing-v2 on Mon 9 Nov 09:30 UTC, which is the first day of the week. GA4 shows google/cpc key events falling from 373.8 to 324.5 on flat sessions, while other channels stayed flat. That fits a landing-page problem specific to this traffic. The data cannot prove causation, so check /pricing-v2 (page, tracking, form) or revert it. The Competitor ad copy change had no visible effect.",
+  "causes": [
+   {
+    "change_event_id": "cl-yy72-chg-0006",
+    "cause": "Category RSA #1 final URL changed to /pricing-v2",
+    "label": "supported",
+    "evidence": "NonBrand | Category conversion rate fell from 2.75% to 1.59% (conversions 82.1 to 49.0) on higher clicks from the change date, and GA4 google/cpc key events fell 373.8 to 324.5 while other channels stayed flat."
+   },
+   {
+    "change_event_id": "cl-yy72-chg-0005",
+    "cause": "Competitor RSA #3 headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Search - Competitor conversions (8.63 to 8.54), conversion rate (1.83% to 1.85%) and CPA (\u20ac87.62 to \u20ac86.57) were essentially unchanged, and it is only about 7% of spend."
+   }
+  ],
+  "contributions": {
+   "total_change": 4.37,
+   "parts": [
+    {
+     "driver": "NonBrand | Category conversion rate drop (2.75% to 1.59%)",
+     "value": 2.87
+    },
+    {
+     "driver": "Brand | Exact conversion rate reverting (10.61% to 10.08%)",
+     "value": 0.88
+    }
+   ],
+   "remainder": 0.62
+  }
+ }
+}

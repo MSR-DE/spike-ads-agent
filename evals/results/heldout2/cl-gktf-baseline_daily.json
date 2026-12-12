@@ -1,0 +1,34 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA fell 4.9%, from A$23.18 to A$22.06 (-A$1.13). Last week (4\u201310 Jan) cost was A$10,324.95 on 468.11 conversions. The week before (28 Dec\u20133 Jan) it was A$10,446.99 on 450.64. Cost fell 1.2% and conversions rose 3.9%.\\n\\nThe driver is mix, not efficiency. Brand's share of conversions rose from 60.2% to 63.3%, and Brand converts at about A$7.65\u20137.95 against A$44 for NonBrand and A$114\u2013164 for Services and Comp. Brand clicks rose 6.3% (2,806 to 2,982) and its conversion rate rose from 9.67% to 9.94%, so Brand CPA improved from A$7.95 to A$7.65. NonBrand clicks fell 5% (3,301 to 3,136) and its conversions fell from 128.61 to 123.07, while its CPA was flat at about A$44.\\n\\nDecomposition: the mix shift toward Brand accounts for about -A$1.136. Within-campaign CPA changes net to about +A$0.010. Brand's improvement (-A$0.19) was offset by small CPA rises in PMax (+A$0.11), Services (+A$0.04) and NonBrand (+A$0.05).\\n\\nThe SRCH_Comp ad copy change on 2 Jan is not a driver. Its CPA and conversion rate are unchanged around the edit.\\n\\nGA4 agrees directionally: google/cpc key events rose 2.8%. I excluded the 2027-01-11 row because it is a partial week outside the comparison window.\",\n  \"causes\": [\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Mix shift toward low-CPA Brand campaign\",\n      \"label\": \"supported\",\n      \"evidence\": \"Brand's share of conversions rose from 60.2% to 63.3%, and this mix shift explains about -A$1.14 of the -A$1.13 CPA change.\"\n    },\n    {\n      \"change_event_id\": \"cl-gktf-chg-0007\",\n      \"cause\": \"SRCH_Comp RSA headline changed to 'Winter Sale Now On' (2 Jan)\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"SRCH_Comp CPA moved only from A$163.51 to A$163.82 and its conversion rate from 1.59% to 1.57%, with no step change after 2 Jan; the campaign is about 1% of conversions, so it contributes roughly +A$0.004 to the CPA change.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": -1.126,\n    \"parts\": [\n      {\"driver\": \"Conversion mix shift toward Brand\", \"value\": -1.136},\n      {\"driver\": \"Within-campaign CPA changes (net)\", \"value\": 0.010}\n    ],\n    \"remainder\": 0.0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA fell 4.9%, from A$23.18 to A$22.06 (-A$1.13). Last week (4\u201310 Jan) cost was A$10,324.95 on 468.11 conversions. The week before (28 Dec\u20133 Jan) it was A$10,446.99 on 450.64. Cost fell 1.2% and conversions rose 3.9%.\n\nThe driver is mix, not efficiency. Brand's share of conversions rose from 60.2% to 63.3%, and Brand converts at about A$7.65\u20137.95 against A$44 for NonBrand and A$114\u2013164 for Services and Comp. Brand clicks rose 6.3% (2,806 to 2,982) and its conversion rate rose from 9.67% to 9.94%, so Brand CPA improved from A$7.95 to A$7.65. NonBrand clicks fell 5% (3,301 to 3,136) and its conversions fell from 128.61 to 123.07, while its CPA was flat at about A$44.\n\nDecomposition: the mix shift toward Brand accounts for about -A$1.136. Within-campaign CPA changes net to about +A$0.010. Brand's improvement (-A$0.19) was offset by small CPA rises in PMax (+A$0.11), Services (+A$0.04) and NonBrand (+A$0.05).\n\nThe SRCH_Comp ad copy change on 2 Jan is not a driver. Its CPA and conversion rate are unchanged around the edit.\n\nGA4 agrees directionally: google/cpc key events rose 2.8%. I excluded the 2027-01-11 row because it is a partial week outside the comparison window.",
+  "causes": [
+   {
+    "change_event_id": null,
+    "cause": "Mix shift toward low-CPA Brand campaign",
+    "label": "supported",
+    "evidence": "Brand's share of conversions rose from 60.2% to 63.3%, and this mix shift explains about -A$1.14 of the -A$1.13 CPA change."
+   },
+   {
+    "change_event_id": "cl-gktf-chg-0007",
+    "cause": "SRCH_Comp RSA headline changed to 'Winter Sale Now On' (2 Jan)",
+    "label": "ruled_out",
+    "evidence": "SRCH_Comp CPA moved only from A$163.51 to A$163.82 and its conversion rate from 1.59% to 1.57%, with no step change after 2 Jan; the campaign is about 1% of conversions, so it contributes roughly +A$0.004 to the CPA change."
+   }
+  ],
+  "contributions": {
+   "total_change": -1.126,
+   "parts": [
+    {
+     "driver": "Conversion mix shift toward Brand",
+     "value": -1.136
+    },
+    {
+     "driver": "Within-campaign CPA changes (net)",
+     "value": 0.01
+    }
+   ],
+   "remainder": 0.0
+  }
+ }
+}

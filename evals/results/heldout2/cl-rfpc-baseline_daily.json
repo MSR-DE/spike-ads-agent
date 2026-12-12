@@ -1,0 +1,64 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from \u20ac23.95 to \u20ac25.78 (+\u20ac1.83, +7.7%). Cost went from \u20ac11,656.63 to \u20ac13,405.39 and conversions from 486.71 to 519.94. The cause is a mix shift from the Search - Competitor budget increase, not worse campaign efficiency.\\n\\nThe daily budget went from \u20ac60 to \u20ac180 on 23 Nov. Competitor spend rose from \u20ac715 to \u20ac2,600 and its conversions from 10.7 to 39.5. Impressions rose from 13.8k to 49.7k, and budget-lost IS fell from 14% to 2%. Competitor CPA is about \u20ac66, against a blended \u20ac24, so its share of conversions rising from 2.2% to 7.6% pushes the blended CPA up. A mix-versus-rate split gives about +\u20ac2.64 from the mix shift. Competitor's own CPA barely moved (\u20ac66.68 to \u20ac65.90).\\n\\nPartly offsetting this, Generic CPA improved from \u20ac73.11 to \u20ac69.69 (about -\u20ac0.74 on the blended CPA). No Generic change fell in that week, so this looks like normal variation. Brand and PMax were flat, with all other rate effects netting about -\u20ac0.07.\\n\\nThe extra Competitor volume is not wasted. Competitor CPA is stable, and GA4 google/cpc key events rose from 449 to 482. Whether \u20ac66 CPA is acceptable depends on the target. One oddity: daily Competitor spend of about \u20ac320-415 exceeds the \u20ac180 budget's 2x pacing limit of \u20ac360 on several days, so check the budget setup.\",\n  \"causes\": [\n    {\"change_event_id\": \"cl-rfpc-chg-0006\", \"cause\": \"Competitor daily budget raised from 60 to 180\", \"label\": \"supported\", \"evidence\": \"Competitor spend jumped from about 100 to 320-415 per day from 23 Nov, and its conversion share rose from 2.2% to 7.6% at a roughly 66 CPA, adding about +2.64 to blended CPA.\"},\n    {\"change_event_id\": \"cl-rfpc-chg-0005\", \"cause\": \"Competitor RSA headline changed to 'Winter Sale Now On'\", \"label\": \"ruled_out\", \"evidence\": \"Competitor conversion rate was flat (2.40% to 2.41%) and CPA moved only 66.68 to 65.90, so the ad copy did not drive the blended change.\"},\n    {\"change_event_id\": \"cl-rfpc-chg-0004\", \"cause\": \"Broad negative 'free' added to Generic (4 Nov)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks, and Generic CPA only moved from 73.11 to 69.69 with no related change in the week.\"},\n    {\"change_event_id\": \"cl-rfpc-chg-0003\", \"cause\": \"Phrase negative 'cheap' added to Generic (20 Oct)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks and Generic CPA was stable around 69-73 in the weeks since.\"},\n    {\"change_event_id\": \"cl-rfpc-chg-0002\", \"cause\": \"Broad negative 'free' added to Generic (18 Oct)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks and cannot explain a week-on-week change.\"},\n    {\"change_event_id\": \"cl-rfpc-chg-0001\", \"cause\": \"Phrase negative 'cheap' added to Competitor (13 Oct)\", \"label\": \"ruled_out\", \"evidence\": \"It predates both comparison weeks and Competitor CPA was stable around 67-69 before the budget change.\"},\n    {\"change_event_id\": null, \"cause\": \"Generic CPA improvement (73.11 to 69.69)\", \"label\": \"cannot_be_determined\", \"evidence\": \"No change-history event falls in that week, so the improvement partly offsets the mix effect but its cause cannot be identified from the data.\"}\n  ],\n  \"contributions\": {\n    \"total_change\": 1.83,\n    \"parts\": [\n      {\"driver\": \"Competitor budget increase: conversion mix shift toward higher-CPA Competitor\", \"value\": 2.64},\n      {\"driver\": \"Generic CPA improvement (rate effect)\", \"value\": -0.74}\n    ],\n    \"remainder\": -0.07\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u20ac23.95 to \u20ac25.78 (+\u20ac1.83, +7.7%). Cost went from \u20ac11,656.63 to \u20ac13,405.39 and conversions from 486.71 to 519.94. The cause is a mix shift from the Search - Competitor budget increase, not worse campaign efficiency.\n\nThe daily budget went from \u20ac60 to \u20ac180 on 23 Nov. Competitor spend rose from \u20ac715 to \u20ac2,600 and its conversions from 10.7 to 39.5. Impressions rose from 13.8k to 49.7k, and budget-lost IS fell from 14% to 2%. Competitor CPA is about \u20ac66, against a blended \u20ac24, so its share of conversions rising from 2.2% to 7.6% pushes the blended CPA up. A mix-versus-rate split gives about +\u20ac2.64 from the mix shift. Competitor's own CPA barely moved (\u20ac66.68 to \u20ac65.90).\n\nPartly offsetting this, Generic CPA improved from \u20ac73.11 to \u20ac69.69 (about -\u20ac0.74 on the blended CPA). No Generic change fell in that week, so this looks like normal variation. Brand and PMax were flat, with all other rate effects netting about -\u20ac0.07.\n\nThe extra Competitor volume is not wasted. Competitor CPA is stable, and GA4 google/cpc key events rose from 449 to 482. Whether \u20ac66 CPA is acceptable depends on the target. One oddity: daily Competitor spend of about \u20ac320-415 exceeds the \u20ac180 budget's 2x pacing limit of \u20ac360 on several days, so check the budget setup.",
+  "causes": [
+   {
+    "change_event_id": "cl-rfpc-chg-0006",
+    "cause": "Competitor daily budget raised from 60 to 180",
+    "label": "supported",
+    "evidence": "Competitor spend jumped from about 100 to 320-415 per day from 23 Nov, and its conversion share rose from 2.2% to 7.6% at a roughly 66 CPA, adding about +2.64 to blended CPA."
+   },
+   {
+    "change_event_id": "cl-rfpc-chg-0005",
+    "cause": "Competitor RSA headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Competitor conversion rate was flat (2.40% to 2.41%) and CPA moved only 66.68 to 65.90, so the ad copy did not drive the blended change."
+   },
+   {
+    "change_event_id": "cl-rfpc-chg-0004",
+    "cause": "Broad negative 'free' added to Generic (4 Nov)",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks, and Generic CPA only moved from 73.11 to 69.69 with no related change in the week."
+   },
+   {
+    "change_event_id": "cl-rfpc-chg-0003",
+    "cause": "Phrase negative 'cheap' added to Generic (20 Oct)",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks and Generic CPA was stable around 69-73 in the weeks since."
+   },
+   {
+    "change_event_id": "cl-rfpc-chg-0002",
+    "cause": "Broad negative 'free' added to Generic (18 Oct)",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks and cannot explain a week-on-week change."
+   },
+   {
+    "change_event_id": "cl-rfpc-chg-0001",
+    "cause": "Phrase negative 'cheap' added to Competitor (13 Oct)",
+    "label": "ruled_out",
+    "evidence": "It predates both comparison weeks and Competitor CPA was stable around 67-69 before the budget change."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Generic CPA improvement (73.11 to 69.69)",
+    "label": "cannot_be_determined",
+    "evidence": "No change-history event falls in that week, so the improvement partly offsets the mix effect but its cause cannot be identified from the data."
+   }
+  ],
+  "contributions": {
+   "total_change": 1.83,
+   "parts": [
+    {
+     "driver": "Competitor budget increase: conversion mix shift toward higher-CPA Competitor",
+     "value": 2.64
+    },
+    {
+     "driver": "Generic CPA improvement (rate effect)",
+     "value": -0.74
+    }
+   ],
+   "remainder": -0.07
+  }
+ }
+}

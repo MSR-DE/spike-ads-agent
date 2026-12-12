@@ -1,0 +1,30 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Account-level Google Ads CPA rose from \u20ac27.82 (\u20ac10,156.83 / 365.12 conv) to \u20ac30.83 (\u20ac11,025.88 / 357.66 conv), up \u20ac3.01 (+10.8%). The rise comes almost entirely from SRCH_Generic_Broad. Its weekly CPA went from \u20ac78.49 to \u20ac98.53, cost from \u20ac6,245 to \u20ac7,132 and conversions from 79.56 to 72.39. CPC rose from \u20ac2.41 to \u20ac2.79 and conversion rate fell from 3.07% to 2.83%. The daily data shows a step change on 26 Nov, the day the change history records Broad moving from Target CPA (35.00) to Maximize Clicks. Broad's CPA averaged \u20ac73.42 on 23-25 Nov but \u20ac126.02 on 26-29 Nov (\u20ac4,354 for 34.55 conv). Conversions fell to about 8-9 a day from about 12.6, while spend per day stayed flat or rose. If Broad had held its 23-25 Nov daily run-rate (\u20ac926 cost, 12.6 conv) on 26-29 Nov, account CPA would have been about \u20ac27.78. That puts about \u20ac3.05 of the \u20ac3.01 increase on the bidding change, with a remainder of about -\u20ac0.04. Brand, Services, Competitor and Shopping CPAs were flat within normal weekly noise. The 18 Nov Competitor ad copy change did not move Competitor CPA (\u20ac160.70 the week before, \u20ac164.01 last week). GA4 google/cpc key events slipped only slightly (336.8 to 331.5), so this is not a tracking issue. The attribution rests on timing and on the size of the step. Reverting to a tCPA or capping CPC on Broad is the obvious test.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-pw87-chg-0007\",\n      \"cause\": \"Broad bidding switched from Target CPA to Maximize Clicks\",\n      \"label\": \"supported\",\n      \"evidence\": \"Broad CPA stepped from about \u20ac73 (23-25 Nov) to \u20ac116-133 per day from 26 Nov, with conversion rate falling from about 3.3% to about 2.4% and CPC up to \u20ac2.79, and this accounts for about \u20ac3.05 of the \u20ac3.01 rise.\"\n    },\n    {\n      \"change_event_id\": \"cl-pw87-chg-0006\",\n      \"cause\": \"Competitor RSA #3 headline change to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Competitor CPA was \u20ac160.70 the week before and \u20ac164.01 last week, and its spend and conversions barely moved, so it cannot explain the account-level increase.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 3.01,\n    \"parts\": [\n      {\"driver\": \"SRCH_Generic_Broad Maximize Clicks switch (26-29 Nov)\", \"value\": 3.05}\n    ],\n    \"remainder\": -0.04\n  }\n}\n```",
+ "parsed": {
+  "answer": "Account-level Google Ads CPA rose from \u20ac27.82 (\u20ac10,156.83 / 365.12 conv) to \u20ac30.83 (\u20ac11,025.88 / 357.66 conv), up \u20ac3.01 (+10.8%). The rise comes almost entirely from SRCH_Generic_Broad. Its weekly CPA went from \u20ac78.49 to \u20ac98.53, cost from \u20ac6,245 to \u20ac7,132 and conversions from 79.56 to 72.39. CPC rose from \u20ac2.41 to \u20ac2.79 and conversion rate fell from 3.07% to 2.83%. The daily data shows a step change on 26 Nov, the day the change history records Broad moving from Target CPA (35.00) to Maximize Clicks. Broad's CPA averaged \u20ac73.42 on 23-25 Nov but \u20ac126.02 on 26-29 Nov (\u20ac4,354 for 34.55 conv). Conversions fell to about 8-9 a day from about 12.6, while spend per day stayed flat or rose. If Broad had held its 23-25 Nov daily run-rate (\u20ac926 cost, 12.6 conv) on 26-29 Nov, account CPA would have been about \u20ac27.78. That puts about \u20ac3.05 of the \u20ac3.01 increase on the bidding change, with a remainder of about -\u20ac0.04. Brand, Services, Competitor and Shopping CPAs were flat within normal weekly noise. The 18 Nov Competitor ad copy change did not move Competitor CPA (\u20ac160.70 the week before, \u20ac164.01 last week). GA4 google/cpc key events slipped only slightly (336.8 to 331.5), so this is not a tracking issue. The attribution rests on timing and on the size of the step. Reverting to a tCPA or capping CPC on Broad is the obvious test.",
+  "causes": [
+   {
+    "change_event_id": "cl-pw87-chg-0007",
+    "cause": "Broad bidding switched from Target CPA to Maximize Clicks",
+    "label": "supported",
+    "evidence": "Broad CPA stepped from about \u20ac73 (23-25 Nov) to \u20ac116-133 per day from 26 Nov, with conversion rate falling from about 3.3% to about 2.4% and CPC up to \u20ac2.79, and this accounts for about \u20ac3.05 of the \u20ac3.01 rise."
+   },
+   {
+    "change_event_id": "cl-pw87-chg-0006",
+    "cause": "Competitor RSA #3 headline change to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Competitor CPA was \u20ac160.70 the week before and \u20ac164.01 last week, and its spend and conversions barely moved, so it cannot explain the account-level increase."
+   }
+  ],
+  "contributions": {
+   "total_change": 3.01,
+   "parts": [
+    {
+     "driver": "SRCH_Generic_Broad Maximize Clicks switch (26-29 Nov)",
+     "value": 3.05
+    }
+   ],
+   "remainder": -0.04
+  }
+ }
+}

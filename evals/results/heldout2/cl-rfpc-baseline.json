@@ -1,0 +1,48 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from \u20ac23.95 to \u20ac25.78 (+\u20ac1.83, +7.7%). Cost went from \u20ac11,656.63 to \u20ac13,405.39 (+15.0%) and conversions from 486.71 to 519.94 (+6.8%). The cause is a mix shift. The Search - Competitor daily budget was raised from \u20ac60 to \u20ac180 on Mon 23 Nov, and that campaign's cost went from \u20ac715 to \u20ac2,600. Its impressions rose from 13.8k to 49.7k, search impression share from 36.5% to 49.0%, and budget-lost IS from 14.1% to 2.0%. Competitor conversions rose from 10.7 to 39.5, so its share of conversions went from 2.2% to 7.6%. At about \u20ac66 per conversion it is far more expensive than Brand (\u20ac6.8) and the blended average, so this mix shift adds about +\u20ac3.59 to blended CPA. Brand and Generic losing conversion share offsets about -\u20ac0.95 (Brand -0.31, Generic -0.67, PMax +0.03). Within-campaign CPA improvements offset about -\u20ac0.81, mostly Generic (\u20ac73.11 to \u20ac69.69, back to its usual \u20ac69-71 range). Competitor's own CPA did not worsen (\u20ac66.68 to \u20ac65.90). So this is a deliberate volume-for-efficiency trade, not a performance decline. The extra spend of about \u20ac1,749 bought about 33 conversions, a marginal CPA of about \u20ac53. GA4 google/cpc key events rose from 449 to 482 and revenue from \u20ac36.2k to \u20ac38.7k, a marginal return of about 1.45x on the extra spend. The client should decide whether that return is acceptable.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-rfpc-chg-0006\",\n      \"cause\": \"Competitor daily budget tripled (\u20ac60 to \u20ac180)\",\n      \"label\": \"supported\",\n      \"evidence\": \"The change took effect on 23 Nov (08:05 UTC = 08:05 London), the first day of last week. Competitor cost rose from \u20ac715 to \u20ac2,600, budget-lost IS fell from 14.1% to 2.0%, and its conversion share rose from 2.2% to 7.6% at about \u20ac66 CPA, which accounts for roughly +\u20ac3.59 of the +\u20ac1.83 change.\"\n    },\n    {\n      \"change_event_id\": \"cl-rfpc-chg-0005\",\n      \"cause\": \"Competitor RSA #3 headline change ('Quality you can trust' to 'Winter Sale Now On')\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"It went live on 18 Nov, within the week-before period, and Competitor conversion rate (2.40% to 2.41%) and CPA (\u20ac66.68 to \u20ac65.90) were essentially unchanged, so it did not drive the CPA rise.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Generic CPA returning to its normal range\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"Generic CPA fell from \u20ac73.11 to \u20ac69.69, about -\u20ac0.74 of blended CPA, with no change event in the last three weeks. It is consistent with normal weekly variation, since the prior six weeks ran \u20ac68.9-\u20ac70.8.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 1.83,\n    \"parts\": [\n      {\"driver\": \"Mix shift toward Search - Competitor (budget increase)\", \"value\": 3.59},\n      {\"driver\": \"Mix shift: Brand, Generic and PMax conversion share changes\", \"value\": -0.95},\n      {\"driver\": \"Search - Generic CPA improvement\", \"value\": -0.74},\n      {\"driver\": \"CPA changes in Brand, Competitor and PMax\", \"value\": -0.07}\n    ],\n    \"remainder\": 0.0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u20ac23.95 to \u20ac25.78 (+\u20ac1.83, +7.7%). Cost went from \u20ac11,656.63 to \u20ac13,405.39 (+15.0%) and conversions from 486.71 to 519.94 (+6.8%). The cause is a mix shift. The Search - Competitor daily budget was raised from \u20ac60 to \u20ac180 on Mon 23 Nov, and that campaign's cost went from \u20ac715 to \u20ac2,600. Its impressions rose from 13.8k to 49.7k, search impression share from 36.5% to 49.0%, and budget-lost IS from 14.1% to 2.0%. Competitor conversions rose from 10.7 to 39.5, so its share of conversions went from 2.2% to 7.6%. At about \u20ac66 per conversion it is far more expensive than Brand (\u20ac6.8) and the blended average, so this mix shift adds about +\u20ac3.59 to blended CPA. Brand and Generic losing conversion share offsets about -\u20ac0.95 (Brand -0.31, Generic -0.67, PMax +0.03). Within-campaign CPA improvements offset about -\u20ac0.81, mostly Generic (\u20ac73.11 to \u20ac69.69, back to its usual \u20ac69-71 range). Competitor's own CPA did not worsen (\u20ac66.68 to \u20ac65.90). So this is a deliberate volume-for-efficiency trade, not a performance decline. The extra spend of about \u20ac1,749 bought about 33 conversions, a marginal CPA of about \u20ac53. GA4 google/cpc key events rose from 449 to 482 and revenue from \u20ac36.2k to \u20ac38.7k, a marginal return of about 1.45x on the extra spend. The client should decide whether that return is acceptable.",
+  "causes": [
+   {
+    "change_event_id": "cl-rfpc-chg-0006",
+    "cause": "Competitor daily budget tripled (\u20ac60 to \u20ac180)",
+    "label": "supported",
+    "evidence": "The change took effect on 23 Nov (08:05 UTC = 08:05 London), the first day of last week. Competitor cost rose from \u20ac715 to \u20ac2,600, budget-lost IS fell from 14.1% to 2.0%, and its conversion share rose from 2.2% to 7.6% at about \u20ac66 CPA, which accounts for roughly +\u20ac3.59 of the +\u20ac1.83 change."
+   },
+   {
+    "change_event_id": "cl-rfpc-chg-0005",
+    "cause": "Competitor RSA #3 headline change ('Quality you can trust' to 'Winter Sale Now On')",
+    "label": "ruled_out",
+    "evidence": "It went live on 18 Nov, within the week-before period, and Competitor conversion rate (2.40% to 2.41%) and CPA (\u20ac66.68 to \u20ac65.90) were essentially unchanged, so it did not drive the CPA rise."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Generic CPA returning to its normal range",
+    "label": "cannot_be_determined",
+    "evidence": "Generic CPA fell from \u20ac73.11 to \u20ac69.69, about -\u20ac0.74 of blended CPA, with no change event in the last three weeks. It is consistent with normal weekly variation, since the prior six weeks ran \u20ac68.9-\u20ac70.8."
+   }
+  ],
+  "contributions": {
+   "total_change": 1.83,
+   "parts": [
+    {
+     "driver": "Mix shift toward Search - Competitor (budget increase)",
+     "value": 3.59
+    },
+    {
+     "driver": "Mix shift: Brand, Generic and PMax conversion share changes",
+     "value": -0.95
+    },
+    {
+     "driver": "Search - Generic CPA improvement",
+     "value": -0.74
+    },
+    {
+     "driver": "CPA changes in Brand, Competitor and PMax",
+     "value": -0.07
+    }
+   ],
+   "remainder": 0.0
+  }
+ }
+}

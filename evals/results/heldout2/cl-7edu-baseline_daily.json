@@ -1,0 +1,48 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from $22.26 to $25.93 (+$3.67, +16%) in 11/30\u201312/06 versus 11/23\u201311/29. Cost rose from $7,799 to $8,459 (+8.5%) while conversions fell from 350.3 to 326.2 (-6.9%). The cause is NonBrand | Category. Its CPA went from $70.43 to $99.63 (cost +$675, conversions 64.4 to 52.3). Within the week it split sharply: Mon\u2013Wed (11/30\u201312/02) ran at about $75 CPA, and Thu\u2013Sun (12/03\u201312/06) at about $129. From 12/03, CPC rose about 19% (~$2.08 to ~$2.48) and conversion rate fell from ~2.8% to ~1.9%. That timing matches two changes made on 12/03: the switch from Target CPA $40 to Maximize Conversions, and the Category RSA #2 final URL change to /pricing-v2. Both changes landed on the same day, so I cannot separate their effects. Sequentially, NonBrand accounts for about +$2.79 of the increase. Brand adds about +$0.87: it lost 13 cheap conversions (245.8 to 232.9, CPA $6.79 to $6.99), which pushes the blended CPA up, and no change event explains it. Conquest and Shopping net to about zero. The Conquest ad copy edit on 11/28 did not move its CPA ($113.78 to $116.56). The 12/07 row in the data is a partial week and is excluded. Recommendation: check the 12/03 changes in NonBrand and consider reverting one at a time, starting with the bidding strategy.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-7edu-chg-0008\",\n      \"cause\": \"NonBrand bidding switched from Target CPA 40 to Maximize Conversions\",\n      \"label\": \"supported\",\n      \"evidence\": \"NonBrand CPA jumped from ~$75 (Mon\u2013Wed) to ~$127\u2013132 daily from 12/03, with CPC up ~19%, matching removal of the CPA target; the same-day URL change prevents isolating its share.\"\n    },\n    {\n      \"change_event_id\": \"cl-7edu-chg-0009\",\n      \"cause\": \"Category RSA #2 final URL changed to /pricing-v2\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"NonBrand conversion rate fell from ~2.8% to ~1.9% from 12/03, but this coincides with the bidding change on the same day and the data has no landing-page-level view to separate them.\"\n    },\n    {\n      \"change_event_id\": \"cl-7edu-chg-0007\",\n      \"cause\": \"Conquest RSA #3 headline changed to 'Winter Sale Now On'\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"Conquest CPA moved only $113.78 to $116.56 (conv rate 1.58% to 1.54%) and the campaign's total effect on blended CPA was about +$0.03.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 3.67,\n    \"parts\": [\n      {\"driver\": \"NonBrand | Category (CPA 70.43 to 99.63, mainly from 12/03)\", \"value\": 2.79},\n      {\"driver\": \"Brand | Exact (fewer cheap conversions, CPA 6.79 to 6.99)\", \"value\": 0.87},\n      {\"driver\": \"Competitor | Conquest\", \"value\": 0.03},\n      {\"driver\": \"Shopping - All Products\", \"value\": -0.03}\n    ],\n    \"remainder\": 0.01\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from $22.26 to $25.93 (+$3.67, +16%) in 11/30\u201312/06 versus 11/23\u201311/29. Cost rose from $7,799 to $8,459 (+8.5%) while conversions fell from 350.3 to 326.2 (-6.9%). The cause is NonBrand | Category. Its CPA went from $70.43 to $99.63 (cost +$675, conversions 64.4 to 52.3). Within the week it split sharply: Mon\u2013Wed (11/30\u201312/02) ran at about $75 CPA, and Thu\u2013Sun (12/03\u201312/06) at about $129. From 12/03, CPC rose about 19% (~$2.08 to ~$2.48) and conversion rate fell from ~2.8% to ~1.9%. That timing matches two changes made on 12/03: the switch from Target CPA $40 to Maximize Conversions, and the Category RSA #2 final URL change to /pricing-v2. Both changes landed on the same day, so I cannot separate their effects. Sequentially, NonBrand accounts for about +$2.79 of the increase. Brand adds about +$0.87: it lost 13 cheap conversions (245.8 to 232.9, CPA $6.79 to $6.99), which pushes the blended CPA up, and no change event explains it. Conquest and Shopping net to about zero. The Conquest ad copy edit on 11/28 did not move its CPA ($113.78 to $116.56). The 12/07 row in the data is a partial week and is excluded. Recommendation: check the 12/03 changes in NonBrand and consider reverting one at a time, starting with the bidding strategy.",
+  "causes": [
+   {
+    "change_event_id": "cl-7edu-chg-0008",
+    "cause": "NonBrand bidding switched from Target CPA 40 to Maximize Conversions",
+    "label": "supported",
+    "evidence": "NonBrand CPA jumped from ~$75 (Mon\u2013Wed) to ~$127\u2013132 daily from 12/03, with CPC up ~19%, matching removal of the CPA target; the same-day URL change prevents isolating its share."
+   },
+   {
+    "change_event_id": "cl-7edu-chg-0009",
+    "cause": "Category RSA #2 final URL changed to /pricing-v2",
+    "label": "cannot_be_determined",
+    "evidence": "NonBrand conversion rate fell from ~2.8% to ~1.9% from 12/03, but this coincides with the bidding change on the same day and the data has no landing-page-level view to separate them."
+   },
+   {
+    "change_event_id": "cl-7edu-chg-0007",
+    "cause": "Conquest RSA #3 headline changed to 'Winter Sale Now On'",
+    "label": "ruled_out",
+    "evidence": "Conquest CPA moved only $113.78 to $116.56 (conv rate 1.58% to 1.54%) and the campaign's total effect on blended CPA was about +$0.03."
+   }
+  ],
+  "contributions": {
+   "total_change": 3.67,
+   "parts": [
+    {
+     "driver": "NonBrand | Category (CPA 70.43 to 99.63, mainly from 12/03)",
+     "value": 2.79
+    },
+    {
+     "driver": "Brand | Exact (fewer cheap conversions, CPA 6.79 to 6.99)",
+     "value": 0.87
+    },
+    {
+     "driver": "Competitor | Conquest",
+     "value": 0.03
+    },
+    {
+     "driver": "Shopping - All Products",
+     "value": -0.03
+    }
+   ],
+   "remainder": 0.01
+  }
+ }
+}

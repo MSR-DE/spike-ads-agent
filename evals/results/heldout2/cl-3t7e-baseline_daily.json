@@ -1,0 +1,40 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from \u20b921.99 to \u20b925.95 (+\u20b93.96, +18%). Cost rose 9.5% (\u20b98,886.59 to \u20b99,729.20) while conversions fell 7.2% (404.04 to 374.89). Clicks fell 5.3% (7,448 to 7,054), so the cost rise came from price per click, not volume. Blended CPC rose from \u20b91.19 to \u20b91.38. About \u20b93.43 of the increase is CPC inflation and about \u20b90.53 is a slightly lower blended conversion rate (5.42% to 5.31%). CPC rose on three of four campaigns: SRCH_Generic_Broad \u20b91.98 to \u20b92.31 (CPA \u20b992.75 to \u20b9106.90), Brand | Exact \u20b90.50 to \u20b90.61 (CPA \u20b94.61 to \u20b95.75), and SRCH_Comp \u20b91.66 to \u20b92.04 (CPA \u20b970.43 to \u20b989.73). Generic Broad accounts for roughly 70% of the extra CPC spend. PMax was flat. The daily data show a step change on Dec 2: Brand CPC went from about \u20b90.49 on Dec 1 to \u20b90.65 on Dec 2 and stayed there, and Comp and Generic stepped up the same day. Conversion rates did not move in step. GA4 google/cpc key events fell 8.4% (376.66 to 345.03), consistent with fewer conversions on similar or higher spend. The change history does not explain the CPC jump. The only in-window change is the Dec 2 ad copy edit, which does not fit the timing or the pattern. The likely cause is auction pressure from the Winter Sale period, but the data cannot confirm this. Check Auction Insights.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-3t7e-chg-0006\",\n      \"cause\": \"Ad copy edit to Exact RSA #3 (Winter Sale headline), Dec 2\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"CPC had already stepped up on all of Dec 2, with the edit at 16:05 ET, and rose on Comp and Generic as well as Brand, while conversion rates barely moved (Brand 10.89% to 10.58%), so the edit does not explain the CPA rise.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Auction-driven CPC inflation from Dec 2 (Brand, Comp, Generic)\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"CPC jumped 20-17% across three search campaigns while impression share was flat (Brand 90.1% to 90.5%, Generic 55.2% to 55.7%), which points to higher auction prices, but no auction-insights or competitor data is provided to confirm.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"Conversion rate decline\",\n      \"label\": \"supported\",\n      \"evidence\": \"Blended conversion rate slipped from 5.42% to 5.31%, which adds only about \u20b90.53 to CPA and is a minor driver.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 3.96,\n    \"parts\": [\n      {\"driver\": \"CPC increase (Generic Broad, Brand, Comp)\", \"value\": 3.43},\n      {\"driver\": \"Lower blended conversion rate\", \"value\": 0.53}\n    ],\n    \"remainder\": 0.0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u20b921.99 to \u20b925.95 (+\u20b93.96, +18%). Cost rose 9.5% (\u20b98,886.59 to \u20b99,729.20) while conversions fell 7.2% (404.04 to 374.89). Clicks fell 5.3% (7,448 to 7,054), so the cost rise came from price per click, not volume. Blended CPC rose from \u20b91.19 to \u20b91.38. About \u20b93.43 of the increase is CPC inflation and about \u20b90.53 is a slightly lower blended conversion rate (5.42% to 5.31%). CPC rose on three of four campaigns: SRCH_Generic_Broad \u20b91.98 to \u20b92.31 (CPA \u20b992.75 to \u20b9106.90), Brand | Exact \u20b90.50 to \u20b90.61 (CPA \u20b94.61 to \u20b95.75), and SRCH_Comp \u20b91.66 to \u20b92.04 (CPA \u20b970.43 to \u20b989.73). Generic Broad accounts for roughly 70% of the extra CPC spend. PMax was flat. The daily data show a step change on Dec 2: Brand CPC went from about \u20b90.49 on Dec 1 to \u20b90.65 on Dec 2 and stayed there, and Comp and Generic stepped up the same day. Conversion rates did not move in step. GA4 google/cpc key events fell 8.4% (376.66 to 345.03), consistent with fewer conversions on similar or higher spend. The change history does not explain the CPC jump. The only in-window change is the Dec 2 ad copy edit, which does not fit the timing or the pattern. The likely cause is auction pressure from the Winter Sale period, but the data cannot confirm this. Check Auction Insights.",
+  "causes": [
+   {
+    "change_event_id": "cl-3t7e-chg-0006",
+    "cause": "Ad copy edit to Exact RSA #3 (Winter Sale headline), Dec 2",
+    "label": "ruled_out",
+    "evidence": "CPC had already stepped up on all of Dec 2, with the edit at 16:05 ET, and rose on Comp and Generic as well as Brand, while conversion rates barely moved (Brand 10.89% to 10.58%), so the edit does not explain the CPA rise."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Auction-driven CPC inflation from Dec 2 (Brand, Comp, Generic)",
+    "label": "cannot_be_determined",
+    "evidence": "CPC jumped 20-17% across three search campaigns while impression share was flat (Brand 90.1% to 90.5%, Generic 55.2% to 55.7%), which points to higher auction prices, but no auction-insights or competitor data is provided to confirm."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Conversion rate decline",
+    "label": "supported",
+    "evidence": "Blended conversion rate slipped from 5.42% to 5.31%, which adds only about \u20b90.53 to CPA and is a minor driver."
+   }
+  ],
+  "contributions": {
+   "total_change": 3.96,
+   "parts": [
+    {
+     "driver": "CPC increase (Generic Broad, Brand, Comp)",
+     "value": 3.43
+    },
+    {
+     "driver": "Lower blended conversion rate",
+     "value": 0.53
+    }
+   ],
+   "remainder": 0.0
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "raw": "```json\n{\n  \"answer\": \"Blended Google Ads CPA rose from \u20b931.74 to \u20b938.28 (+\u20b96.54, +20.6%). Cost fell 4.2% (\u20b912,270.56 to \u20b911,749.65) but conversions fell 20.6% (386.64 to 306.95).\\n\\nMain driver (+\u20b95.76, about 88%): the Search - Brand daily budget cut from 300 to 200 on 4 Jan at 15:15 UTC. Brand budget-lost IS went from 3.1% to 27.0% and search IS from 90.4% to 66.1%. Brand clicks fell 3,023 to 2,057, cost fell \u20b9595 and conversions fell 75.2 (256.09 to 180.88). Brand CPA barely moved (\u20b97.11 to \u20b96.78), so the blended CPA rose because the account lost its cheapest conversions. GA4 google/cpc sessions (-11%) and key events (-21%) fit this.\\n\\nSecond driver (+\u20b91.09): NonBrand | Category conversions fell 83.48 to 76.04 on higher clicks (3,386 to 3,428). Conversion rate went from 2.47% to 2.22% and CPA from \u20b990.98 to \u20b9100.58. No change-history event explains this, so the cause can't be determined from this data.\\n\\nOther campaigns net about -\u20b90.31. The SRCH_Comp ad copy change on 30 Dec did not shift its CPA (\u20b9126.33 to \u20b9128.09, conversion rate 2.24% to 2.28%).\\n\\nThe split is sequential (Brand, then NonBrand, then others), so the exact figures depend on that order. Brand is the dominant driver in any order.\\n\\nSuggested action: restore the Brand budget, or confirm the cut is intended, since Brand conversions cost about \u20b97 each. Investigate the NonBrand conversion-rate drop separately.\",\n  \"causes\": [\n    {\n      \"change_event_id\": \"cl-ruz8-chg-0007\",\n      \"cause\": \"Search - Brand daily budget cut 300 to 200\",\n      \"label\": \"supported\",\n      \"evidence\": \"Brand budget-lost IS rose from 3.1% to 27.0% and conversions fell 75 at an unchanged ~\u20b97 CPA, which accounts for about +\u20b95.76 of the +\u20b96.54 CPA change.\"\n    },\n    {\n      \"change_event_id\": \"cl-ruz8-chg-0006\",\n      \"cause\": \"SRCH_Comp RSA #3 headline change\",\n      \"label\": \"ruled_out\",\n      \"evidence\": \"SRCH_Comp conversions (8.74 to 8.66) and CPA (\u20b9126.33 to \u20b9128.09) were essentially flat, so it contributed negligibly to the account change.\"\n    },\n    {\n      \"change_event_id\": null,\n      \"cause\": \"NonBrand | Category conversion rate drop (2.47% to 2.22%)\",\n      \"label\": \"cannot_be_determined\",\n      \"evidence\": \"It added about +\u20b91.09 to blended CPA, but no change event or campaign-level GA4 data explains it.\"\n    }\n  ],\n  \"contributions\": {\n    \"total_change\": 6.54,\n    \"parts\": [\n      {\"driver\": \"Search - Brand budget cut (lost cheap brand conversions)\", \"value\": 5.76},\n      {\"driver\": \"NonBrand | Category conversion rate decline\", \"value\": 1.09},\n      {\"driver\": \"PMax, SRCH_Comp and SRCH_Services combined\", \"value\": -0.31}\n    ],\n    \"remainder\": 0.0\n  }\n}\n```",
+ "parsed": {
+  "answer": "Blended Google Ads CPA rose from \u20b931.74 to \u20b938.28 (+\u20b96.54, +20.6%). Cost fell 4.2% (\u20b912,270.56 to \u20b911,749.65) but conversions fell 20.6% (386.64 to 306.95).\n\nMain driver (+\u20b95.76, about 88%): the Search - Brand daily budget cut from 300 to 200 on 4 Jan at 15:15 UTC. Brand budget-lost IS went from 3.1% to 27.0% and search IS from 90.4% to 66.1%. Brand clicks fell 3,023 to 2,057, cost fell \u20b9595 and conversions fell 75.2 (256.09 to 180.88). Brand CPA barely moved (\u20b97.11 to \u20b96.78), so the blended CPA rose because the account lost its cheapest conversions. GA4 google/cpc sessions (-11%) and key events (-21%) fit this.\n\nSecond driver (+\u20b91.09): NonBrand | Category conversions fell 83.48 to 76.04 on higher clicks (3,386 to 3,428). Conversion rate went from 2.47% to 2.22% and CPA from \u20b990.98 to \u20b9100.58. No change-history event explains this, so the cause can't be determined from this data.\n\nOther campaigns net about -\u20b90.31. The SRCH_Comp ad copy change on 30 Dec did not shift its CPA (\u20b9126.33 to \u20b9128.09, conversion rate 2.24% to 2.28%).\n\nThe split is sequential (Brand, then NonBrand, then others), so the exact figures depend on that order. Brand is the dominant driver in any order.\n\nSuggested action: restore the Brand budget, or confirm the cut is intended, since Brand conversions cost about \u20b97 each. Investigate the NonBrand conversion-rate drop separately.",
+  "causes": [
+   {
+    "change_event_id": "cl-ruz8-chg-0007",
+    "cause": "Search - Brand daily budget cut 300 to 200",
+    "label": "supported",
+    "evidence": "Brand budget-lost IS rose from 3.1% to 27.0% and conversions fell 75 at an unchanged ~\u20b97 CPA, which accounts for about +\u20b95.76 of the +\u20b96.54 CPA change."
+   },
+   {
+    "change_event_id": "cl-ruz8-chg-0006",
+    "cause": "SRCH_Comp RSA #3 headline change",
+    "label": "ruled_out",
+    "evidence": "SRCH_Comp conversions (8.74 to 8.66) and CPA (\u20b9126.33 to \u20b9128.09) were essentially flat, so it contributed negligibly to the account change."
+   },
+   {
+    "change_event_id": null,
+    "cause": "NonBrand | Category conversion rate drop (2.47% to 2.22%)",
+    "label": "cannot_be_determined",
+    "evidence": "It added about +\u20b91.09 to blended CPA, but no change event or campaign-level GA4 data explains it."
+   }
+  ],
+  "contributions": {
+   "total_change": 6.54,
+   "parts": [
+    {
+     "driver": "Search - Brand budget cut (lost cheap brand conversions)",
+     "value": 5.76
+    },
+    {
+     "driver": "NonBrand | Category conversion rate decline",
+     "value": 1.09
+    },
+    {
+     "driver": "PMax, SRCH_Comp and SRCH_Services combined",
+     "value": -0.31
+    }
+   ],
+   "remainder": 0.0
+  }
+ }
+}

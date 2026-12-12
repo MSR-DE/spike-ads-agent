@@ -7,8 +7,11 @@ code, every figure in an answer is checked against tool output before it is show
 
 - `POST http://localhost:8080/chat` streams the agent's progress and answer.
 - A small web chat page at `http://localhost:8080/`, and a terminal client.
-- Saved transcripts: [`transcripts/`](transcripts/). Example client-report draft: [`reports/`](reports/).
+- Saved transcripts: [`transcripts/`](transcripts/README.md) (a real cause, a cause that cannot be determined, cross-client attempts,
+  a redirect, and the verifier catching a wrong number). Example client-report draft: [`reports/examples/`](reports/examples/acme-weekly-report-draft.md).
 - Design and trade-offs: [`WRITEUP.md`](WRITEUP.md). Evaluation against a single-prompt baseline: [`evals/`](evals/README.md).
+  On 36 generated held-out clients, every number the agent wrote traced back to the data (the same model in one
+  prompt: 95% and 89%), and it never blamed a change that was not the cause.
 
 ## Run it (about 5 minutes)
 
@@ -128,8 +131,10 @@ sessions surviving a restart, and the HTTP stream.
 
 ```bash
 python -m evals.generate --out evals/generated/heldout --seeds 100 101
-python -m evals.run --data evals/generated/heldout --systems agent baseline --name heldout
+python -m evals.run --data evals/generated/heldout --systems agent baseline baseline_daily --name heldout
 ```
+
+About $3.50 and 40 minutes for 18 clients and all three systems, mostly waiting on the 10 calls per minute limit.
 
 See [`evals/README.md`](evals/README.md) for the scenarios, scoring and results.
 

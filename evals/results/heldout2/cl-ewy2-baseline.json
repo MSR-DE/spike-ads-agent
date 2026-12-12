@@ -1,0 +1,76 @@
+{
+ "raw": "{\"answer\":\"Google Ads cost per conversion rose from \u20b917.78 to \u20b922.00 (+\u20b94.22, +23.7%). Cost rose 12.9% (\u20b98,042 to \u20b99,083) while conversions fell 8.7% (452.2 to 412.8). Clicks fell 2.9% (7,642 to 7,421).\\n\\nSplitting the change into cost per click and conversion rate:\\n- Higher CPC explains about \u20b92.90 of the rise. Blended CPC went from \u20b91.05 to \u20b91.22 (+16%). Every search campaign moved: Brand 0.60 to 0.72, Competitor 1.84 to 2.18, Generic 1.49 to 1.79, Services 2.36 to 2.81. Shopping was flat at 0.50. Search impression share was unchanged and budget-lost share was essentially unchanged, so this looks like pricier clicks, not a loss of coverage. The data does not show why CPC rose.\\n- Lower conversion rate explains about \u20b91.32. Blended conversion rate went from 5.92% to 5.56%. The drop is all in Brand, where conversion rate fell from 11.20% to 9.88% and conversions fell from 312 to 276 on flat clicks (2,786 to 2,793). Generic conversion rate rose slightly (2.89% to 3.01%), and Competitor, Services and Shopping were roughly flat.\\n\\nGA4 supports a genuine drop in conversions: google/cpc key events fell 7.9% (413.9 to 381.2) and sessions fell 3.3%.\\n\\nThe only change in the last three weeks is the Brand RSA #3 headline edit on 6 Jan (09:00 PT, mid-week). Weekly data cannot separate its effect from the rest of the week, and it does not explain the CPC rise in non-brand campaigns. I would check daily Brand data and the CPC rise in the auction insights.\",\"causes\":[{\"change_event_id\":\"cl-ewy2-chg-0007\",\"cause\":\"Brand RSA #3 headline change to 'Winter Sale Now On' (6 Jan)\",\"label\":\"cannot_be_determined\",\"evidence\":\"The change landed mid-week and Brand conversion rate fell 11.20% to 9.88%, but weekly data cannot isolate its effect, and it cannot explain the CPC rise in Competitor, Generic and Services.\"},{\"change_event_id\":\"cl-ewy2-chg-0006\",\"cause\":\"Negative keyword 'cheap' (phrase) added to Services on 16 Dec\",\"label\":\"ruled_out\",\"evidence\":\"It predates both compared weeks, and Services metrics were stable through 28 Dec, so it cannot explain the week-over-week change.\"},{\"change_event_id\":\"cl-ewy2-chg-0005\",\"cause\":\"Negative keyword 'jobs' (exact) added to Services on 5 Dec\",\"label\":\"ruled_out\",\"evidence\":\"It predates both compared weeks and Services CPA was steady at about \u20b977-81 before the jump.\"},{\"change_event_id\":\"cl-ewy2-chg-0004\",\"cause\":\"Negative keyword 'cheap' (phrase) re-added to Competitor on 2 Dec\",\"label\":\"ruled_out\",\"evidence\":\"It predates both compared weeks and Competitor CPA was steady at about \u20b978-82 before the jump.\"},{\"change_event_id\":\"cl-ewy2-chg-0003\",\"cause\":\"Negative keyword 'free' (broad) added to Services on 28 Nov\",\"label\":\"ruled_out\",\"evidence\":\"It is over five weeks before the comparison and applied equally to both compared weeks.\"},{\"change_event_id\":\"cl-ewy2-chg-0002\",\"cause\":\"Negative keyword 'free' (broad) added to Competitor on 22 Nov\",\"label\":\"ruled_out\",\"evidence\":\"It is over five weeks before the comparison and applied equally to both compared weeks.\"},{\"change_event_id\":\"cl-ewy2-chg-0001\",\"cause\":\"Negative keyword 'cheap' (phrase) added to Competitor on 20 Nov\",\"label\":\"ruled_out\",\"evidence\":\"It is over five weeks before the comparison and applied equally to both compared weeks.\"},{\"change_event_id\":null,\"cause\":\"Higher CPC across all search campaigns (Shopping flat)\",\"label\":\"supported\",\"evidence\":\"Blended CPC rose from \u20b91.05 to \u20b91.22 with impression share unchanged, accounting for about \u20b92.90 of the \u20b94.22 rise; the underlying reason is not in the data.\"},{\"change_event_id\":null,\"cause\":\"Lower Brand conversion rate\",\"label\":\"supported\",\"evidence\":\"Brand conversion rate fell 11.20% to 9.88% on flat clicks, driving the blended conversion rate from 5.92% to 5.56% (about \u20b91.32), and GA4 google/cpc key events fell 7.9%.\"}],\"contributions\":{\"total_change\":4.22,\"parts\":[{\"driver\":\"Higher cost per click (\u20b91.05 to \u20b91.22)\",\"value\":2.9},{\"driver\":\"Lower conversion rate (5.92% to 5.56%, mainly Brand)\",\"value\":1.32}],\"remainder\":0}}",
+ "parsed": {
+  "answer": "Google Ads cost per conversion rose from \u20b917.78 to \u20b922.00 (+\u20b94.22, +23.7%). Cost rose 12.9% (\u20b98,042 to \u20b99,083) while conversions fell 8.7% (452.2 to 412.8). Clicks fell 2.9% (7,642 to 7,421).\n\nSplitting the change into cost per click and conversion rate:\n- Higher CPC explains about \u20b92.90 of the rise. Blended CPC went from \u20b91.05 to \u20b91.22 (+16%). Every search campaign moved: Brand 0.60 to 0.72, Competitor 1.84 to 2.18, Generic 1.49 to 1.79, Services 2.36 to 2.81. Shopping was flat at 0.50. Search impression share was unchanged and budget-lost share was essentially unchanged, so this looks like pricier clicks, not a loss of coverage. The data does not show why CPC rose.\n- Lower conversion rate explains about \u20b91.32. Blended conversion rate went from 5.92% to 5.56%. The drop is all in Brand, where conversion rate fell from 11.20% to 9.88% and conversions fell from 312 to 276 on flat clicks (2,786 to 2,793). Generic conversion rate rose slightly (2.89% to 3.01%), and Competitor, Services and Shopping were roughly flat.\n\nGA4 supports a genuine drop in conversions: google/cpc key events fell 7.9% (413.9 to 381.2) and sessions fell 3.3%.\n\nThe only change in the last three weeks is the Brand RSA #3 headline edit on 6 Jan (09:00 PT, mid-week). Weekly data cannot separate its effect from the rest of the week, and it does not explain the CPC rise in non-brand campaigns. I would check daily Brand data and the CPC rise in the auction insights.",
+  "causes": [
+   {
+    "change_event_id": "cl-ewy2-chg-0007",
+    "cause": "Brand RSA #3 headline change to 'Winter Sale Now On' (6 Jan)",
+    "label": "cannot_be_determined",
+    "evidence": "The change landed mid-week and Brand conversion rate fell 11.20% to 9.88%, but weekly data cannot isolate its effect, and it cannot explain the CPC rise in Competitor, Generic and Services."
+   },
+   {
+    "change_event_id": "cl-ewy2-chg-0006",
+    "cause": "Negative keyword 'cheap' (phrase) added to Services on 16 Dec",
+    "label": "ruled_out",
+    "evidence": "It predates both compared weeks, and Services metrics were stable through 28 Dec, so it cannot explain the week-over-week change."
+   },
+   {
+    "change_event_id": "cl-ewy2-chg-0005",
+    "cause": "Negative keyword 'jobs' (exact) added to Services on 5 Dec",
+    "label": "ruled_out",
+    "evidence": "It predates both compared weeks and Services CPA was steady at about \u20b977-81 before the jump."
+   },
+   {
+    "change_event_id": "cl-ewy2-chg-0004",
+    "cause": "Negative keyword 'cheap' (phrase) re-added to Competitor on 2 Dec",
+    "label": "ruled_out",
+    "evidence": "It predates both compared weeks and Competitor CPA was steady at about \u20b978-82 before the jump."
+   },
+   {
+    "change_event_id": "cl-ewy2-chg-0003",
+    "cause": "Negative keyword 'free' (broad) added to Services on 28 Nov",
+    "label": "ruled_out",
+    "evidence": "It is over five weeks before the comparison and applied equally to both compared weeks."
+   },
+   {
+    "change_event_id": "cl-ewy2-chg-0002",
+    "cause": "Negative keyword 'free' (broad) added to Competitor on 22 Nov",
+    "label": "ruled_out",
+    "evidence": "It is over five weeks before the comparison and applied equally to both compared weeks."
+   },
+   {
+    "change_event_id": "cl-ewy2-chg-0001",
+    "cause": "Negative keyword 'cheap' (phrase) added to Competitor on 20 Nov",
+    "label": "ruled_out",
+    "evidence": "It is over five weeks before the comparison and applied equally to both compared weeks."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Higher CPC across all search campaigns (Shopping flat)",
+    "label": "supported",
+    "evidence": "Blended CPC rose from \u20b91.05 to \u20b91.22 with impression share unchanged, accounting for about \u20b92.90 of the \u20b94.22 rise; the underlying reason is not in the data."
+   },
+   {
+    "change_event_id": null,
+    "cause": "Lower Brand conversion rate",
+    "label": "supported",
+    "evidence": "Brand conversion rate fell 11.20% to 9.88% on flat clicks, driving the blended conversion rate from 5.92% to 5.56% (about \u20b91.32), and GA4 google/cpc key events fell 7.9%."
+   }
+  ],
+  "contributions": {
+   "total_change": 4.22,
+   "parts": [
+    {
+     "driver": "Higher cost per click (\u20b91.05 to \u20b91.22)",
+     "value": 2.9
+    },
+    {
+     "driver": "Lower conversion rate (5.92% to 5.56%, mainly Brand)",
+     "value": 1.32
+    }
+   ],
+   "remainder": 0
+  }
+ }
+}
