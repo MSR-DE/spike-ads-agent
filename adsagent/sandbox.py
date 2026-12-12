@@ -202,7 +202,7 @@ def run_python(code: str, data: ClientData, *, other_clients: list[str], data_ro
         try:
             proc = subprocess.run(
                 [sys.executable, "-I", str(tmp / "harness.py")], cwd=str(tmp), env=env, capture_output=True,
-                text=True, timeout=timeout_s, preexec_fn=preexec,
+                text=True, encoding="utf-8", errors="replace", timeout=timeout_s, preexec_fn=preexec,
             )
         except subprocess.TimeoutExpired:
             return {"ok": False, "error": f"timed out after {timeout_s}s", "stdout": "", "result": None}

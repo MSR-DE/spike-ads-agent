@@ -105,6 +105,8 @@ def main() -> None:
     ap.add_argument("--save", help="Save the transcript (markdown) here after the run (local mode)")
     ap.add_argument("--no-color", action="store_true")
     a = ap.parse_args()
+    if hasattr(sys.stdout, "reconfigure"):  # Windows consoles and redirected output default to a legacy code page
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     color = sys.stdout.isatty() and not a.no_color
     if a.server:
         run_remote(a.server, a.client, a.session, list(a.message), color)

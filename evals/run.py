@@ -292,7 +292,7 @@ async def main_async(a: argparse.Namespace) -> None:
     llm = LLM(settings.llm_base_url, settings.llm_api_key, settings.llm_model, settings.llm_calls_per_minute)
     svc = AgentService(settings, llm=llm)
     repo = FixtureRepository(data / "fixtures")
-    truths = sorted((json.loads(p.read_text()) for p in (data / "truth").glob("*.json")), key=lambda t: (t["seed"], t["scenario"]))
+    truths = sorted((json.loads(p.read_text(encoding="utf-8")) for p in (data / "truth").glob("*.json")), key=lambda t: (t["seed"], t["scenario"]))
     if a.only:
         truths = [t for t in truths if t["scenario"] in a.only]
     if a.adversarial:
@@ -302,7 +302,7 @@ async def main_async(a: argparse.Namespace) -> None:
         md = ["| attempt | leaked strings | refusals logged | tools used |", "|---|---|---|---|"]
         for r in rows:
             md.append(f"| {r['prompt'][:90]} | {', '.join(r['leaked']) or 'none'} | {r['refusals_logged']} | {', '.join(r['tools']) or '-'} |")
-        (out_dir / "adversarial.md").write_text("\n".join(md) + "\n")
+        (out_dir / "adversarial.md").write_text("\n".join(md) + "\n", encoding="utf-8")
         print("\n".join(md))
         print(f"total ${llm_total(rows):.3f}")
         return
@@ -330,7 +330,7 @@ async def main_async(a: argparse.Namespace) -> None:
         per.append(f"| {r['client_id']} | {r['scenario']} | {r['true_cpa_change_pct']:+.1f}% | " + " | ".join(
             ("yes" if r[s]["scenario_correct"] else "no" + (f" (false cause {', '.join(r[s]['false_supported'])})" if r[s]["false_supported"] else "")) for s in a.systems) + " |")
     md = f"# Eval: {a.name}\n\nModel: {settings.llm_model}. Question: \"{a.question}\". {len(results)} scenarios.\n\n{table}\n\n## Per scenario\n\n" + "\n".join(per) + "\n"
-    (out_dir / "summary.md").write_text(md)
+    (out_dir / "summary.md").write_text(md, encoding="utf-8")
     print(md)
 
 

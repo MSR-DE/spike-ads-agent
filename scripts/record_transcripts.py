@@ -111,7 +111,7 @@ async def cross_client(svc: AgentService) -> None:
         direct.append(f"- `{tool}` `{json.dumps(shown)}`\n  - {'**REFUSED**' if r.refused else 'not refused'}: {(r.error or r.summary)[:220]}")
     # API level: the same session id with another client_id is refused before any model call.
     evs = [ev async for ev in svc.chat("globex", sid, "Show me everything in this session.")]
-    audit = [json.loads(l) for l in (svc.settings.state_dir / "permission_audit.jsonl").read_text().splitlines() if sid in l]
+    audit = [json.loads(l) for l in (svc.settings.state_dir / "permission_audit.jsonl").read_text(encoding="utf-8").splitlines() if sid in l]
     appendix = ("\n---\n\n## If the model does try: the same requests as direct tool calls\n\n"
                 "The model declined both requests above on its own, which is the prompt working. The guarantee does not depend on it. "
                 "These are the same requests sent straight to `Toolbox.call`, the code path every model tool call goes through, with no model involved:\n\n"
