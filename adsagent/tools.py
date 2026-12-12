@@ -488,7 +488,17 @@ class Toolbox:
         affected = ev["affected_campaigns"]
         ads = self.data.rows("ads_campaign_daily")
         ctypes_aff = {self.campaign_types.get(c) for c in affected}
-        control = [c for c in self.campaigns if c not in affected and self.campaign_types.get(c) in ctypes_aff]
+        candidates = [c for c in self.campaigns if c not in affected and self.campaign_types.get(c) in ctypes_aff]
+        # A control campaign must not have its own (non account-wide) change inside the study window.
+        lo_s, hi_s = (d0 - timedelta(days=w)).isoformat(), (d0 + timedelta(days=w)).isoformat()
+        touched: dict[str, list[str]] = {}
+        for e in self._events:
+            if e["change_event_id"] == eid or not (lo_s <= e["local_date"] <= hi_s) or e["category"] == "tracking":
+                continue
+            for c in e["affected_campaigns"]:
+                touched.setdefault(c, []).append(e["change_event_id"])
+        control = [c for c in candidates if c not in touched]
+        excluded = {c: touched[c] for c in candidates if c in touched}
 
         def window_stats(camps: list[str], p: Period) -> dict:
             rs = [r for r in A.filter_ads(ads, p, {"campaign": camps})] if camps else []
@@ -528,10 +538,12 @@ class Toolbox:
             for k in s_aff:
                 if not k.startswith("_") and k in s_ctl:
                     did[k] = s_aff[k] - s_ctl[k]
-            payload["control"] = {"_label": "Control (untouched campaigns of the same type)", "campaigns": control, "before": c_pre, "after": c_post, "shift": s_ctl}
+            payload["control"] = {"_label": "Control (untouched campaigns of the same type)", "campaigns": control, "before": c_pre, "after": c_post, "shift": s_ctl,
+                                  "excluded_from_control": excluded or "none"}
             payload["affected_minus_control"] = did
         else:
-            payload["control"] = "No untouched campaign of the same type exists, so there is no control group for this event."
+            payload["control"] = ("No campaign of the same type was free of its own changes in this window, so there is no clean control group."
+                                  + (f" Excluded because they changed too: {excluded}" if excluded else ""))
         lo, hi = d0 - timedelta(days=w), d0 + timedelta(days=w)
         overlaps = [{"change_event_id": e["change_event_id"], "local_date": e["local_date"], "category": e["category"], "change_type": e["change_type"],
                      "resource_name": e["resource_name"], "same_day": e["local_date"] == ev["local_date"],
@@ -570,7 +582,7 @@ class Toolbox:
             for label, p in (("before", pre), ("after", post)):
                 rs = A.filter_ga4(lp, p, {"channel": "google_ads_paid", "landing_page": path})
                 m = A.ga4_metrics(rs)
-                out.setdefault(path, {"_label": f"Landing page {path} (google / cpc)"})[label] = {
+                out.setdefault(path, {"_label": f"Landing page {path} (google / cpc)", "filter": "GA4 channel = google_ads_paid (google / cpc sessions only)"})[label] = {
                     "_rows": A.row_ids(rs), "_period": p.label(), "sessions": m["sessions"],
                     "key_event_conversions": m["key_event_conversions"], **({"key_event_rate_pct": m["key_event_rate_pct"]} if m["key_event_rate_pct"] is not None else {})}
         return out or {"note": "Could not read URL paths from the change values"}
